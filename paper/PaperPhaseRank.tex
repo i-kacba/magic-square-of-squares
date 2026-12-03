@@ -1,0 +1,202 @@
+\section{Rank four for binary indices}
+\label{sec:binary-index-rank-four}
+
+Let \(e>0\) be the center root of a primitive magic grid of nine
+pairwise distinct positive squares, with offsets
+\((d_1,d_2,d_3,d_4)=(a,b,a+b,a-b)\). For each prime \(p\mid e\), take
+a Gaussian integer \(\pi_p\) of norm \(p\), and put \(k_p=v_p(e)\).
+Suppose the indices \(0\le t_{pj}\le 2k_p\) give the words and the
+normalized valuation matrix
+\[
+  w_j=\prod_{p\mid e}\pi_p^{t_{pj}}\bar\pi_p^{\,2k_p-t_{pj}},
+  \qquad
+  M_{pj}=\frac{t_{pj}-k_p}{k_p},
+  \qquad
+  |\operatorname{Im}(w_j^2)|=|d_j|\quad (1\le j\le 4).
+\]
+Here the products and rows run over prime divisors. The indices are
+\emph{binary} if \(t_{pj}\in\{0,k_p,2k_p\}\) for every \(p,j\).
+Since \(w_j\bar w_j=e^2\), the phase \(w_j/\bar w_j=(w_j/e)^2\)
+is the square of a rational point on the unit circle. Its imaginary part
+agrees with \(d_j/e^2\) up to sign. The exponent difference at \(\pi_p\)
+in the phase is \(2(t_{pj}-k_p)\), so dividing the valuation row by
+\(2k_p\) gives \(M\). See \code{GlobalQuartetFactors.lean} and
+\code{CenterPhaseRelations.lean}.
+
+\begin{proposition}[Reduction of deficient rank]
+\label{prop:binary-index-mixed-point}
+Under the binary-index hypotheses above, if
+\(\operatorname{rank}_{\mathbb Q}M\le 3\), then there exist
+\(u,y,s\in\mathbb Q\) such that
+\[
+  \begin{gathered}
+    u\ne0,\qquad u^2\ne1,\qquad y^2=D(u^2),\qquad s^2=1+u^2,\\
+    D(X)=X^4-16X^3+126X^2+80X+1.
+  \end{gathered}
+\]
+\end{proposition}
+
+\begin{proof}[Proof outline]
+The rank bound for fitted primitive words gives
+\(\operatorname{rank}_{\mathbb Q}M\ge3\). A row of \(M\) has entries in
+\(\{-1,0,1\}\) and at most one zero. Indeed, a zero weight makes
+the Gaussian word divisible by \(p^{k_p}\), and a prime of the primitive
+center can divide at most one offset. Distinct entries give nonzero
+columns separated up to sign. Taking the \(3\times3\) cofactors of three
+independent rows gives a nonzero integral kernel vector with coefficients
+of absolute value at most four. The finite profile certificate, using
+the row restrictions and column separation, reduces its sorted primitive
+absolute values to
+\[
+\begin{gathered}
+  (0,1,1,1),\ (0,1,1,2),\ (1,1,2,2),\\
+  (1,1,1,1),\ (1,1,1,2),\ (1,1,2,3),\ (1,2,2,3),\ (1,2,3,4).
+\end{gathered}
+\]
+See \code{CenterRankThree.lean} and \code{BinaryDepthPhaseRows.lean}.
+
+At least four row types up to sign must occur. With at most three types,
+one could group the primes by type, conjugating the generators for
+negative rows and multiplying their \(k_p\)-th powers within each group.
+This recovers the original fitted words as products over three Gaussian
+blocks, to which the three-block exclusion applies. Each of the last
+five profiles in the display allows at most three row types. A signed
+\((0,1,1,1)\) profile is excluded by the small-exponent obstruction.
+For \((0,1,1,2)\) the position of the zero gives a corner--edge or
+edge--edge progression, both excluded by the physical projection
+identities. See \code{ThreeCompositeRowTypes.lean},
+\code{BinaryDepthPhaseTypes.lean}, and \code{BinaryDepthPhaseProfiles.lean}.
+
+For the remaining signed \((1,1,2,2)\) relation, orienting and ordering
+the columns gives exactly the four row types
+\[
+ (1,1,-1,0),\quad (1,1,0,-1),\quad
+ (1,-1,1,-1),\quad (1,-1,-1,1).
+\]
+Thus for each coefficient-\(2\) direction there is an odd center prime
+whose square divides that offset and which divides none of the other
+three. The phase relation gives projection equations for the two pairs.
+The rational-point tests for two corners and for two edges exclude both
+same-type placements of the coefficient-\(2\) directions. In a mixed
+placement, the prime at the doubled corner rules out the slope branch.
+In the high-pair circle equation it forces the denominator of the
+reduced real coordinate \(r\) to be divisible by that prime. The slope
+equation would then force the numerator to be divisible as well.
+The surviving branch gives the square
+\(4r^4-12r^3-15r^2+12r+12\). See
+\code{SquarefreeDoublePairRows.lean}, \code{SquarefreeDoublePairMixed.lean},
+and \code{SquarefreeDoublePair.lean}.
+
+Writing the high-pair circle coordinates as \((r,\tau)\), the actual
+Gaussian phases give a rational unit half-angle for \(r+i\tau\), allowing
+the sign choices of the projection test. Indeed, each supplied phase
+is a rational unit square and the projection equation recovers the
+high-pair phase as a product after the requisite coordinate reflections.
+With \(r=A^2-B^2\), \(\tau=2AB\), and \(A^2+B^2=1\), the parameter
+\(u=\tau/(1+r)=B/A\) gives \(1+u^2=1/A^2\). The quartic square
+transforms under the same parameter to \(D(u^2)\) by removal of a square
+denominator. The circle witness has \(r\tau\ne0\), giving
+\(u\ne0\) and \(u^2\ne1\). See \code{MixedPairHalfPhysical.lean} and
+\code{BinaryDepthPhase.lean}.
+\end{proof}
+
+\begin{proposition}[Simultaneous squares]
+\label{prop:binary-index-simultaneous-squares}
+For \(X\in\mathbb Q\), the three numbers \(X,\ 1+X,\ D(X)\) are all
+rational squares if and only if \(X=0\).
+\end{proposition}
+
+\begin{proof}[Proof outline]
+The first and third square conditions give an affine point on the
+genus-two curve \(C\) with affine equation
+\[
+    C:\quad Y^2=XD(X).
+\]
+Its smooth projective model has good reduction at \(7\) and a unique
+point \(\infty\) at infinity.
+Write \(X=m/n\) in lowest terms. If \(7\nmid n\), the squares \(X\) and
+\(1+X\) leave only \(X\equiv0,1\pmod7\), and \(D(1)=192\equiv3\pmod7\)
+excludes \(1\). In the remaining case \(Y\equiv0\pmod7\).
+If \(7\mid n\), the point reduces to \(\infty\) in the odd-degree
+model. Thus the square tests force the point into the residue disk of
+\((0,0)\) or \(\infty\). See \code{MixedGenusTwo.lean}.
+
+The two disks are resolved by a rank-one Chabauty argument. For
+\(J=\operatorname{Jac}(C)\), the descent on the affine ideal class
+group computes \(J(\mathbb Q)/2J(\mathbb Q)\) with representatives
+\(0,T,P,T+P\), where \(T=[(0,0)-\infty]\) and \(P\) has Mumford pair
+\((X^2-6X+1,22X-2)\). The descent uses function evaluation at the
+rational branch and in the quartic field defined by \(D\), with dyadic
+squareclass and real sign tests. The index four, the two-element
+rational \(2\)-torsion, and finite generation give rank one. The
+checked principal-divisor argument uses a relation between a nonzero
+multiple of the tested point difference and a multiple of \(11P-P\).
+See \code{MixedKummerPicardDescent.lean}, \code{MixedKummerIndex.lean},
+\code{MixedKummerTwoTorsion.lean}, and \code{MixedMordellWeilFinite.lean}.
+
+For the differential basis \(dX/(2Y), X\,dX/(2Y)\), the periods of
+\(11P-P\), divided by \(7\), reduce to \((1,6)\) modulo \(7\).
+A linear combination annihilating the exact period vector therefore
+has two \(7\)-adic unit coefficients. Its integral from the center of
+either tested disk to a rational point must vanish. The proof of this
+period identity uses one rational function for the principal relation.
+At each finite logarithm truncation the residues on the moving disk
+and the two disks supporting \(11P-P\) are identified with the
+corresponding global trace residues. Their sum vanishes, and the limit
+gives the integral identity. See \code{MixedAbelAnchor.lean},
+\code{MixedAbelSixResidues.lean}, and \code{MixedGenusTwoComplete.lean}.
+
+In the respective parameters \(q=Y\) and \(q=Y/X^3\), the annihilating
+differential has integral coefficients and a unit constant term.
+For \(q\in7\mathbb Z_7\) with \(q\ne0\), the linear term in its primitive
+has valuation \(v_7(q)\), while the terms of degree \(j\ge2\) have
+valuation at least \(jv_7(q)-v_7(j)>v_7(q)\). The integral can vanish
+only at the disk center. The only affine abscissa left by the two disk
+tests is \(X=0\), which satisfies all three square conditions. See
+\code{MixedAbelRelationDisk.lean} and \code{MixedChabautyDisk.lean}.
+\end{proof}
+
+\begin{theorem}[Binary-index rank four]
+Under the binary-index hypotheses above,
+\(\operatorname{rank}_{\mathbb Q}M=4\).
+\end{theorem}
+
+\begin{proof}
+A rank at most three would give the simultaneous squares at \(X=u^2\ne0\)
+by Proposition~\ref{prop:binary-index-mixed-point}, contrary to
+Proposition~\ref{prop:binary-index-simultaneous-squares}. There are four
+columns. This is the declaration \code{rank_four_of_binary_indices}.
+\end{proof}
+
+\begin{corollary}[Squarefree center root]
+If the primitive center root \(e\) is squarefree, every matrix from a
+fitted factorization as above has rank four, and \(e\) has at least four
+distinct prime divisors. More generally, suppose a magic grid of
+pairwise distinct positive squares has squarefree center root \(e\),
+and let \(w_j\) be any four Gaussian integers of norm \(e^2\) with
+\(|\operatorname{Im}(w_j^2)|=|d_j|\) in that grid. Then for all
+\((n_1,n_2,n_3,n_4)\in\mathbb Z^4\),
+\[
+  \left(\prod_{j=1}^4(w_j/\bar w_j)^{n_j}\right)^4=1
+  \quad\Longleftrightarrow\quad
+  n_1=n_2=n_3=n_4=0 .
+\]
+\end{corollary}
+
+\begin{proof}
+In the primitive grid, \(k_p=1\) at each prime, so every allowed index
+is binary. There is one row per prime divisor. For a grid at any scale,
+divide by the common square factor to reach a primitive grid with
+center root \(d\) dividing \(e\). Each word is divisible by the
+scale factor \(e/d\), and dividing preserves its phase. A phase product
+in the fourth roots of unity forces the exponent vector into the kernel
+of the normalized valuation matrix, which is trivial by rank four.
+Gaussian unit factors leave the fourth-power test invariant.
+The normalization is proved in \code{AllScalesPhaseNormalize.lean}.
+The file \code{MixedGenusTwoComplete.lean} proves
+\code{rank_four_of_squarefree} and \code{independent_phases_of_squarefree}.
+\end{proof}
+
+Rank four is a necessary condition on the indicated class of fitted
+grids. It leaves open the existence of grids with rank four and the
+behavior of centers whose indices include values outside the binary set.

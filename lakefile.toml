@@ -1,0 +1,16 @@
+name = "magic_square_of_squares"
+defaultTargets = ["MagicSquareOfSquares"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures.git"
+rev = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+
+[[lean_lib]]
+name = "MagicSquareResearch"
+srcDir = "lean"
+globs = ["MagicSquareResearch.+"]
+
+[[lean_lib]]
+name = "MagicSquareOfSquares"
+srcDir = "lean"

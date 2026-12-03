@@ -1,0 +1,30 @@
+# Magic square of nine squares
+
+Can nine **distinct positive integer squares** fill a 3 × 3 grid so that every row, column and both diagonals have the same sum? The existence question remains open. This repository collects arithmetic restrictions on any such grid, bounds on how many primitive grids can occur, and Lean 4 proofs of individual results. [Read the paper (PDF)](paper/Manuscript.pdf) · [Research notes and computations](research/README.md) · [Lean sources](lean/)
+
+## Results
+
+Write `e` for the positive square root of the center and `u` for the smallest of the nine positive roots. A board is primitive if its nine roots have greatest common divisor one.
+
+| Result | Scope | Paper |
+|---|---|---|
+| At least six distinct primes divide the product of the nine roots. The smallest root satisfies $4e^3<3u^{12}$, hence $e<u^4$. | Every primitive board. The six-prime proof uses the Lean-checked intermediate-index theorem for a center supported on three primes. | §2 |
+| On either congruent-number curve the three axis points are independent if $2e^2\le K_n^7$. With all eight progressions primitive, $2e^2\le K_n^{16}$ suffices. | $n$ is the squarefree part of the parallel step, $b_n=4n(6/\gcd(6,n))^2$ and $K_n=\sqrt{(b_n+1)^2+b_n^2}$. | §3 |
+| The number of primitive boards up to symmetry with $e\le E$ is $O(E^{3/8}(\log(2E))^{12})$. | In particular the set of possible primitive center roots has natural density zero. | §8 |
+| If at least $k$ of the eight additive progressions have root gcd one, the exponent is $3/(8\sqrt{2^{k-1}})$. | For $k=8$ this is about $0.03315$. The proof uses the finite group calculation supplied here and Carlson's classification of rational curves. | §8 |
+
+Section 9 lists formal declarations, including the five-prime lower bound and height and rank lemmas. The table of recorded Lean axiom dependencies covers these 24 declarations and the two intermediate-index declarations used in §2. The six-prime bound, the exponent 16 criterion and the counting theorems have written proofs. [Recorded axiom output](paper/lean-axioms.tsv) · [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/MagicSquares.lean) · [Finite group calculation](paper/orbifold/)
+
+## Reproduce the results
+
+The project pins Lean 4.33.1 and its dependencies. The Lean directory contains the build instructions and the formalization index. [Lean project](lean/)
+
+To typeset the paper, run the following in a TeX Live environment with pdfLaTeX. Both passes are needed for the theorem and bibliography references.
+
+```sh
+cd paper
+pdflatex -halt-on-error Manuscript.tex
+pdflatex -halt-on-error Manuscript.tex
+```
+
+The dated release includes the PDF and a two-file LaTeX archive. GitHub's full source archive also contains the Lean project and research supplements. [Download the release](https://github.com/i-kacba/magic-square-of-squares/releases/tag/v2026.12.03)

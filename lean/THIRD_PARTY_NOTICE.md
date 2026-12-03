@@ -1,0 +1,9 @@
+# Third-party Lean sources
+
+[ThreePrimeDoubleInteriorFourSquares.lean](MagicSquareResearch/ThreePrimeDoubleInteriorFourSquares.lean) adapts the four-square progression proof from Left to Solve's open-math-agents. Copyright 2026 Guillaume Baud and the Left to Solve contributors. The adaptation imports Mathlib, exposes the arithmetic lemma, and omits the Formal Conjectures wrapper. The original source SHA-256 recorded for the adaptation is `e1917660ffbbdd449cad10babafceddf4b76d4754b8a3438952a4f1fa6b6a53e`. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/75b0b55c0a347e1981bb8252613fa70dd3426df1/proofs/Erdos782.erdos_782.variants.no_four_term_ap.lean) · [Upstream notice](https://github.com/lefttosolve2/open-math-agents/blob/main/NOTICE) · [Apache License 2.0](LICENSE-APACHE-2.0)
+
+The project imports the statement of the open problem from Google DeepMind's Formal Conjectures under Apache-2.0. [Pinned source](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/MagicSquares.lean)
+
+The normal form in `Center` follows Andrew Bremner's *On squares of squares II*, equation (3). The examples based on Bremner's seven-square board trace back to *On squares of squares*. [Bremner II](http://www.multimagie.com/Bremner2.pdf#page=2) · [Bremner I](http://www.multimagie.com/Bremner1.pdf#page=2)
+
+The hourglass condition draws on Morgenstern's anti-closure problem and Brunori's right-triangle formulation. Several prime-support statements and filters formalize or extend Uwe Schwarz's work. The relevant modules identify the original claims in their comments. [Morgenstern](http://www.multimagie.com/English/Morgenstern11.htm) · [Brunori](https://github.com/google-deepmind/formal-conjectures/issues/8274) · [Schwarz](https://github.com/uwe-schwarz/magic-squares-of-squares)
