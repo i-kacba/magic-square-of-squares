@@ -1,0 +1,11 @@
+points 4 coords built 1 s; non-integral coefficient parts: 0
+basis 121 2 s
+t=1 kernel=117 log2||F||_1=0.0 (2nd 0.0) -> log10 e >= 1.27 [2s]
+t=2 kernel=109 log2||F||_1=1.0 (2nd 1.0) -> log10 e >= 2.99 [2s]
+t=3 kernel=97 log2||F||_1=2.0 (2nd 2.0) -> log10 e >= 4.71 [2s]
+t=4 kernel=81 log2||F||_1=3.0 (2nd 3.5) -> log10 e >= 6.43 [2s]
+t=5 kernel=61 log2||F||_1=4.0 (2nd 4.2) -> log10 e >= 8.15 [2s]
+t=6 kernel=38 log2||F||_1=4.2 (2nd 10.1) -> log10 e >= 10.12 [2s]
+t=7 kernel=11 log2||F||_1=33.2 (2nd 33.3) -> log10 e >= 3.41 [3s]
+order 8: kernel 0
+BEST (6, 38, 4.169925001442312, 10.1192893170958)

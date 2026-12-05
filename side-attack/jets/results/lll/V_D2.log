@@ -1,0 +1,13 @@
+coordinates 9 non-integral coefficients in (U,V): 0
+D 2 dim V_D (jets < N) 39
+[0s] t=1 kernel=38 log2||F||_1=1.0 -> log10 e >= -0.48
+[0s] t=2 kernel=36 log2||F||_1=1.0 -> log10 e >= -0.06
+[0s] t=3 kernel=33 log2||F||_1=2.0 -> log10 e >= 0.21
+[0s] t=4 kernel=29 log2||F||_1=2.0 -> log10 e >= 0.64
+[0s] t=5 kernel=24 log2||F||_1=3.0 -> log10 e >= 0.91
+[0s] t=6 kernel=20 log2||F||_1=3.0 -> log10 e >= 1.33
+[0s] t=7 kernel=15 log2||F||_1=4.6 -> log10 e >= 1.52
+[0s] t=8 kernel=9 log2||F||_1=4.6 -> log10 e >= 1.94
+[0s] t=9 kernel=5 log2||F||_1=6.9 -> log10 e >= 2.02
+[0s] t=10 kernel=3 log2||F||_1=10.1 -> log10 e >= 1.96
+BEST (9, 5, 6.857980995127572, 6.704106651695433)

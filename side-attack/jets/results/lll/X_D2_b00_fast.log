@@ -1,0 +1,12 @@
+coords 121 built in 12 s; nonintegral: 0
+V_1 eigen dims {(0, 0): 35, (0, 1): 29, (1, 0): 29, (1, 1): 28} 13 s
+block 00 basis 500 of 500 tries 3463 80 s
+t=24 kernel=422 log2||F||_1=17.6 (2nd 17.6) -> log10 e >= 6.13  [89s]
+t=26 kernel=409 log2||F||_1=20.5 (2nd 20.6) -> log10 e >= 6.54  [135s]
+t=28 kernel=395 log2||F||_1=23.4 (2nd 23.4) -> log10 e >= 6.95  [187s]
+t=30 kernel=380 log2||F||_1=25.6 (2nd 25.6) -> log10 e >= 7.47  [244s]
+t=32 kernel=366 log2||F||_1=28.4 (2nd 28.5) -> log10 e >= 7.89  [338s]
+t=34 kernel=351 log2||F||_1=31.7 (2nd 31.7) -> log10 e >= 8.24  [479s]
+t=36 kernel=335 log2||F||_1=34.8 (2nd 34.9) -> log10 e >= 8.62  [697s]
+t=38 kernel=318 log2||F||_1=38.3 (2nd 38.4) -> log10 e >= 8.94  [1009s]
+Interrupted system call ; error code 4

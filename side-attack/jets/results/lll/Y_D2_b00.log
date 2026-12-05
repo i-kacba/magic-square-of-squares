@@ -1,0 +1,14 @@
+coords 49 built in 0 s; nonintegral: 0
+V_1 eigen dims {(0, 0): 16, (0, 1): 11, (1, 0): 12, (1, 1): 10} 1 s
+block 00 basis 110 of 110 tries 511 2 s
+t=12 kernel=92 log2||F||_1=4.8 -> log10 e >= 2.99  [0s]
+t=14 kernel=86 log2||F||_1=6.5 -> log10 e >= 3.59  [1s]
+t=16 kernel=79 log2||F||_1=8.0 -> log10 e >= 4.20  [2s]
+t=18 kernel=71 log2||F||_1=9.6 -> log10 e >= 4.80  [3s]
+t=20 kernel=63 log2||F||_1=11.9 -> log10 e >= 5.31  [4s]
+t=22 kernel=54 log2||F||_1=15.5 -> log10 e >= 5.61  [6s]
+t=24 kernel=44 log2||F||_1=21.1 -> log10 e >= 5.60  [11s]
+t=26 kernel=33 log2||F||_1=31.2 -> log10 e >= 4.93  [14s]
+t=28 kernel=21 log2||F||_1=53.4 -> log10 e >= 2.44  [26s]
+t=30 kernel=8 log2||F||_1=142.4 -> log10 e >= -10.12  [40s]
+BEST (22, 54, 15.45693189094904, 5.61494347049081)

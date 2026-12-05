@@ -1,0 +1,19 @@
+coordinates 121 non-integral coefficients in (U,V): 0
+D 1 dim V_D (jets < N) 121
+t=1 kernel=120 log2||F||_1=0.0 -> log10 e >= 0.09
+t=2 kernel=118 log2||F||_1=0.0 -> log10 e >= 0.94
+t=3 kernel=115 log2||F||_1=1.0 -> log10 e >= 1.48
+t=4 kernel=111 log2||F||_1=1.6 -> log10 e >= 2.15
+t=5 kernel=106 log2||F||_1=1.6 -> log10 e >= 3.00
+t=6 kernel=100 log2||F||_1=1.6 -> log10 e >= 3.84
+t=7 kernel=93 log2||F||_1=5.8 -> log10 e >= 3.41
+t=8 kernel=85 log2||F||_1=3.8 -> log10 e >= 4.86
+t=9 kernel=76 log2||F||_1=6.5 -> log10 e >= 4.89
+t=10 kernel=66 log2||F||_1=6.7 -> log10 e >= 5.69
+t=11 kernel=55 log2||F||_1=9.9 -> log10 e >= 5.57
+t=12 kernel=45 log2||F||_1=12.3 -> log10 e >= 5.70
+t=13 kernel=32 log2||F||_1=19.5 -> log10 e >= 4.38
+t=14 kernel=20 log2||F||_1=25.2 -> log10 e >= 3.50
+t=15 kernel=7 log2||F||_1=68.9 -> log10 e >= -8.82
+t=16 kernel=1 log2||F||_1=122.9 -> log10 e >= -24.22
+BEST (12, 45, 12.26795708440284, 18.920301980288414)

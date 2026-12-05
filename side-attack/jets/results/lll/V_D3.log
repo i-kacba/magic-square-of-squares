@@ -1,0 +1,21 @@
+coordinates 9 non-integral coefficients in (U,V): 0
+D 3 dim V_D (jets < N) 111
+t=1 kernel=110 log2||F||_1=1.0 -> log10 e >= -0.57
+t=2 kernel=108 log2||F||_1=1.0 -> log10 e >= -0.29
+t=3 kernel=105 log2||F||_1=1.0 -> log10 e >= -0.01
+t=4 kernel=101 log2||F||_1=2.0 -> log10 e >= 0.17
+t=5 kernel=96 log2||F||_1=2.0 -> log10 e >= 0.46
+t=6 kernel=90 log2||F||_1=2.6 -> log10 e >= 0.68
+t=7 kernel=83 log2||F||_1=3.8 -> log10 e >= 0.84
+t=8 kernel=77 log2||F||_1=4.6 -> log10 e >= 1.04
+t=9 kernel=70 log2||F||_1=4.3 -> log10 e >= 1.35
+t=10 kernel=62 log2||F||_1=5.0 -> log10 e >= 1.56
+t=11 kernel=55 log2||F||_1=6.5 -> log10 e >= 1.69
+t=12 kernel=47 log2||F||_1=6.1 -> log10 e >= 2.02
+t=13 kernel=38 log2||F||_1=9.0 -> log10 e >= 2.01
+t=14 kernel=28 log2||F||_1=10.8 -> log10 e >= 2.11
+t=15 kernel=18 log2||F||_1=16.2 -> log10 e >= 1.85
+t=16 kernel=8 log2||F||_1=16.2 -> log10 e >= 2.13
+t=17 kernel=1 log2||F||_1=62.5 -> log10 e >= -2.24
+t=18 kernel=1 log2||F||_1=62.5 -> log10 e >= -1.96
+BEST (16, 8, 16.20181761666792, 7.071953712084582)

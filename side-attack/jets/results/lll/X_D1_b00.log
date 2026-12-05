@@ -1,0 +1,7 @@
+coords 121 built in 0 s; nonintegral: 0
+V_1 eigen dims {(0, 0): 35, (0, 1): 29, (1, 0): 29, (1, 1): 28} 0 s
+block 00 basis 35 of 35 tries 123 0 s
+t=8 kernel=25 log2||F||_1=3.6 -> log10 e >= 4.33  [0s]
+t=10 kernel=20 log2||F||_1=5.2 -> log10 e >= 5.53  [0s]
+t=12 kernel=14 log2||F||_1=11.5 -> log10 e >= 5.33  [0s]
+BEST (10, 20, 5.20945336562895, 5.52814377521472)

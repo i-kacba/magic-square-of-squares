@@ -1,0 +1,27 @@
+M=  7 r=1 raw3.5  12.17@70  15.56@114 17.69@158 limit 26.90
+M=  7 r=1 Cauchy  11.64@68  14.96@111 17.03@154 limit 26.03
+M=  7 r=2 raw3.5   7.92@49  10.40@80  11.96@112 limit 18.80
+M=  7 r=2 Cauchy   7.49@48   9.91@78  11.44@108 limit 18.12
+M= 35 r=2 raw3.5  20.64@59  25.93@96  29.23@133 limit 43.39
+M= 35 r=2 Cauchy  19.85@57  25.03@94  28.26@130 limit 42.13
+M= 35 r=3 raw3.5  16.39@48  20.77@78  23.50@108 limit 35.29
+M= 35 r=3 Cauchy  15.69@47  19.98@76  22.65@106 limit 34.19
+M= 35 r=4 raw3.5  13.85@41  17.69@67  20.08@94  limit 30.46
+M= 35 r=4 Cauchy  13.21@40  16.96@66  19.30@91  limit 29.46
+M=210 r=3 raw3.5  29.51@53  36.79@86  41.31@120 limit 60.67
+M=210 r=3 Cauchy  28.50@52  35.64@84  40.08@117 limit 59.06
+M=210 r=4 raw3.5  25.19@46  31.54@74  35.49@103 limit 52.44
+M=210 r=4 Cauchy  24.26@45  30.49@73  34.36@101 limit 50.98
+M=210 r=5 raw3.5  22.25@41  27.96@66  31.52@92  limit 46.83
+M=210 r=5 Cauchy  21.37@40  26.97@65  30.46@90  limit 45.46
+M=210 r=6 raw3.5  20.07@37  25.32@61  28.59@84  limit 42.68
+M=210 r=6 Cauchy  19.24@36  24.38@59  27.58@82  limit 41.39
+Cauchy with sharper real size at D=4: (15.018732976857743, 111)
+twist 00000000 2/3 roots 2 5 roots 8 5 rational roots 2
+twist 00010111 2/3 roots 2 5 roots 8 5 rational roots 2
+twist 00100110 2/3 roots 2 5 roots 8 5 rational roots 2
+twist 00110001 2/3 roots 2 5 roots 8 5 rational roots 2
+twist 10000101 2/3 roots 2 5 roots 8 5 rational roots 2
+twist 10010010 2/3 roots 2 5 roots 8 5 rational roots 2
+twist 10100011 2/3 roots 2 5 roots 8 5 rational roots 2
+twist 10110100 2/3 roots 2 5 roots 8 5 rational roots 2

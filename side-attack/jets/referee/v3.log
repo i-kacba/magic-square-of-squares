@@ -1,0 +1,4 @@
+exact deck-block dimensions: {0: {111: 1}}
+field Rational Field dimension 111 rank 111
+pivot counts by degree: {0: 1, 1: 2, 2: 3, 3: 4, 4: 5, 5: 6, 6: 7, 7: 6, 8: 7, 9: 8, 10: 7, 11: 8, 12: 9, 13: 10, 14: 10, 15: 10, 16: 7, 18: 1}
+nu 18 kernel at nu, nu-1, nu-2 [1, 1, 8]

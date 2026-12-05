@@ -1,0 +1,14 @@
+exact deck-block dimensions: {0: {9: 1}, 2: {4: 28}}
+assembled jet matrix (528, 121)
+field Rational Field dimension 121 rank 121
+pivot counts by degree: {0: 1, 1: 2, 2: 3, 3: 4, 4: 5, 5: 6, 6: 7, 7: 8, 8: 9, 9: 10, 10: 11, 11: 10, 12: 13, 13: 12, 14: 13, 15: 6, 16: 1}
+nu 16 kernel at nu, nu-1, nu-2 [1, 7, 20]
+restriction cutoff (nonaxes provisional): {(0, 1): 13, (1, 0): 13, (1, 1): 17, (1, -1): 17, (1, 2): 17, (1, -2): 17, (2, 1): 17, (2, -1): 17}
+nonzero restriction orders available on t=nu kernel: {(1, 1): [16, 18, 20, 22, 24, 26, 28, 30], (1, -1): [16, 18, 20, 22, 24, 26, 28, 30], (1, 2): [16, 18, 20, 22, 24, 26, 28, 30], (1, -2): [16, 18, 20, 22, 24, 26, 28, 30], (2, 1): [16, 18, 20, 22, 24, 26, 28, 30], (2, -1): [16, 18, 20, 22, 24, 26, 28, 30]}
+2-point cut 00010111 rank 121 nu 12
+2-point cut 00100110 rank 121 nu 10
+2-point cut 00110001 rank 121 nu 10
+2-point cut 10000101 rank 121 nu 10
+2-point cut 10010010 rank 121 nu 10
+2-point cut 10100011 rank 121 nu 12
+2-point cut 10110100 rank 121 nu 12

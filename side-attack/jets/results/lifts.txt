@@ -1,0 +1,66 @@
+twist types A (mod complement): 128
+types admitting a Q_5-lift: 32  a Q_l-lift for l=5,3,2: 8
+
+A = type-0  p' field size 1 []
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+     eta(ij order -1..1)=+++++++++ types AAAAAAAA field 1 []
+     eta(ij order -1..1)=+++-+-+++ types BABABAAA field 2 ['-1']
+     eta(ij order -1..1)=+-+++++-+ types ABABABAA field 2 ['-1']
+     eta(ij order -1..1)=+-+-+-+-+ types BBBBBBAA field 2 ['-1']
+     eta(ij order -1..1)=-+-+++-+- types BABBABBB field 1 []
+     eta(ij order -1..1)=-+--+--+- types AAABBBBB field 2 ['-1']
+     eta(ij order -1..1)=---+++--- types BBBAAABB field 2 ['-1']
+     eta(ij order -1..1)=----+---- types ABAABABB field 2 ['-1']
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+     eta(ij order -1..1)=+++++++++ types AAAAAAAA field 1 []
+     eta(ij order -1..1)=+---+---+ types CBCCBCAB field 2 ['-2']
+     eta(ij order -1..1)=-+-+++-+- types BABBABBB field 1 []
+     eta(ij order -1..1)=--+-+-+-- types CBCCBCBA field 2 ['-2']
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+     eta(ij order -1..1)=+++++++++ types AAAAAAAA field 1 []
+     eta(ij order -1..1)=-+-+++-+- types BABBABBB field 1 []
+
+A = ('c-1', 'c+1', 'd1', 'd2')  p' field size 2 ['2']
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+
+A = ('r+1', 'c+1', 'd1')  p' field size 2 ['2']
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+
+A = ('r+1', 'c-1', 'd2')  p' field size 2 ['2']
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+
+A = ('r+0', 'c+0', 'd1', 'd2')  p' field size 2 ['2']
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+
+A = ('r+0', 'c-1', 'c+0', 'c+1')  p' field size 2 ['2']
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+
+A = ('r+0', 'r+1', 'c+0', 'c+1', 'd2')  p' field size 2 ['2']
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+
+A = ('r+0', 'r+1', 'c-1', 'c+0', 'd1')  p' field size 2 ['2']
+  l=5: 8 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-1',)): 6}
+  l=3: 4 V-patterns x 128 sheets; by field: {(1, ()): 2, (2, ('-2',)): 2}
+  l=2: 2 V-patterns x 128 sheets; by field: {(1, ()): 2}
+
+all types admitting lifts at 5,3,2:
+  type-0: p'-field 1, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
+  ('c-1', 'c+1', 'd1', 'd2'): p'-field 2, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
+  ('r+1', 'c+1', 'd1'): p'-field 2, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
+  ('r+1', 'c-1', 'd2'): p'-field 2, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
+  ('r+0', 'c+0', 'd1', 'd2'): p'-field 2, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
+  ('r+0', 'c-1', 'c+0', 'c+1'): p'-field 2, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
+  ('r+0', 'r+1', 'c+0', 'c+1', 'd2'): p'-field 2, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
+  ('r+0', 'r+1', 'c-1', 'c+0', 'd1'): p'-field 2, #V-patterns 5/3/2 = 8/4/2, max conjugates 5/3/2 = 2/2/1
