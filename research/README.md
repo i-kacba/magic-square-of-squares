@@ -16,7 +16,7 @@ The problem asks for a $3\times3$ magic square of nine distinct positive integer
 
 ## Prime support and proof scope
 
-In the centered parametrization the four opposite pairs have displacements of magnitudes $\lvert a\rvert,\lvert b\rvert,\lvert a+b\rvert,\lvert a-b\rvert$. At least three distinct split primes divide $e$, where a split prime is $1\bmod4$. The six-prime condition concerns all nine roots together. Both the six-prime condition and the smallest-root inequality persist under integral common-root scaling.
+In the centered parametrization the four opposite pairs have displacements of magnitudes $\lvert a\rvert,\lvert b\rvert,\lvert a+b\rvert,\lvert a-b\rvert$. At least three distinct split primes divide $e$, where a split prime is $1\bmod4$; [Brown's MathPages note](https://www.mathpages.com/home/kmath417/kmath417.htm) had stated this earlier, with an argument covering central entries that are sums of two squares in at most four ways. The six-prime condition concerns all nine roots together. Both the six-prime condition and the smallest-root inequality persist under integral common-root scaling.
 
 The manuscript gives a written proof of the six-prime condition. It uses the intermediate Gaussian index at a center prime when exactly three primes divide $e$. In the last five-prime case an outside prime divides three roots on an outer arithmetic progression. The bound on its repeated power contradicts the required size of the midpoint. [Manuscript, §2](../paper/Manuscript.tex)
 

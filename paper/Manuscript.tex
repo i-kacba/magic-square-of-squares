@@ -18,7 +18,7 @@
 \raggedbottom
 \title{Arithmetic restrictions on a three-by-three\\ magic square of squares}
 \author{i-kacba}
-\date{Working manuscript $\cdot$ 3 December 2026}
+\date{Working manuscript $\cdot$ 3 December 2026, revised 5 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -135,7 +135,10 @@ that common divisor preserves all eight line sums up to scale and
 preserves distinctness. A prime is \emph{split} here if it is
 \(1\bmod 4\), so that it factors as \(\pi\bar\pi\) in \(\Z[i]\).
 In a primitive grid all prime divisors of \(e\) are split. At any scale
-at least three distinct split primes divide \(e\). If exactly three
+at least three distinct split primes divide \(e\). Brown \cite{brown}
+stated earlier that \(e\) must have more than two distinct prime
+divisors \(1\bmod4\); his argument covers central entries that are
+sums of two squares in at most four ways. If exactly three
 occur, their total multiplicity is at least five. Thus the first
 three-prime shapes to examine in a primitive grid are \(p^3qr\) and
 \(p^2q^2r\). Schwarz's calculations give restrictions for centers with
@@ -820,6 +823,13 @@ modulo \(8\), together with
 \((m,n)=(1,2),(1,4),(2,3),(4,5)\).
 Substitution realizes all four values. The integer cases are proved in
 \code{Smooth235Parameters.lean} and \code{Smooth235.lean}.
+This list is the \(\{2,3,5\}\) part of an earlier classification.
+Aebi \cite{aebi} proved that exactly six primitive Pythagorean
+triangles have an area with exactly three prime divisors, and remarked
+that the triangle of area \(6\) is the only one with exactly two.
+The four values above are \(4A/c^2\) for the triangles among these
+with area \(A=6,30,60,180\) supported on \(\{2,3,5\}\), where \(c\) is
+the hypotenuse.
 
 \begin{corollary}
 On every full grid at least three of the four absolute normalized
@@ -3654,7 +3664,9 @@ three marked points to a triple in a subgroup of \(E_1^3\) of rank
 Theorems~1.2 and 1.3 of Caro and Garcia-Fritz \cite{caro-garcia},
 using uniform Mordell--Lang \cite{ggk}, bound the number of such
 triples off the positive-dimensional cosets by \(C^{1+3r_n}\)
-for an absolute \(C>1\).
+for an absolute \(C>1\). Babanskyy \cite[Theorem~6(i)]{babanskyy}
+had already derived from these theorems that a fixed square class of
+the step admits only finitely many boards up to scale.
 For this equation the cosets in their classification either have an
 infinite coordinate, have \(X_0=0\), or have three equal abscissae.
 Indeed the units of \(\Z[i]=\operatorname{End}(E_1)\) act on \(x\)
@@ -3990,6 +4002,17 @@ root itself can still vary in all the unrestricted arguments here.
 Theorem~\ref{thm:step-class-count} counts completed boards on the
 rank-two stratum and gives a uniform estimate in the squarefree
 step class even without a height bound.
+Babanskyy \cite{babanskyy} proved two earlier and independent
+restrictions on the steps themselves rather than their classes.
+No step of a board has all its prime factors at most \(19\)
+\cite[Theorem~3(i)]{babanskyy}; this proof is computer-assisted and
+imports the complete \(S\)-unit count of von K\"anel and Matschke
+\cite{vkm} for the primes up to \(19\).
+A positive integer with at most three distinct prime factors is the
+common difference of at most one three-term progression of positive
+squares, so no step of a board has at most three distinct prime
+factors \cite[Theorem~2]{babanskyy}; the proof uses Aebi's
+classification \cite{aebi}.
 Corollary~\ref{cor:two-free-primes} gives an explicit cutoff at every
 axis rank when at most two primes outside a fixed set divide the nine
 roots. A third such prime can meet a third line of the additive array.
@@ -4200,6 +4223,17 @@ configurations. \href{https://github.com/uwe-schwarz/magic-squares-of-squares}{R
 \bibitem{ptz} P.~Pierrat, F.~Thiriet and P.~Zimmermann,
 \emph{Magic squares of squares}.
 \href{https://members.loria.fr/PZimmermann/papers/squares.pdf}{Paper}.
+\bibitem{babanskyy} O.~Babanskyy, \emph{Near-miss constructions,
+interaction surfaces, and prime-support obstructions for the
+\(3\times3\) magic square of squares}, preprint, 3 October 2026,
+Theorems~2, 3 and 6.
+\href{https://aixiv.online/abs/2610.00154}{aiXiv:2610.00154v1}.
+\bibitem{aebi} C.~Aebi, \emph{Pythagorean triples and Catalan's
+equation}, Elem. Math. 81 (2026), 71--72.
+\href{https://doi.org/10.4171/EM/563}{doi:10.4171/EM/563}.
+\bibitem{brown} K.~S.~Brown, \emph{Magic square of squares},
+MathPages, note kmath417, undated.
+\href{https://www.mathpages.com/home/kmath417/kmath417.htm}{Note}.
 \end{thebibliography}
 \end{document}
 
