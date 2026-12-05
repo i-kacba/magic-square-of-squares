@@ -1,0 +1,2 @@
+BATCH 17 22 20 first ((17, 4), (17, 14), (17, 16), (18, 11), (19, 2), (19, 12), (19, 18), (20, 9), (20, 17), (21, 2), (21, 8), (21, 16), (22, 1), (22, 7), (22, 9)) second count 78
+FINAL 17 22 20 {'excluded norm pair': 301, 'norm pair': 869, 'forms': 667392, 'no rational direction': 333696, 'rational form': 333696, 'rational third direction': 667392, 'unique third norm not fourth': 97328}

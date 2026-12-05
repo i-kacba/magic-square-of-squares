@@ -1,0 +1,11 @@
+CENSUS {'proportional simple rows': 5632, 'other rank loss': 2304, 'rank four': 8448} unmarked 352 marked 1056 marked sizes {8: 1056} unmarked sizes {24: 352}
+MODEL (7, -2) neighbour of marked orbit 224 unmarked 104 layout (((-2, 1, -2, -2), (1, -1, -1, -1), (1, -1, -1, 1), (1, 1, 1, 1)), (1, -1, 1, 1)) genera (1, 7) search core 587431972674421217641*u**4 - 905354302076576255882*u**2 + 472249342275907145041 content 5618 discriminant 587431972674421217641*u**4 - 905354302076576255882*u**2 + 472249342275907145041
+ANCHORS direct height 64 count 1 first [(Fraction(0, 1), Fraction(21731298679, 1))]
+ANCHORS reciprocal height 64 count 0 first []
+QUOTIENT CONIC direct coefficients (472249342275907145041, -905354302076576255882, 587431972674421217641) anchors 3 directions 20090
+QUOTIENT CONIC reciprocal coefficients (587431972674421217641, -905354302076576255882, 472249342275907145041) anchors 2 directions 20089
+QUOTIENT LIFTS TO T 1
+POINT SAMPLE [Fraction(0, 1)]
+LIFT TOTAL anchor height 64 secant slope height 128 tangent steps per anchor 3 {'rational directions tested': 1, 'Q trivial norm': 1}
+GUIDED REAL (1410, -1399) 3945301
+GUIDED modulus 2809 coordinate range (2, 8192) {'primitive opposite-parity magnitudes': 18219, 'fixed fibres': 6338, 'real noncolliding fixture': 1}

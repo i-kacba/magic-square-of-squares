@@ -1,0 +1,7 @@
+125cf96401b38ae01dd3e632809e6a7a64c42c961964afa2038e45dd1af43850  OneInteriorFourThreeHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.OneInteriorFourThree.first_norm_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OneInteriorFourThree.last_norm_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OneInteriorFourThree.corner_height_of_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OneInteriorFourThree.center_height_of_fit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+'MagicSquares.Witness.Elliptic.collinear_doubles_no_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.Elliptic.no_progression_in_horizontal_double_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.Elliptic.e210_double_secant_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.e210_secant_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.e210_seed_squareclass_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

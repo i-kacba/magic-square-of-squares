@@ -1,0 +1,43 @@
+FORMS 4608 UNIQUE 1152 multiplicities [(4, 1152)]
+PROFILES [((((0, 1), 1), ((2, 0), 1), ((6, 7), 1)), 48), ((((0, 1), 1), ((2, 0), 3), ((2, 7), 1)), 48), ((((0, 2), 1), ((1, 0), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((8, 6), 1)), 288), ((((0, 2), 3), ((1, 0), 1), ((7, 2), 1)), 48), ((((0, 2), 3), ((7, 2), 1)), 48), ((((0, 2), 3), ((8, 2), 1)), 288), ((((2, 0), 1), ((6, 7), 1)), 48), ((((2, 0), 1), ((6, 8), 1)), 288), ((((2, 0), 3), ((2, 7), 1)), 48), ((((2, 0), 3), ((2, 8), 1)), 288), ((((8, 8), 1),), 3072)]
+FACTORS 1156 BIDEGREES [((0, 1), 1), ((0, 2), 1), ((1, 0), 1), ((2, 0), 1), ((2, 7), 24), ((2, 8), 72), ((6, 7), 24), ((6, 8), 72), ((7, 2), 24), ((7, 6), 24), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+LOW (0, 1) 96 t
+LOW (0, 2) 768 t**2 + 1
+LOW (1, 0) 96 s
+LOW (2, 0) 768 s**2 + 1
+ORBITS 144 [(((2, 7), 8), 6), (((2, 8), 8), 18), (((6, 7), 8), 6), (((6, 8), 8), 18), (((8, 8), 8), 96)]
+LOCAL [(('axis', (0, 1)), 1), (('axis', (0, 2)), 1), (('axis', (1, 0)), 1), (('axis', (2, 0)), 1), (('dyadic', 2, (2, 7)), 12), (('dyadic', 2, (6, 7)), 12), (('dyadic', 2, (7, 2)), 12), (('dyadic', 2, (7, 6)), 12)] SURVIVING [((2, 7), 12), ((2, 8), 72), ((6, 7), 12), ((6, 8), 72), ((7, 2), 12), ((7, 6), 12), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+RAMIFICATION 49 (169, 43, 100, 8, 0, 101) independent square branches True
+RAMIFICATION 51 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 61 (45, 12, 38, 8, 0, 101) independent square branches True
+RAMIFICATION 62 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 63 (125, 32, 78, 8, 0, 101) independent square branches True
+RAMIFICATION 66 (53, 14, 42, 8, 0, 101) independent square branches True
+RAMIFICATION 68 (117, 30, 74, 8, 0, 101) independent square branches True
+RAMIFICATION 69 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 70 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 71 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 74 (53, 14, 42, 8, 0, 101) independent square branches True
+RAMIFICATION 75 (53, 14, 42, 8, 0, 101) independent square branches True
+RAMIFICATION 76 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 77 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 82 (125, 32, 78, 8, 0, 101) independent square branches True
+RAMIFICATION 84 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 86 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 90 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 91 (117, 30, 74, 8, 0, 101) independent square branches True
+RAMIFICATION 92 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 93 (45, 12, 38, 8, 0, 101) independent square branches True
+RAMIFICATION 95 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 97 (117, 30, 74, 8, 0, 101) independent square branches True
+RAMIFICATION 98 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 99 (125, 32, 78, 8, 0, 101) independent square branches True
+RAMIFICATION 119 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 120 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION 121 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 122 (161, 41, 96, 8, 0, 101) independent square branches True
+RAMIFICATION 131 (125, 32, 78, 8, 0, 101) independent square branches True
+RAMIFICATION 141 (117, 30, 74, 8, 0, 101) independent square branches True
+RAMIFICATION 142 (45, 12, 38, 8, 0, 101) independent square branches True
+RAMIFICATION 143 (153, 39, 92, 8, 0, 101) independent square branches True
+RAMIFICATION TOTAL {'at least 29': 33}

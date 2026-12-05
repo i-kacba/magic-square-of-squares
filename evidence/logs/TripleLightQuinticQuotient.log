@@ -1,0 +1,13 @@
+'MagicSquareCenter.TripleLightQuinticQuotient.minus_two_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.double_root_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.discriminant_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.quotient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.at_minus_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.at_double_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.quartic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

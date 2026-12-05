@@ -1,0 +1,10 @@
+d=2 H=128 square_count=33024 progressions=41423 max_deviations=26 examples=0
+d=3 H=128 square_count=33024 progressions=38245 max_deviations=30 examples=0
+d=-1 H=128 square_count=33024 progressions=41848 max_deviations=49 examples=0
+d=-3 H=128 square_count=33024 progressions=23781 max_deviations=17 examples=0
+d=5 H=128 square_count=33024 progressions=29982 max_deviations=22 examples=0
+d=-2 H=128 square_count=33024 progressions=37871 max_deviations=25 examples=0
+d=6 H=128 square_count=33024 progressions=22547 max_deviations=22 examples=0
+d=7 H=128 square_count=33024 progressions=19885 max_deviations=24 examples=0
+d=13 H=128 square_count=33024 progressions=18354 max_deviations=13 examples=0
+d=17 H=128 square_count=33024 progressions=18865 max_deviations=16 examples=0

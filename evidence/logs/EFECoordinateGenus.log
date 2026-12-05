@@ -1,0 +1,22 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+1a848fe8c8b34986c5428ef7954165c4a9658d56a7c18eb28b24af8a12152bc7  lean/MagicSquareResearch/EFECoordinateGenus.lean
+'ThreePrimeResidual.EFECoordinateGenus.aligned_A_factor' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.flip_t' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.rotate_A' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.rotate_C' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.projection_identity' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.cubic_discriminant' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.squarefree_certificate_mod_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.homogeneous_dehomogenization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.saturated_frame_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.formal_tail_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateGenus.frame_A_projected_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

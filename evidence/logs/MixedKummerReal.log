@@ -1,0 +1,14 @@
+'MagicSquareCenter.MixedKummerReal.lowerReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerReal.avoids_t_of_degree_lt_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedKummerReal.lowerReal_named_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerReal.rational_mumford_value_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedKummerReal.realSign_of_real_squareclass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedKummerReal.realSign_of_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

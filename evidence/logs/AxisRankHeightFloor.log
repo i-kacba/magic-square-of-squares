@@ -1,0 +1,3 @@
+'AxisRankDuplication.first_denominator_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankDuplication.second_numerator_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankDuplication.height_lower_of_area' depends on axioms: [propext, Classical.choice, Quot.sound]

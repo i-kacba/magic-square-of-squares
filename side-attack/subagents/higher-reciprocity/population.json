@@ -1,0 +1,17 @@
+{
+  "both_known_lines_primitive": 10021,
+  "centers_with_offsets": 284056,
+  "centers_with_two_offsets": 104273,
+  "eligible_at_200000": 43544,
+  "eligible_centers": 13028,
+  "eligible_pairs": 100113,
+  "known_5": 99905,
+  "known_5_at_200000": 43392,
+  "known_6": 208,
+  "known_6_at_200000": 152,
+  "max_center": 400000,
+  "nonpositive_pairs": 336840,
+  "nonzero_progressions": 733932,
+  "pairs_before_primitivity": 1993243,
+  "primitive_pairs": 436953
+}

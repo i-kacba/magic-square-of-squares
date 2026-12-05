@@ -1,0 +1,11 @@
+lean/MagicSquareResearch/MixedKummerDuplicationForms.lean:50:48: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/MagicSquareResearch/MixedKummerDuplicationForms.lean:65:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedKummerDuplication.surface_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerDuplication.theta_values' depends on axioms: [propext, Classical.choice, Quot.sound]

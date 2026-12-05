@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/MixedCantorGeneral.lean:56:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedCantorGeneral.lean:62:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedCantorGeneral.lean:64:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedCantorGeneral.exists_reduced_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

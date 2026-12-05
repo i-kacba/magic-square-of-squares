@@ -1,0 +1,8 @@
+model 1 1 1309 66759 6349959
+torsion image [(1, 1, 1), (119, 1, 119), (231, 231, 1), (561, 231, 119)]
+P 1 1 80 image (1309, 385, 85) independent True size 8
+P 3 7 7560 image (561, 330, 170) independent True size 16
+model 2 -1 2618 -267036 -25399836
+torsion image [(-231, -231, 1), (-119, 1, -119), (1, 1, 1), (561, -231, -119)]
+P 27 14 43470 image (561, 165, 85) independent True size 8
+image lower sizes 16 8 product 128

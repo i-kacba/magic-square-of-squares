@@ -1,0 +1,8 @@
+869829dd6f38aefdcf6246e82281d3fcd8d40675c8b9b59618b296f69c6a57b6  MixedCantorLog.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedCantorLog.regular_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorLog.first_order_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorLog.delta_eq_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorLog.normalized_log_forty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorLog.exists_unit_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]

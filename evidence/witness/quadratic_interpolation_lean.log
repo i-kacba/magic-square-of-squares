@@ -1,0 +1,13 @@
+'MagicSquares.Witness.QuadraticInterpolation.determinant_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.QuadraticInterpolation.chord_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.QuadraticInterpolation.quadratic_norm' depends on axioms: [propext]
+'MagicSquares.Witness.QuadraticInterpolation.recover_square_from_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.QuadraticInterpolation.control_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

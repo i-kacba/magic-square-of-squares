@@ -1,0 +1,10 @@
+'MagicSquareCenter.EdgeBinaryQuartic.first_bit_block_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.first_bit_blocks_coprime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.prime_dvd_first_bit_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.corner_quotients_of_first_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

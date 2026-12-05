@@ -1,0 +1,7 @@
+'ThreePrimeResidual.EFEComposite.realization_of_aggregates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.efe_row_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.factor_efe_aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.coprime_aggregateNorm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.aggregate_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.aggregate_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.aggregate_norm_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+49be69c7fb6e431ce16bbe800b0519d0dc2754ac23a8cf7c3e2a2ce3e1d5f3a9  MixedCantorLogDisk.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedCantorLog.disk_uniqueness_of_rank_one_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

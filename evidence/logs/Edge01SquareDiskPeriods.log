@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.parameter_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.primitive_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.parameter_zero_of_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.disk_of_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

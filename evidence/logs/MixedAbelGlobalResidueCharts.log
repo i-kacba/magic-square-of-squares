@@ -1,0 +1,27 @@
+'MagicSquareCenter.MixedAbelGlobalResidue.sum_curve_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean/MagicSquareResearch/MixedAbelGlobalResidueCharts.lean:159:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'MagicSquareCenter.MixedAbelGlobalResidue.exists_chart_at_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.exists_chart_at_ordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.exists_quintic_residue_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.exists_unramified_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.exists_ramified_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.exists_infinity_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

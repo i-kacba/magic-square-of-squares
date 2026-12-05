@@ -1,0 +1,18 @@
+000111111 n 124 features 4872 preselected 2045 holdout 62 held 1963 finite-census-p 0.0007008583887882496
+descriptive only 001011111 7 features 5162
+001101111 n 63 features 4730 preselected 2275 holdout 31 held 2156 finite-census-p 0.014372822299651566
+001110111 n 48 features 5162 preselected 2385 holdout 24 held 2215 finite-census-p 0.056451612903225805
+001111011 n 71 features 5162 preselected 2229 holdout 36 held 2150 finite-census-p 0.012719703977798338
+001111101 n 1911 features 5310 preselected 2167 holdout 512 held 2167 finite-census-p 1.7017857188068666e-15
+001111110 n 1040 features 5310 preselected 2101 holdout 512 held 2096 finite-census-p 3.269305835881129e-22
+010101111 n 39 features 4872 preselected 2300 holdout 19 held 1973 finite-census-p 0.06461538461538463
+010111011 n 1031 features 5310 preselected 2122 holdout 512 held 2122 finite-census-p 1.2149473074670672e-22
+010111101 n 58 features 5162 preselected 2177 holdout 29 held 2039 finite-census-p 0.06072874493927124
+011100111 n 95 features 4872 preselected 2171 holdout 48 held 1892 finite-census-p 0.0028644456196016215
+011101110 n 2103 features 4730 preselected 1673 holdout 512 held 1673 finite-census-p 3.346825150735447e-15
+011110101 n 2412 features 4872 preselected 618 holdout 512 held 617 finite-census-p 1.2275295188444154e-14
+descriptive only 011110111 1 features 8316
+101001111 n 27 features 4730 preselected 2490 holdout 13 held 2006 finite-census-p 0.27777777777777773
+101010111 n 872 features 5310 preselected 2200 holdout 436 held 2178 finite-census-p 8.355622026533017e-20
+101101101 n 14 features 4452 preselected 2138 holdout 7 held 1891 finite-census-p 0.30000000000000004
+{'raw_features': 88334, 'bonferroni_5pc': np.int64(10853), 'bonferroni_and_no_census_exceptions': 10847} post-discovery_tests 31091

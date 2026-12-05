@@ -1,0 +1,63 @@
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:46:114: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:50:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:121:45: warning: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:136:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:141:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:178:93: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:178:123: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:179:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:179:122: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:180:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:180:124: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:181:93: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:181:123: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:196:58: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:196:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:205:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:206:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:210:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryComparison.lean:211:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.Physical.Binary.compare_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.skew_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

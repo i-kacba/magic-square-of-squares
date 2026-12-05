@@ -1,0 +1,8 @@
+'MagicSquares.Witness.Rotation.imag_is_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.square_phase_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.square_phase_imag_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.square_phase_iff_half_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.square_rotation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.common_square_rotation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.unit_sum_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.corners_of_completed_triple' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFERungeAC.curve_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERungeAC.bounded_value' depends on axioms: [propext, Classical.choice, Quot.sound]

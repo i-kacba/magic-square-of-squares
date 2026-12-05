@@ -1,0 +1,78 @@
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:23:34: warning: This simp argument is unused:
+  coeff_C_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quadratic, coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:24:34: warning: This simp argument is unused:
+  coeff_C_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quadratic, coeff_X_pow, coeff_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:24:46: warning: This simp argument is unused:
+  coeff_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quadratic, coeff_X_pow, coeff_C_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:27:34: warning: This simp argument is unused:
+  coeff_C_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quadratic, coeff_X_pow, coeff_X, coeff_C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:27:46: warning: This simp argument is unused:
+  coeff_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quadratic, coeff_X_pow, coeff_C_mul, coeff_C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:27:54: warning: This simp argument is unused:
+  coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quadratic, coeff_X_pow, coeff_C_mul, coeff_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:30:24: warning: This simp argument is unused:
+  show n ≠ 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, quadratic, coeff_X_pow, coeff_C_mul, coeff_X, coeff_C, show n ≠ 0 by omega, show n ≠ 2 by omega,
+    show 2 ≠ n by omega, show 1 ≠ n by omega, show 0 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:31:6: warning: This simp argument is unused:
+  show 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, quadratic, coeff_X_pow, coeff_C_mul, coeff_X, coeff_C, show n ≠ 0 by omega, show n ≠ 1 by omega,
+    show n ≠ 2 by omega, show 1 ≠ n by omega, show 0 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelCantorTransfer.lean:31:42: warning: This simp argument is unused:
+  show 0 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, quadratic, coeff_X_pow, coeff_C_mul, coeff_X, coeff_C, show n ≠ 0 by omega, show n ≠ 1 by omega,
+    show n ≠ 2 by omega, show 2 ≠ n by omega, show 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.lift_quad_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.certified_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.certified_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.certified_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

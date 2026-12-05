@@ -1,0 +1,10 @@
+'MagicSquares.Witness.TangentConic.five_tangent_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.TangentConic.conflicting_square_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.TangentConic.conflicting_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.TangentConic.discriminant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.TangentConic.four_tangent_seed_arithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.TangentConic.best_control' depends on axioms: [propext, Classical.choice, Quot.sound]

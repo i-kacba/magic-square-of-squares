@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFERunge.binary_cases_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.square_of_efe_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/ThreePrimeAlignedCorner.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'ThreePrimeResidual.Physical.aligned_keys_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.excluded_lower_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.first_corner_aligned_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

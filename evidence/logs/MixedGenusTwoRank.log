@@ -1,0 +1,15 @@
+ce8bd62e986b9d34b1d3e0b6cd564f79178f0e15a84212529cb06f11b3641b0e  MixedGenusTwoRank.gp
+2.17.4
+Field discriminant, signature, class number: [-31968, [2, 1], 1]
+Certified unit coordinates: [[1, 0, 0]~, [0, 1, 0]~]
+Factorization mod 37: [Mod(1, 37)*x + Mod(26, 37), 2; Mod(1, 37)*x^2 + Mod(6, 37)*x + Mod(26, 37), 1]
+Dyadic root certificate: [4, 16, 751456, 5, 21, 18424064]
+Dyadic image basis: [[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1], [0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1]]
+Coordinates of global basis: [[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1], [0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0], [0, 0, 0, 1, 0, 1, 0, 1, 1, 1, 1]]
+Global masks after the dyadic and real tests: [0, 3, 4, 7]
+Jacobian orders at 5, 7, 17: [32, 40, 348]
+Torsion and rational divisor 2-classes: [[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1], [0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0]]
+D mod 49: [x^2 + 43*x + 1, 22*x + 47]
+41D mod 49: [x^2 + 15*x + 8, 29*x + 5]
+Log(40D) / 7 mod 7: [4, 3]
+Mixed genus two certificate passed

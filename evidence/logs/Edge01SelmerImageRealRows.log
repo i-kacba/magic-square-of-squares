@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageReal.fullTwo_real_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageReal.fullTwo_real_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageReal.fullTwo_real_reduce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

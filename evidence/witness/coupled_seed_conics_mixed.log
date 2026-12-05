@@ -1,0 +1,6 @@
+CATALOGUES pencil=46 tangent=52
+CENSUS {'two_common_pairs': 702, 'opposed_anchor_choices': 382} pools {True: 52, False: 330}
+RECIPE 0 ((Fraction(41496, 180625), Fraction(5544, 7225)), (Fraction(-165777493874348472229136541336, 175776234831002738643040275625), Fraction(-315414941659721512726177104, 7031049393240109545721611025)), 'Bremner', 'pencil', (1, 3), (0, -1), (2, 1))
+ELIMINANT_CONTROL 0 first 1 2 (31, (8, 8, 1, 19, 2, 24, 10, 27, 10, 18, 7, 10, 21, 8, 7, 8, 12))
+RECIPE 1 ((Fraction(41496, 180625), Fraction(5544, 7225)), (Fraction(-357422117241521550107356612746216, 470057065141764956110214386575625), Fraction(4345471717877880025758507319776, 18802282605670598244408575463025)), 'Bremner', 'tangent', (1, 3), (2, -1), (0, 1))
+TOTAL 0 2 {'plane_rank_6': 4, 'resultants': 48, 'degree_16': 48, 'eliminant_modular_exclusion': 40, 'sieve_projective_parameters': 179668, 'sieve_exact_parameters': 3289}

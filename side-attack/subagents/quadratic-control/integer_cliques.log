@@ -1,0 +1,3 @@
+N=2000000 edges=3209616 triangles=21034 primitive_triangles=234 K4=0 balanced_K4=0
+N=20000000 edges=37911897 triangles=212483 primitive_triangles=627 K4=0 balanced_K4=0
+N=50000000 edges=100566046 triangles=532019 primitive_triangles=918 K4=0 balanced_K4=0

@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.unreduced_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.chart_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.reduced_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

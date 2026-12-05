@@ -1,0 +1,7 @@
+7b2f64324a1e27624a81b54650ae5e65c7ee6d325e64e13234d8a6ca0513df64  ThreePrimeStageThreeBounds.lean
+lean/MagicSquareResearch/ThreePrimeStageThreeBounds.lean:50:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.StageThree.lower_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageThree.first_middle_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageThree.first_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

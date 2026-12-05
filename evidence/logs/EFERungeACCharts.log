@@ -1,0 +1,8 @@
+'ThreePrimeResidual.EFERunge.AC.identityXAppp' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.AC.identityYAppp' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.AC.identityXAppm' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.AC.identityYAppm' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.AC.identityXCmpp' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.AC.identityYCmpp' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.AC.identityXCmmm' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.AC.identityYCmmm' depends on axioms: [propext, Quot.sound]

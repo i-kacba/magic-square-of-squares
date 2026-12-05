@@ -1,0 +1,3 @@
+CORNER P (6, 1) 37 i mod p^3 9466 rank determinant -20
+CORNER LOCAL REAL (5336, 1229) 29983337 p^3 residue 9 modular directions {256: ((1, 64), (1, 16)), 3: ((1, 0), (1, 0)), 5: ((1, 0), (1, 0)), 7: ((0, 1), (1, 0)), 11: ((1, 5), (1, 5)), 13: ((1, 0), (1, 4)), 17: ((1, 0), (1, 16)), 19: ((1, 5), (1, 2)), 23: ((1, 0), (1, 0)), 29: ((1, 0), (1, 9)), 31: ((1, 7), (1, 30))}
+CORNER RESULT x range (2, 8192) local and real fixture True {'prime norm satisfying p^2': 14168, 'surviving p^3': 3525, 'local fixture rejected modulo 11': 542, 'local fixture rejected modulo 23': 154, 'local fixture rejected modulo 13': 642, 'local fixture rejected modulo 17': 79, 'local fixture rejected modulo 29': 26, 'local fixture rejected modulo 31': 3}

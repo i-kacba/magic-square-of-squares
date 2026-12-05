@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.norm_identities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.fourth_norms01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.collision_kummer_pair01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.rational_trace_tests01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

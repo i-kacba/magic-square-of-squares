@@ -1,0 +1,9 @@
+lean/MagicSquareResearch/EFERungeForms.lean:51:14: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [z, norm_pow, hu, hv, hw, Complex.norm_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.EFERunge.bounded_physical_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.bounded_composite_value' depends on axioms: [propext, Classical.choice, Quot.sound]

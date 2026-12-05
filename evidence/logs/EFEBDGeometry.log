@@ -1,0 +1,16 @@
+B 1 1 1 disc_degree 48 squarefree_part 48 prime 13 fiber_at_zero y*(y**2 + 1) node_cone -
+B 1 1 -1 disc_degree 48 squarefree_part 48 prime 13 fiber_at_zero -y*(y**2 + 1) node_cone -
+B 1 -1 1 disc_degree 48 squarefree_part 48 prime 13 fiber_at_zero y*(y**2 + 1) node_cone -
+B 1 -1 -1 disc_degree 48 squarefree_part 48 prime 13 fiber_at_zero -y*(y**2 + 1) node_cone -
+B -1 1 1 disc_degree 48 squarefree_part 48 prime 5 fiber_at_zero -y*(y - 1)*(y + 1) node_cone -
+B -1 1 -1 disc_degree 48 squarefree_part 48 prime 5 fiber_at_zero y*(y - 1)*(y + 1) node_cone -
+B -1 -1 1 disc_degree 48 squarefree_part 48 prime 5 fiber_at_zero -y*(y - 1)*(y + 1) node_cone -
+B -1 -1 -1 disc_degree 48 squarefree_part 48 prime 5 fiber_at_zero y*(y - 1)*(y + 1) node_cone -
+D 1 1 1 disc_degree 46 squarefree_part 44 prime 7 fiber_at_zero 2*y**2 + 1 node_cone y*(x - 2*y)
+D 1 1 -1 disc_degree 46 squarefree_part 44 prime 7 fiber_at_zero 2*y**2 - 1 node_cone y*(x - 2*y)
+D 1 -1 1 disc_degree 46 squarefree_part 44 prime 7 fiber_at_zero 2*y**2 + 1 node_cone -y*(x + 2*y)
+D 1 -1 -1 disc_degree 46 squarefree_part 44 prime 7 fiber_at_zero 2*y**2 - 1 node_cone -y*(x + 2*y)
+D -1 1 1 disc_degree 46 squarefree_part 44 prime 5 fiber_at_zero 1 - 2*y**2 node_cone -y*(x - 2*y)
+D -1 1 -1 disc_degree 46 squarefree_part 44 prime 5 fiber_at_zero -2*y**2 - 1 node_cone -y*(x - 2*y)
+D -1 -1 1 disc_degree 46 squarefree_part 44 prime 5 fiber_at_zero 1 - 2*y**2 node_cone y*(x + 2*y)
+D -1 -1 -1 disc_degree 46 squarefree_part 44 prime 5 fiber_at_zero -2*y**2 - 1 node_cone y*(x + 2*y)

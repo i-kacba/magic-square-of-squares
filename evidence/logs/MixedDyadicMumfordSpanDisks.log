@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedDyadicMumfordSpan.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicMumfordSpan.split_disks' depends on axioms: [propext, Classical.choice, Quot.sound]

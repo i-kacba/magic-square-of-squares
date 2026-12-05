@@ -1,0 +1,3 @@
+'MagicSquareCorner.box_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner.corner24_forces_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner.grid_corner_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]

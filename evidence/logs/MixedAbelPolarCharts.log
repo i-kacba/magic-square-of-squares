@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedAbelPolar.zero_polar_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelPolar.anchor_polar_data' depends on axioms: [propext, Classical.choice, Quot.sound]

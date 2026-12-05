@@ -1,0 +1,1 @@
+'ThreePrimeResidual.EFEExceptional.first_negative_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

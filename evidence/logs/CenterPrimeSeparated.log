@@ -1,0 +1,2 @@
+'MagicSquareCenter.PrimeSlopes.exists_unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PrimeSlopes.exists_separated_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

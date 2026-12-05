@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.kummerBranchValue_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.kummerBranchValue_of_eval_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.monic_principal_kummer_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.monic_principal_branch_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,18 @@
+'MagicSquareCenter.TripleLightQuinticQuotient.square_function_fibres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.quotient_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.square_tests_by_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.vertical_fibres_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.first_even_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.second_even_sextic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

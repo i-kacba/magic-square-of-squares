@@ -1,0 +1,7 @@
+'MagicSquareSlope.slope_separating_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSlope.slope_den_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSlope.normalized_slope_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSlope.model_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSlope.slope_j_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSlope.slope_forms_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSlope.slope_denominator_height' depends on axioms: [propext, Classical.choice, Quot.sound]

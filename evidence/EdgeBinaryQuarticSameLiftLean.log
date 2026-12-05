@@ -1,0 +1,13 @@
+lean/MagicSquareResearch/EdgeBinaryQuarticSameLift.lean:67:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EdgeBinaryQuarticSameLift.lean:81:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EdgeBinaryQuarticSameLift.lean:86:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.EdgeBinaryQuartic.integral_lift_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.signed_corners_of_integral_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

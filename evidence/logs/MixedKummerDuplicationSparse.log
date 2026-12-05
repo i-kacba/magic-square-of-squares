@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/MixedKummerDuplicationSparse.lean:86:28: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

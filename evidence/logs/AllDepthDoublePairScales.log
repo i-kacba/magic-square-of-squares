@@ -1,0 +1,6 @@
+'MagicSquareCenter.AllDepthDoublePair.signed_double_pair_not_mem_torsion_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.AllDepthDoublePair.no_double_pair_of_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

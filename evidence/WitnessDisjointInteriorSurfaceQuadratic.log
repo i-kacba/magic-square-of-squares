@@ -1,0 +1,33 @@
+FORMS 4608 UNIQUE 1152 multiplicities [(4, 1152)]
+PROFILES [((((0, 1), 1), ((2, 0), 1), ((6, 7), 1)), 48), ((((0, 1), 1), ((2, 0), 3), ((2, 7), 1)), 48), ((((0, 2), 1), ((1, 0), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((8, 6), 1)), 288), ((((0, 2), 3), ((1, 0), 1), ((7, 2), 1)), 48), ((((0, 2), 3), ((7, 2), 1)), 48), ((((0, 2), 3), ((8, 2), 1)), 288), ((((2, 0), 1), ((6, 7), 1)), 48), ((((2, 0), 1), ((6, 8), 1)), 288), ((((2, 0), 3), ((2, 7), 1)), 48), ((((2, 0), 3), ((2, 8), 1)), 288), ((((8, 8), 1),), 3072)]
+FACTORS 1156 BIDEGREES [((0, 1), 1), ((0, 2), 1), ((1, 0), 1), ((2, 0), 1), ((2, 7), 24), ((2, 8), 72), ((6, 7), 24), ((6, 8), 72), ((7, 2), 24), ((7, 6), 24), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+LOW (0, 1) 96 t
+LOW (0, 2) 768 t**2 + 1
+LOW (1, 0) 96 s
+LOW (2, 0) 768 s**2 + 1
+ORBITS 144 [(((2, 7), 8), 6), (((2, 8), 8), 18), (((6, 7), 8), 6), (((6, 8), 8), 18), (((8, 8), 8), 96)]
+LOCAL [(('axis', (0, 1)), 1), (('axis', (0, 2)), 1), (('axis', (1, 0)), 1), (('axis', (2, 0)), 1), (('dyadic', 2, (2, 7)), 12), (('dyadic', 2, (6, 7)), 12), (('dyadic', 2, (7, 2)), 12), (('dyadic', 2, (7, 6)), 12)] SURVIVING [((2, 7), 12), ((2, 8), 72), ((6, 7), 12), ((6, 8), 72), ((7, 2), 12), ((7, 6), 12), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+QUADRATIC 0 (2, 7) base 6 14 one square 13 28
+QUADRATIC 1 (2, 7) base 6 14 one square 13 28
+QUADRATIC 2 (2, 7) base 6 14 one square 13 28
+QUADRATIC 3 (2, 7) base 6 14 one square 13 28
+QUADRATIC 4 (2, 7) base 6 14 one square 13 28
+QUADRATIC 5 (2, 7) base 6 14 one square 13 28
+QUADRATIC 6 (2, 8) base 7 16 one square 15 32
+QUADRATIC 7 (2, 8) base 5 12 one square 11 24
+QUADRATIC 8 (2, 8) base 7 16 one square 15 32
+QUADRATIC 9 (2, 8) base 7 16 one square 15 32
+QUADRATIC 10 (2, 8) base 7 16 one square 15 32
+QUADRATIC 11 (2, 8) base 5 12 one square 11 24
+QUADRATIC 12 (2, 8) base 5 12 one square 11 24
+QUADRATIC 13 (2, 8) base 7 16 one square 15 32
+QUADRATIC 14 (2, 8) base 5 12 one square 11 24
+QUADRATIC 15 (2, 8) base 7 16 one square 15 32
+QUADRATIC 16 (2, 8) base 7 16 one square 15 32
+QUADRATIC 17 (2, 8) base 7 16 one square 15 32
+QUADRATIC 18 (2, 8) base 7 16 one square 15 32
+QUADRATIC 19 (2, 8) base 5 12 one square 11 24
+QUADRATIC 20 (2, 8) base 7 16 one square 15 32
+QUADRATIC 21 (2, 8) base 7 16 one square 15 32
+QUADRATIC 22 (2, 8) base 5 12 one square 11 24
+QUADRATIC 23 (2, 8) base 7 16 one square 15 32

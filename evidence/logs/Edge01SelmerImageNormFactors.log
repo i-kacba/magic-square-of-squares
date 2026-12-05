@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageNorm.branch_factors_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageNorm.factor_norm_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+'MagicSquareCenter.MixedCantorGeneral.exists_composition' depends on axioms: [propext, Classical.choice, Quot.sound]

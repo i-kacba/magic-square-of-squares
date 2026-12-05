@@ -1,0 +1,198 @@
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:62:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:90:43: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, diff, leftBlock, leftFactor, star_mul, star_pow, star_star, map_mul, map_pow, mul_pow, ← pow_mul,
+    h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:93:43: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, diff, leftBlock, leftFactor, star_mul, star_pow, star_star, map_mul, map_pow, mul_pow, ← pow_mul,
+    h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:90:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:93:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:109:43: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, diff, rightBlock, rightFactor, star_mul, star_pow, star_star, map_mul, map_pow, mul_pow, ← pow_mul,
+    h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:112:43: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, diff, rightBlock, rightFactor, star_mul, star_pow, star_star, map_mul, map_pow, mul_pow, ← pow_mul,
+    h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:109:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:112:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:210:22: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [diff, az, z, zero_pow (by decide : 2 ≠ 0), zero_sub] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:218:22: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [diff, az, z, zero_pow (by decide : 2 ≠ 0), zero_sub, sub_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:238:65: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, ← pow_mul, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:238:73: warning: This simp argument is unused:
+  ← pow_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, mul_pow, k]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:241:16: warning: This simp argument is unused:
+  star_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, star_star, star_pow, map_mul, map_pow, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:241:25: warning: This simp argument is unused:
+  star_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, star_mul, star_pow, map_mul, map_pow, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:241:35: warning: This simp argument is unused:
+  star_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, star_mul, star_star, map_mul, map_pow, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:256:65: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, ← pow_mul, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:256:73: warning: This simp argument is unused:
+  ← pow_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, mul_pow, k]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:274:65: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, ← pow_mul, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:274:73: warning: This simp argument is unused:
+  ← pow_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, mul_pow, k]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:277:16: warning: This simp argument is unused:
+  star_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, star_star, star_pow, map_mul, map_pow, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:277:25: warning: This simp argument is unused:
+  star_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, star_mul, star_pow, map_mul, map_pow, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:277:35: warning: This simp argument is unused:
+  star_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, star_mul, star_star, map_mul, map_pow, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:292:65: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, ← pow_mul, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:292:73: warning: This simp argument is unused:
+  ← pow_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, raw, diff, star_mul, star_star, star_pow, map_mul, map_pow, mul_pow, k]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledEdges.lean:337:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.edge_equations' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.mod_eight_at_r' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.mod_eight_at_s' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.mod_eight_at_t' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.mod_eight_at_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.localized_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.left_at_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.left_at_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.right_at_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.right_at_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.distinct_row_types' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.full_rank_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.crt_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.control_aligned' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeDoubledEdges.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

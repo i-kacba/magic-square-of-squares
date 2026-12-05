@@ -1,0 +1,2 @@
+'MagicSquareCenter.support_of_two_prime_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.not_admissible_two_powers_of' depends on axioms: [propext, Classical.choice, Quot.sound]

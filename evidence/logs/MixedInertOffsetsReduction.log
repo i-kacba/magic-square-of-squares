@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedInertOffsets.reduce_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedInertOffsets.board_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

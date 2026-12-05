@@ -1,0 +1,4 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.coordinate_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ordinaryIdeal_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

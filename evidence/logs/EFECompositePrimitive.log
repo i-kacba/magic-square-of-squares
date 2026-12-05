@@ -1,0 +1,5 @@
+'ThreePrimeResidual.EFEComposite.primitive_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.primitive_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.pow_off_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.phase_product_off_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.norm_of_equal_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

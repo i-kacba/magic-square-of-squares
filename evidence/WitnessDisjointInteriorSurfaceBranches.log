@@ -1,0 +1,33 @@
+FORMS 4608 UNIQUE 1152 multiplicities [(4, 1152)]
+PROFILES [((((0, 1), 1), ((2, 0), 1), ((6, 7), 1)), 48), ((((0, 1), 1), ((2, 0), 3), ((2, 7), 1)), 48), ((((0, 2), 1), ((1, 0), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((8, 6), 1)), 288), ((((0, 2), 3), ((1, 0), 1), ((7, 2), 1)), 48), ((((0, 2), 3), ((7, 2), 1)), 48), ((((0, 2), 3), ((8, 2), 1)), 288), ((((2, 0), 1), ((6, 7), 1)), 48), ((((2, 0), 1), ((6, 8), 1)), 288), ((((2, 0), 3), ((2, 7), 1)), 48), ((((2, 0), 3), ((2, 8), 1)), 288), ((((8, 8), 1),), 3072)]
+FACTORS 1156 BIDEGREES [((0, 1), 1), ((0, 2), 1), ((1, 0), 1), ((2, 0), 1), ((2, 7), 24), ((2, 8), 72), ((6, 7), 24), ((6, 8), 72), ((7, 2), 24), ((7, 6), 24), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+LOW (0, 1) 96 t
+LOW (0, 2) 768 t**2 + 1
+LOW (1, 0) 96 s
+LOW (2, 0) 768 s**2 + 1
+ORBITS 144 [(((2, 7), 8), 6), (((2, 8), 8), 18), (((6, 7), 8), 6), (((6, 8), 8), 18), (((8, 8), 8), 96)]
+LOCAL [(('axis', (0, 1)), 1), (('axis', (0, 2)), 1), (('axis', (1, 0)), 1), (('axis', (2, 0)), 1), (('dyadic', 2, (2, 7)), 12), (('dyadic', 2, (6, 7)), 12), (('dyadic', 2, (7, 2)), 12), (('dyadic', 2, (7, 6)), 12)] SURVIVING [((2, 7), 12), ((2, 8), 72), ((6, 7), 12), ((6, 8), 72), ((7, 2), 12), ((7, 6), 12), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+BRANCHES 0 base 6 one square 13 branch count 12 two squares 31
+BRANCHES 1 base 6 one square 13 branch count 12 two squares 31
+BRANCHES 2 base 6 one square 13 branch count 12 two squares 31
+BRANCHES 3 base 6 one square 13 branch count 12 two squares 31
+BRANCHES 4 base 6 one square 13 branch count 12 two squares 31
+BRANCHES 5 base 6 one square 13 branch count 12 two squares 31
+BRANCHES 6 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 7 base 5 one square 11 branch count 16 two squares 29
+BRANCHES 8 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 9 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 10 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 11 base 5 one square 11 branch count 16 two squares 29
+BRANCHES 12 base 5 one square 11 branch count 16 two squares 29
+BRANCHES 13 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 14 base 5 one square 11 branch count 16 two squares 29
+BRANCHES 15 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 16 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 17 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 18 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 19 base 5 one square 11 branch count 16 two squares 29
+BRANCHES 20 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 21 base 7 one square 15 branch count 16 two squares 37
+BRANCHES 22 base 5 one square 11 branch count 16 two squares 29
+BRANCHES 23 base 7 one square 15 branch count 16 two squares 37

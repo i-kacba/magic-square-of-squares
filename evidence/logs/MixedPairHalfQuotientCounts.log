@@ -1,0 +1,15 @@
+Discriminant of D: -33520877568 = [-1, 1; 2, 25; 3, 3; 37, 1]
+D(0), D(-1): [1, 64]
+Branch chart 1: x^4 - 16*x^3 + 126*x^2 + 80*x + 1, reciprocal candidate k = -5, leading check: 0
+Branch chart 2: x^4 - 20*x^3 + 180*x^2 - 224*x + 64, reciprocal candidate k = 56/5, leading check: 0
+Branch chart 3: 64*x^4 - 32*x^3 - 108*x^2 + 76*x + 1, reciprocal candidate k = -19/8, leading check: 0
+New quotient 1
+5: 60
+7: 56
+11: 136
+13: 136
+New quotient 2
+5: 28
+7: 40
+11: 80
+13: 168

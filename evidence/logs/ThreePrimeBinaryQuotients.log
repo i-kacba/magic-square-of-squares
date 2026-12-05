@@ -1,0 +1,4 @@
+lean/MagicSquareResearch/ThreePrimeBinaryQuotients.lean:109:39: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ThreePrimeResidual.Physical.Binary.two_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]

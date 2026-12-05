@@ -1,0 +1,9 @@
+'MagicSquareCenter.MixedDyadicDivisors.supported_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.quad_resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.quadratic_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.Factors.own_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.Factors.other_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.branch_regularization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.infinity_regularization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

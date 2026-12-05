@@ -1,0 +1,16 @@
+{"D": false, "s": 1, "t": 1, "v": 1, "missing": true}
+{"D": false, "s": 1, "t": 1, "v": -1, "missing": true}
+{"D": false, "s": 1, "t": -1, "v": 1, "missing": true}
+{"D": false, "s": 1, "t": -1, "v": -1, "missing": true}
+{"D": false, "s": -1, "t": 1, "v": 1, "missing": true}
+{"D": false, "s": -1, "t": 1, "v": -1, "missing": true}
+{"D": false, "s": -1, "t": -1, "v": 1, "missing": true}
+{"D": false, "s": -1, "t": -1, "v": -1, "missing": true}
+{"D": true, "s": 1, "t": 1, "v": 1, "missing": true}
+{"D": true, "s": 1, "t": 1, "v": -1, "missing": true}
+{"D": true, "s": 1, "t": -1, "v": 1, "missing": true}
+{"D": true, "s": 1, "t": -1, "v": -1, "missing": true}
+{"D": true, "s": -1, "t": 1, "v": 1, "missing": true}
+{"D": true, "s": -1, "t": 1, "v": -1, "missing": true}
+{"D": true, "s": -1, "t": -1, "v": 1, "missing": true}
+{"D": true, "s": -1, "t": -1, "v": -1, "missing": true}

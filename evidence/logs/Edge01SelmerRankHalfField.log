@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.quadratic_branch_charpoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.branch_zero_not_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.linear_chart_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

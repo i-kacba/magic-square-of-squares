@@ -1,0 +1,10 @@
+'MagicSquareCenter.MixedAbelActualExpansions.normalize_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelActualExpansions.ActualExpansion.finiteLog_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelActualExpansions.ActualExpansion.residue_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelActualExpansions.of_prepared' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+'MagicSquares.Witness.RankThree.rational_residual_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.RankThree.quotient_abscissae_no_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.RankThree.quotient_doubles_no_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.RankThree.source_sections_no_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.RankThree.sample_quotient_lift_and_nine_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

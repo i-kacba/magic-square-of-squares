@@ -1,0 +1,18 @@
+Edge01SelmerRankModel: 3 axiom reports checked
+Edge01SelmerRankTorsion: 2 axiom reports checked
+Edge01SelmerRankQuotient: 2 axiom reports checked
+Edge01SelmerRankEndpoint: 3 axiom reports checked
+Edge01SelmerRankPrincipal: 4 axiom reports checked
+Edge01SelmerRankChart: 1 axiom reports checked
+Edge01SelmerRankHermite: 2 axiom reports checked
+Edge01SelmerRankMap: 4 axiom reports checked
+Edge01SelmerRankBridge: 2 axiom reports checked
+Edge01SelmerRankPoint: 1 axiom reports checked
+Edge01SelmerRankHalfGeometry: 4 axiom reports checked
+Edge01SelmerRankHalfLinear: 1 axiom reports checked
+Edge01SelmerRankHalfField: 3 axiom reports checked
+Edge01SelmerRankHalfResidual: 4 axiom reports checked
+Edge01SelmerRankHalfRoots: 3 axiom reports checked
+Edge01SelmerRankHalfNorm: 1 axiom reports checked
+Edge01SelmerRankHalfNormChart: 1 axiom reports checked
+17 modules, 41 reports. Allowed axioms only: Classical.choice, Quot.sound, propext

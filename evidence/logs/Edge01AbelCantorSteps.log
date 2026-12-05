@@ -1,0 +1,18 @@
+lean/MagicSquareResearch/Edge01AbelCantorSteps.lean:98:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/Edge01AbelCantorSteps.lean:98:22: warning: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.finish_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.secant_congruences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.tangent_congruences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.reduced_integral_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

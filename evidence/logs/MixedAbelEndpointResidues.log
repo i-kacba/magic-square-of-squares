@@ -1,0 +1,3 @@
+'MagicSquareCenter.MixedAbelActualExpansions.ActualExpansion.residue_at_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

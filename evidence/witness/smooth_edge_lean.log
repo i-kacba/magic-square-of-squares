@@ -1,0 +1,8 @@
+'MagicSquares.Witness.SmoothEdge.paired_of_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.six_iff_paired_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.canonical_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.nonzero_lift_to_split_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.reconstructed_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.cover_lift_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.seed_and_orbit_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.no_completion_in_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]

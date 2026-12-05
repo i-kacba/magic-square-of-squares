@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/Rank5544PlacesPrimitive.lean:87:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareRank5544.Translated.primitive_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.Translated.primitive_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.Translated.primitive_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.Translated.real_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

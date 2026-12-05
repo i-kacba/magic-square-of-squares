@@ -1,0 +1,5 @@
+Census cross-check: every centered progression through e=1200
+Kernel cross-check: exhaustive coefficients on 140 small matrices
+Rédei reciprocity cross-check: {'unit': 715, 'signed real': 605, 'positive real': 559, 'Gaussian': 428}
+Controls: K square and its rational inert-prime failure, and raw quartic of 49 mod 5
+Extended census cross-check: all 368 corner-admissible records through 400,000 agree exactly

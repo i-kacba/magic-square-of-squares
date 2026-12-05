@@ -1,0 +1,1 @@
+RESULT {"bound": 262144, "z_min": 65537, "z_max": 131072, "offsets": 41711, "counts": {"z_offsets": 10440, "ordered_u_lt_z": 217593966, "indexed_pairs": 11042, "square_denominator": 4411}, "scores": {}, "best": null}

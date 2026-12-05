@@ -1,0 +1,10 @@
+CATALOGUES pencil=46 tangent=52
+MARKER Bremner 7 (Fraction(-5544, 7225), Fraction(41496, 180625)) 44795/42149 (({5: 1, 17: 2, 31: 1}, {113: 1, 373: 1}), (True, True, False))
+MARKER Bremner 7 (Fraction(41496, 180625), Fraction(-5544, 7225)) 44795/42149 (({5: 1, 17: 2, 31: 1}, {113: 1, 373: 1}), (True, True, False))
+MARKER Bremner 7 (Fraction(41496, 180625), Fraction(5544, 7225)) 1955/15293 (({5: 1, 17: 1, 23: 1}, {41: 1, 373: 1}), (True, True, False))
+MARKER Bremner 7 (Fraction(5544, 7225), Fraction(41496, 180625)) 1955/15293 (({5: 1, 17: 1, 23: 1}, {41: 1, 373: 1}), (True, True, False))
+CATALOGUE 99 {7: 1, 6: 98} defined ratios [Fraction(1955, 15293), Fraction(44795, 42149)]
+CONTROL 1955/15293 offsets 41496 138600 entries (222121, 529, 319225, 277729, 180625, 83521, 42025, 360721, 139129) roots (None, 23, 565, 527, 425, 289, 205, None, 373) sum 541875 parameter 2/9 sieves (({5: 1, 17: 1, 23: 1}, {41: 1, 373: 1}), (True, True, False))
+RESIDUES 47 R 3 native [(0, 1), (1, 0)] first [(1, 0)] second [(0, 1)] joint []
+RESIDUES 43 R 40 native [] first [] second [] joint []
+SECTION 1955/15293 height 512 {'primitive finite parameters': 319407, 'positive distinct': 159702, '3 squares': 159698, 'both companion squares': 4, '7 squares': 4} extra square parameters [(-9, 2, 7, (Fraction(41496, 180625), Fraction(5544, 7225)), (True, True)), (-11, 7, 7, (Fraction(41496, 180625), Fraction(5544, 7225)), (True, True)), (2, 9, 7, (Fraction(41496, 180625), Fraction(5544, 7225)), (True, True)), (7, 11, 7, (Fraction(41496, 180625), Fraction(5544, 7225)), (True, True))]

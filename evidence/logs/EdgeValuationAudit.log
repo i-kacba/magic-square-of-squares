@@ -1,0 +1,11 @@
+lean/MagicSquareResearch/EdgeValuationAudit.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'MagicSquares.Witness.EdgeSieve.singleValNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.singleValNatUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.singleValNatSquarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.singleValAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.singleValAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.shift_vals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.unit_plus_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.singleValTest' depends on axioms: [propext, Classical.choice, Quot.sound]

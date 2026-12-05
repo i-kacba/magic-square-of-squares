@@ -1,0 +1,14 @@
+'MagicSquareCenter.MixedAbelGlobalDisk.shifted_ordinary_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.shifted_branch_matches_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.shifted_branch_matches_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.signed_ordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.unramified_disk_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.ramified_disk_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

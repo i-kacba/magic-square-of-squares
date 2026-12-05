@@ -1,0 +1,9 @@
+'MagicSquareCenter.MixedAbelInactiveCenters.inactive_zero_log_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelInactiveCenters.inactive_zero_resFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelInactiveCenters.inactive_zero_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

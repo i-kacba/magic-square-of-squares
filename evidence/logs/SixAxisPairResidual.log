@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+45682e8d2dde8e53eed6be1ac99b674451043d89dd57cf5ed619e14326df03be  lean/MagicSquareResearch/SixAxisPairResidual.lean
+'SixAxisPairResidual.residual_numerator' depends on axioms: [propext, Quot.sound]
+'SixAxisPairResidual.numerator_at_y_boundary' depends on axioms: [propext, Quot.sound]
+'SixAxisPairResidual.numerator_at_x_boundary' depends on axioms: [propext, Quot.sound]
+'SixAxisPairResidual.opposite_zero_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPairResidual.intersection_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPairResidual.diagonal_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPairResidual.twist_double_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPairResidual.twisted_double_not_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPairResidual.rectangle_three_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPairResidual.pure_axis_zero_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPairResidual.even_support_at_most_four' depends on axioms: [propext, Quot.sound]
+'SixAxisPairResidual.even_support_at_most_one_is_empty' depends on axioms: [propext, Quot.sound]
+'SixAxisPairResidual.fixed_partner_scalar_obstruction' depends on axioms: [propext]
+'SixAxisPairResidual.simultaneous_negation_constant' depends on axioms: [propext]

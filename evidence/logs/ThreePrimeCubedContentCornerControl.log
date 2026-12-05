@@ -1,0 +1,3 @@
+'ThreePrimeResidual.CubedContent.square_excluded_0010_0102_0120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

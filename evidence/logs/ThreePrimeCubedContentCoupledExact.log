@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledExact.lean:34:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.CubedContent.Coupled.square_excluded_shared_0020_0201_0221' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

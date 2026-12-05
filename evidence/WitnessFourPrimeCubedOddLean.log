@@ -1,0 +1,4 @@
+'MagicSquareCenter.Witness.FourPrimeCubedOdd.projected_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeCubedOdd.excluded_cubed_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

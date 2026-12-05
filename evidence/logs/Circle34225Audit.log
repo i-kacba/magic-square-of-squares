@@ -1,0 +1,63 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+a767e9ea213ffc56e9e2254817d6188a1692acb9e628cb4c83512338cf536756  Circle34225Audit.lean
+dcdd7b1dfecc0cac560cce51623b06a2106db0b4c2621aae73122783b893fd59  Circle34225Board.lean
+21fd6c0db68f4162d6e3177bb4b21d233a4fd25328c033cb8132aba7ffd71f53  Circle34225DescentClasses.lean
+75e193a9ba4679b4503a30967966628ee009e4a3cb2459caaa91edc7b86b5b59  Circle34225DescentCoordinates.lean
+e9f71cab7198681f979d7d74b58d3420d472b0e380675477bf92191134ff2ade  Circle34225Directions.lean
+b2bcb8f9adc970de35eb5e2b855c1db73c4b8325655d1fd19ad9d693fb9e8dda  Circle34225Endpoint.lean
+3acc22a404d4f4283c1ad6649827439a7d9881e7bcb460da2dc07d4744fe1057  Circle34225Factors.lean
+3ef349b0b22ce8cfa57f89107552dccbe044c1c9304ab6ce083a3a745871851d  Circle34225Halving.lean
+4dba6183f8464cfdbd9a3bdfc9d70524068d046441c4632e4f32868c26a4515c  Circle34225Joint.lean
+d134b89cc64c03a513bbd0c380d561aaf2cca38c28751d80784e17434276d658  Circle34225LocalClasses.lean
+bc18d5fb37bdc7195fa43e454921b2ef19e140a3b102f6e98acc63bc7694418b  Circle34225Secondary.lean
+e352afd258f431c542181cdc01ea54e7be48da2fc79b293df14f5e970073b18c  Circle34225Small.lean
+73d5398144cd4819543375c60c6efcf5b822e9a7c293922d48e174ac340b846e  Circle34225Twists.lean
+'Circle34225.five_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.signed_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.common_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.circle_of_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.positive_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.Descent.upper_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.Descent.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.Descent.halve_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.Descent.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.Descent.small_cubics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.individual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.full_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.joint_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.signed_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.occurring_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.grid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.profiles_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.board_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.official_iff_away_from_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.signed_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.base3721_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.both_signs_nonaxial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Circle34225.signed_directions {d m n : ℤ} (sf : Squarefree d) (cp : IsCoprime m n) :
+  Circle34225.Joint d m n ↔ ∃ r ∈ Circle34225.directions, d = r.1 ∧ m * r.2.2 = n * r.2.1
+Circle34225.occurring_twists {d : ℤ} (sf : Squarefree d) :
+  (∃ m n, IsCoprime m n ∧ Circle34225.Joint d m n) ↔ Circle34225.allowed d
+Circle34225.full_exact {z w : ℚ} (h : z ^ 2 + w ^ 2 = 1) :
+  MagicSquareCoupled.corners (12593 * z / 34225) ∧ MagicSquareCoupled.corners (31824 * w / 34225) ↔
+    z = 0 ∧ (w = 1 ∨ w = -1)
+Circle34225.grid_exact (T S : MagicSquareCircleHeight.Triangle) {e : ℕ}
+  (h : Circle34225.Marked T ∨ Circle34225.Marked S) (E : e ^ 2 = T.h * S.h) :
+  (∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) i j)) ↔
+    e = 185 ∧ Circle34225.offsets (T.a * S.a) (T.b * S.b)
+Circle34225.profiles_realized (A B : ℤ) (h : Circle34225.offsets A B) :
+  ∃ T S,
+    Circle34225.Marked T ∧
+      185 ^ 2 = T.h * S.h ∧
+        T.a * S.a = A ∧
+          T.b * S.b = B ∧ ∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (185 ^ 2) A B i j)
+Circle34225.board_values (T S : MagicSquareCircleHeight.Triangle) {e : ℕ}
+  (h : Circle34225.Marked T ∨ Circle34225.Marked S) (E : e ^ 2 = T.h * S.h)
+  (sq :
+    ∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) i j)) :
+  Finset.image (fun p => MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) p.1 p.2) Finset.univ =
+    {49 ^ 2, 185 ^ 2, 257 ^ 2}

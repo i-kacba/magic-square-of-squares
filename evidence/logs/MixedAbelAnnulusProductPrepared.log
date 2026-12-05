@@ -1,0 +1,36 @@
+lean/MagicSquareResearch/MixedAbelAnnulusProductPrepared.lean:24:18: warning: This simp argument is unused:
+  show 0 ≤ -k by dsimp [d] at a; omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [down, up, PowerSeries.coeff_map, Polynomial.coeff_eq_zero_of_natDegree_lt b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/MixedAbelAnnulusProductPrepared.lean:31:22: warning: This simp argument is unused:
+  show ¬0 ≤ -k by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [down, up, s, show 0 ≤ k + P.natDegree by omega, PowerSeries.coeff_map,
+    Polynomial.coeff_eq_zero_of_natDegree_lt b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/MixedAbelAnnulusProductPrepared.lean:54:15: warning: This simp argument is unused:
+  p
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [up, PowerSeries.coeff_one, n, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/MixedAbelAnnulusProductPrepared.lean:55:15: warning: This simp argument is unused:
+  p
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [up, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/MixedAbelAnnulusProductPrepared.lean:55:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.prepared_inverse_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.prepared_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

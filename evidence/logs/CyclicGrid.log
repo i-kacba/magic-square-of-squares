@@ -1,0 +1,2 @@
+'MagicSquareCenter.Cyclic.no_cyclic_projection_of_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Cyclic.official_implies_noncyclic_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]

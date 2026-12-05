@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedAbelGlobalDisk.laurentSubst_ps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.residue_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

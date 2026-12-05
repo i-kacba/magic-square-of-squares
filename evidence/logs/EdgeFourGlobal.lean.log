@@ -1,0 +1,4 @@
+'MagicSquares.Witness.EdgeSieve.no_open_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.open_cover_has_one_of_two_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

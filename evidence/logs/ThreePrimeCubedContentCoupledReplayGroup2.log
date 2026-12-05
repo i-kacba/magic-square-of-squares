@@ -1,0 +1,5 @@
+'ThreePrimeResidual.CubedContent.Coupled.batch24_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.batch30_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.square_excluded_bounded_0020_0122_0201' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

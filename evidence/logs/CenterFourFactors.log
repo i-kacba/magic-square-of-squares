@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/CenterFourFactors.lean:12:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CenterFourFactors.lean:15:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CenterFourFactors.lean:18:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.four_split_factors' depends on axioms: [propext, Classical.choice, Quot.sound]

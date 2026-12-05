@@ -1,0 +1,69 @@
+FORMS 4608 UNIQUE 1152 multiplicities [(4, 1152)]
+PROFILES [((((0, 1), 1), ((2, 0), 1), ((6, 7), 1)), 48), ((((0, 1), 1), ((2, 0), 3), ((2, 7), 1)), 48), ((((0, 2), 1), ((1, 0), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((7, 6), 1)), 48), ((((0, 2), 1), ((8, 6), 1)), 288), ((((0, 2), 3), ((1, 0), 1), ((7, 2), 1)), 48), ((((0, 2), 3), ((7, 2), 1)), 48), ((((0, 2), 3), ((8, 2), 1)), 288), ((((2, 0), 1), ((6, 7), 1)), 48), ((((2, 0), 1), ((6, 8), 1)), 288), ((((2, 0), 3), ((2, 7), 1)), 48), ((((2, 0), 3), ((2, 8), 1)), 288), ((((8, 8), 1),), 3072)]
+FACTORS 1156 BIDEGREES [((0, 1), 1), ((0, 2), 1), ((1, 0), 1), ((2, 0), 1), ((2, 7), 24), ((2, 8), 72), ((6, 7), 24), ((6, 8), 72), ((7, 2), 24), ((7, 6), 24), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+LOW (0, 1) 96 t
+LOW (0, 2) 768 t**2 + 1
+LOW (1, 0) 96 s
+LOW (2, 0) 768 s**2 + 1
+ORBITS 144 [(((2, 7), 8), 6), (((2, 8), 8), 18), (((6, 7), 8), 6), (((6, 8), 8), 18), (((8, 8), 8), 96)]
+LOCAL [(('axis', (0, 1)), 1), (('axis', (0, 2)), 1), (('axis', (1, 0)), 1), (('axis', (2, 0)), 1), (('dyadic', 2, (2, 7)), 12), (('dyadic', 2, (6, 7)), 12), (('dyadic', 2, (7, 2)), 12), (('dyadic', 2, (7, 6)), 12)] SURVIVING [((2, 7), 12), ((2, 8), 72), ((6, 7), 12), ((6, 8), 72), ((7, 2), 12), ((7, 6), 12), ((8, 2), 72), ((8, 6), 72), ((8, 8), 768)]
+BOUND 24 base 24 cover degree at least 4 genus at least 93
+BOUND 25 base 24 cover degree at least 4 genus at least 93
+BOUND 26 base 24 cover degree at least 4 genus at least 93
+BOUND 27 base 24 cover degree at least 4 genus at least 93
+BOUND 28 base 24 cover degree at least 4 genus at least 93
+BOUND 29 base 24 cover degree at least 4 genus at least 93
+BOUND 30 base 23 cover degree at least 4 genus at least 89
+BOUND 31 base 29 cover degree at least 4 genus at least 113
+BOUND 32 base 29 cover degree at least 4 genus at least 113
+BOUND 33 base 29 cover degree at least 4 genus at least 113
+BOUND 34 base 29 cover degree at least 4 genus at least 113
+BOUND 35 base 23 cover degree at least 4 genus at least 89
+BOUND 36 base 29 cover degree at least 4 genus at least 113
+BOUND 37 base 23 cover degree at least 4 genus at least 89
+BOUND 38 base 23 cover degree at least 4 genus at least 89
+BOUND 39 base 29 cover degree at least 4 genus at least 113
+BOUND 40 base 29 cover degree at least 4 genus at least 113
+BOUND 41 base 29 cover degree at least 4 genus at least 113
+BOUND 42 base 29 cover degree at least 4 genus at least 113
+BOUND 43 base 23 cover degree at least 4 genus at least 89
+BOUND 44 base 29 cover degree at least 4 genus at least 113
+BOUND 45 base 29 cover degree at least 4 genus at least 113
+BOUND 46 base 23 cover degree at least 4 genus at least 89
+BOUND 47 base 29 cover degree at least 4 genus at least 113
+BOUND 48 base 27 cover degree at least 4 genus at least 105
+BOUND 49 base timeout cover degree at least 4 genus at least None
+BOUND 50 base 41 cover degree at least 4 genus at least 161
+BOUND 51 base timeout cover degree at least 4 genus at least None
+BOUND 52 base 47 cover degree at least 4 genus at least 185
+BOUND 53 base 37 cover degree at least 4 genus at least 145
+BOUND 54 base 35 cover degree at least 4 genus at least 137
+BOUND 55 base 49 cover degree at least 4 genus at least 193
+BOUND 56 base 7 cover degree at least 4 genus at least 25
+BOUND 57 base 47 cover degree at least 4 genus at least 185
+BOUND 58 base 5 cover degree at least 4 genus at least 17
+BOUND 59 base 29 cover degree at least 4 genus at least 113
+BOUND 60 base 43 cover degree at least 4 genus at least 169
+BOUND 61 base timeout cover degree at least 4 genus at least None
+BOUND 62 base timeout cover degree at least 4 genus at least None
+BOUND 63 base timeout cover degree at least 4 genus at least None
+BOUND 64 base 29 cover degree at least 4 genus at least 113
+BOUND 65 base 43 cover degree at least 4 genus at least 169
+BOUND 66 base timeout cover degree at least 4 genus at least None
+BOUND 67 base 23 cover degree at least 4 genus at least 89
+BOUND 68 base timeout cover degree at least 4 genus at least None
+BOUND 69 base timeout cover degree at least 4 genus at least None
+BOUND 70 base timeout cover degree at least 4 genus at least None
+BOUND 71 base timeout cover degree at least 4 genus at least None
+BOUND 72 base 29 cover degree at least 4 genus at least 113
+BOUND 73 base 29 cover degree at least 4 genus at least 113
+BOUND 74 base timeout cover degree at least 4 genus at least None
+BOUND 75 base timeout cover degree at least 4 genus at least None
+BOUND 76 base timeout cover degree at least 4 genus at least None
+BOUND 77 base timeout cover degree at least 4 genus at least None
+BOUND 78 base 43 cover degree at least 4 genus at least 169
+BOUND 79 base 29 cover degree at least 4 genus at least 113
+BOUND 80 base 43 cover degree at least 4 genus at least 169
+BOUND 81 base 43 cover degree at least 4 genus at least 169
+BOUND 82 base timeout cover degree at least 4 genus at least None
+BOUND 83 base 29 cover degree at least 4 genus at least 113

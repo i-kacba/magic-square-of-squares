@@ -1,0 +1,5 @@
+09710fa3f106d26b56af88e6f3db29f540853bf3acb97c9e65955082b61315a0  MixedMordellWeilArithmeticHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMordellWeil.HeightControlled.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedMordellWeil.logHeight_le_sum_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]

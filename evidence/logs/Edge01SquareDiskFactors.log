@@ -1,0 +1,3 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.integral_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

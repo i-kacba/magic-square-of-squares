@@ -1,0 +1,9 @@
+63c858d32891353713df5d5ad1c048c277e15d4dec9a919eed97007aed14184e  MixedMordellWeilPolynomialHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMordellWeil.PolyHeightControlled.divModByMonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedMordellWeil.PolyHeightControlled.divMod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

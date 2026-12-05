@@ -1,0 +1,17 @@
+Factored 467339 distinct positive integers
+Evaluated 10000 rows
+Evaluated 20000 rows
+Evaluated 30000 rows
+Evaluated 40000 rows
+Evaluated 50000 rows
+Evaluated 60000 rows
+Evaluated 70000 rows
+Evaluated 80000 rows
+Evaluated 90000 rows
+Evaluated 100000 rows
+Reducing all (100113 rows)
+Reducing at_200000 (43544 rows)
+Reducing six (208 rows)
+Reducing norm (3860 rows)
+Reducing norm_and_corner (9 rows)
+Reducing both_known_lines_primitive (10021 rows)

@@ -1,0 +1,4 @@
+'MagicSquares.Witness.GaussianPair.class73_six_square_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianPair.class137_six_square_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

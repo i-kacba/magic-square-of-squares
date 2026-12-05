@@ -1,0 +1,2 @@
+'MagicSquareCenter.primitive_center_ne_p2qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.official_requires_center_outside_p2qr' depends on axioms: [propext, Classical.choice, Quot.sound]

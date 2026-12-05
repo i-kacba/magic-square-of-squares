@@ -1,0 +1,19 @@
+'ThreePrimeResidual.EFERunge.ACFibers.real_A_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.ACFibers.imaginary_A_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.ACFibers.C_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.ACFibers.reduce_positive_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.ACFibers.square_at_split_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+lean/MagicSquareResearch/EFERungeACFibersExclusion.lean:72:56: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/EFERungeACFibersExclusion.lean:72:56: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ThreePrimeResidual.EFERunge.ACFibers.determinant_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.ACFibers.phase_pow_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.ACFibers.rotated_phase_pow_four_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Covered 16 signs with 12 nonempty value sets. All exact fibers are torsion.

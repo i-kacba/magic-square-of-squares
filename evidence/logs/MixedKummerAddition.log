@@ -1,0 +1,5 @@
+'MagicSquareCenter.MixedKummerAddition.composition_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerAddition.reduction_product_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedKummerAddition.cantor_beta_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

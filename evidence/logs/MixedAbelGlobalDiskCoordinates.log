@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelGlobalDisk.nonzero_ordinate_parameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.ordinary_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.ramified_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.form_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

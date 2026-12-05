@@ -1,0 +1,2 @@
+'MagicSquareLineForms.cuboid_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareLineForms.half_point' depends on axioms: [propext, Classical.choice, Quot.sound]

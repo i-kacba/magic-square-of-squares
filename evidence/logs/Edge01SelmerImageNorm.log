@@ -1,0 +1,15 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageNorm.representative_norm_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageNorm.polynomial_norm_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageNorm.chart_norm_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageNorm.squareClassNorm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageNorm.etaleEvaluation_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

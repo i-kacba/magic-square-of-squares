@@ -1,0 +1,2 @@
+'GlobalQuartet.Controls.three_block_rectangle' depends on axioms: [propext]
+'GlobalQuartet.Controls.four_block_hadamard' depends on axioms: [propext]

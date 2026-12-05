@@ -1,0 +1,4 @@
+'MagicSquareRank5544.tangent_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.localProduct_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.forward_global_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.reverse_global_product' depends on axioms: [propext, Classical.choice, Quot.sound]

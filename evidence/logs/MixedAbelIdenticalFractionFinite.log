@@ -1,0 +1,9 @@
+'MagicSquareCenter.MixedAbelIdenticalFraction.finite_prepared_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelIdenticalFraction.zero_prepared_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelIdenticalFraction.anchor_prepared_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

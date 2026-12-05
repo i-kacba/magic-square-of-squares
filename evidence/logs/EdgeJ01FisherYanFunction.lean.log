@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.primitive_numerator' does not depend on any axioms
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.sextic_discriminant_support' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.epsilon_integral_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.seven_splitting_residue' depends on axioms: [propext, Quot.sound]

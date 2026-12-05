@@ -1,0 +1,4 @@
+'MagicSquareCenter.EdgeBinaryQuartic.first_bit_allocations_of_minimal_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.height_le_of_pair_bounds' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.trace_global_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.scaledLog_trace_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

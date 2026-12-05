@@ -1,0 +1,8 @@
+'ThreePrimeResidual.SharedCornerBalanced.Finish.physical_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.Finish.r_comparisons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.Finish.corner_comparison' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.Finish.coupled_edge' depends on axioms: [propext, Quot.sound]

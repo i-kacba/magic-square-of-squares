@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+97c7a478714f4bb120b9807a6dd663e3f18ed0db3820dad6747252e89b9e96e5  lean/MagicSquareResearch/SixAxisPair.lean
+'SixAxisPair.row_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.mixed_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.leading_cross_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.leading_cross_coefficient_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.two_mixed_degree_bound' depends on axioms: [propext, Quot.sound]
+'SixAxisPair.mixed_degree_three_forces_sum_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.gaussian_norm_not_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.coprime_gaussian_norms_ne_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.two_mixed_coprime_plane_degree_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.coprime_common_kernel' depends on axioms: [propext]
+'SixAxisPair.unit_associate_sum_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.cm_abscissae_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisPair.real_images_scalar_elimination' depends on axioms: [propext]
+'SixAxisPair.rational_slope_common_factor' depends on axioms: [propext, Quot.sound]

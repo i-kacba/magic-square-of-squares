@@ -1,0 +1,12 @@
+lean/MagicSquareResearch/WitnessDisjointInteriorSurface.lean:24:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessDisjointInteriorSurface.lean:30:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.Witness.DisjointInteriorSurface.physical_square_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.DisjointInteriorSurface.distinct_interior_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

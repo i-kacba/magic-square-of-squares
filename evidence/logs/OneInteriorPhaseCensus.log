@@ -1,0 +1,38 @@
+45c98e245759d736d0c5ec5cd7704b66e74689dc11d4d612d3776cd0d2982a83  OneInteriorPhaseCensus.py
+special row scaled to (1, 2, 2, 2), 24 binary projective rows
+binary rank 2, distinct absolute profile and distinguished magnitude pairs: 28
+  (0, 1, 1, 2), special magnitude 0, oriented: [(-2, 1, 1)], existing phase obstruction
+  (0, 1, 1, 4), special magnitude 4, oriented: [(4, -1, -1, 0)], remains in census
+  (0, 1, 2, 2), special magnitude 2, oriented: [(2, -2, 0, 1)], excluded by strict orthant triple
+  (0, 1, 3, 4), special magnitude 4, oriented: [(4, -3, 0, 1)], remains in census
+  (0, 2, 2, 3), special magnitude 2, oriented: [(2, -3, 0, 2)], remains in census
+  (1, 1, 1, 2), special magnitude 2, oriented: [(2, -1, -1, 1)], excluded by strict orthant triple
+  (1, 1, 2, 3), special magnitude 2, oriented: [(2, -3, 1, 1)], excluded by strict orthant triple
+  (1, 1, 2, 4), special magnitude 4, oriented: [(4, -2, -1, 1)], remains in census
+  (1, 1, 4, 4), special magnitude 4, oriented: [(4, -4, 1, 1)], remains in census
+  (1, 1, 5, 6), special magnitude 6, oriented: [(6, -5, 1, 1)], remains in census
+  (1, 2, 3, 3), special magnitude 2, oriented: [(2, -3, -1, 3)], remains in census
+  (1, 2, 3, 4), special magnitude 4, oriented: [(4, -3, -1, 2)], remains in census
+  (1, 2, 3, 5), special magnitude 2, oriented: [(2, -5, 1, 3)], excluded by strict orthant triple
+  (1, 2, 4, 5), special magnitude 4, oriented: [(4, -5, 1, 2)], excluded by strict orthant triple
+  (1, 2, 7, 8), special magnitude 8, oriented: [(8, -7, 1, 2)], remains in census
+  (1, 3, 4, 4), special magnitude 4, oriented: [(4, -4, -1, 3)], remains in census
+  (1, 3, 4, 6), special magnitude 4, oriented: [(4, -6, 1, 3)], remains in census
+  (1, 4, 4, 5), special magnitude 4, oriented: [(4, -5, -1, 4)], excluded by strict orthant triple
+  (1, 4, 5, 6), special magnitude 4, oriented: [(4, -6, -1, 5)], remains in census
+  (1, 4, 5, 8), special magnitude 4, oriented: [(4, -8, 1, 5)], remains in census
+  (1, 5, 6, 7), special magnitude 6, oriented: [(6, -7, -1, 5)], remains in census
+  (2, 3, 3, 5), special magnitude 2, oriented: [(2, -3, -3, 5)], excluded by strict orthant triple
+  (2, 3, 5, 7), special magnitude 2, oriented: [(2, -5, -3, 7)], remains in census
+  (2, 3, 5, 8), special magnitude 8, oriented: [(8, -5, -2, 3)], remains in census
+  (3, 3, 4, 4), special magnitude 4, oriented: [(4, -3, -3, 4)], remains in census
+  (3, 4, 6, 7), special magnitude 4, oriented: [(4, -6, -3, 7)], remains in census
+  (3, 4, 7, 8), special magnitude 4, oriented: [(4, -7, -3, 8)], remains in census
+  (3, 5, 6, 8), special magnitude 8, oriented: [(8, -6, -3, 5)], remains in census
+  remaining after the two filters: 20
+binary rank 3, distinct absolute profile and distinguished magnitude pairs: 4
+  (0, 1, 1, 2), special magnitude 0, oriented: [(-2, 1, 1)], existing phase obstruction
+  (1, 1, 1, 2), special magnitude 2, oriented: [(2, -1, -1, 1)], excluded by strict orthant triple
+  (1, 1, 2, 3), special magnitude 2, oriented: [(2, -3, 1, 1)], excluded by strict orthant triple
+  (1, 2, 3, 4), special magnitude 4, oriented: [(4, -3, -1, 2)], remains in census
+  remaining after the two filters: 1

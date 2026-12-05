@@ -1,0 +1,4 @@
+'MagicSquareCircleLocal.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleLocal.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleLocal.excluded113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleLocal.excluded73' depends on axioms: [propext, Classical.choice, Quot.sound]

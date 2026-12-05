@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/MixedAbelInfinityTraceSum.lean:28:81: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedAbelActualExpansions.infinity_residue_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

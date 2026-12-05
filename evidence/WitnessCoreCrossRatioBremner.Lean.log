@@ -1,0 +1,15 @@
+'MagicSquareCenter.Witness.CoreCrossRatioBremner.companion_integer_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatioBremner.no_fibre_mod47' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatioBremner.no_bremner_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatioBremner.control_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatioBremner.control_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

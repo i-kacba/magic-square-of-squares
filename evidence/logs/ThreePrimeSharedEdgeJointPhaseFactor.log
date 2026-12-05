@@ -1,0 +1,32 @@
+0 pivot: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 29 terms, multiplicity 1
+0 leg: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 27 terms, multiplicity 1
+1 pivot: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 31 terms, multiplicity 1
+1 leg: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 29 terms, multiplicity 1
+2 pivot: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 29 terms, multiplicity 1
+2 leg: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 27 terms, multiplicity 1
+3 pivot: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 31 terms, multiplicity 1
+3 leg: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 29 terms, multiplicity 1
+4 pivot: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 31 terms, multiplicity 1
+4 leg: unit -1/4 z^-8 w^-8
+  (-w + z)^2
+  (w + z)^2
+  irreducible bidegree (12, 12), 23 terms, multiplicity 1
+5 pivot: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 29 terms, multiplicity 1
+5 leg: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 27 terms, multiplicity 1
+6 pivot: unit -1/4 z^-8 w^-8
+  irreducible bidegree (16, 16), 31 terms, multiplicity 1
+6 leg: unit -1/4 z^-8 w^-8
+  (-w + z)^2
+  (w + z)^2
+  irreducible bidegree (12, 12), 23 terms, multiplicity 1

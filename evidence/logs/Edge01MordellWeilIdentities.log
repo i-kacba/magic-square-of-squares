@@ -1,0 +1,44 @@
+lean/MagicSquareResearch/Edge01MordellWeilIdentities.lean:16:30: warning: This simp argument is unused:
+  rawFourth
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [d0, fourth, factor, rawT, rawL, norm2, quot0, quot1, F, B₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01MordellWeilIdentities.lean:16:45: warning: This simp argument is unused:
+  rawL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [d0, fourth, factor, rawFourth, rawT, norm2, quot0, quot1, F, B₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01MordellWeilIdentities.lean:16:50: warning: This simp argument is unused:
+  norm2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [d0, fourth, factor, rawFourth, rawT, rawL, quot0, quot1, F, B₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01MordellWeilIdentities.lean:28:30: warning: This simp argument is unused:
+  rawFourth
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [d1, fourth, factor, rawT, rawL, norm2, quot0, quot1, F, B₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01MordellWeilIdentities.lean:45:30: warning: This simp argument is unused:
+  rawFourth
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [d2, fourth, factor, rawT, rawL, norm2, quot0, quot1, F, B₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01MordellWeilIdentities.lean:93:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.surface_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.ordinary_value3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

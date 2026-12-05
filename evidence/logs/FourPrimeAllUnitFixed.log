@@ -1,0 +1,15 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.shifted_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.excluded_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.square_exception_of_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.fixed_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.square_forces_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

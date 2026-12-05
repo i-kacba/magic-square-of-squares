@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/MixedKummerDuplicationBranch.lean:77:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedKummerDuplicationBranch.lean:129:84: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedKummerDuplication.branch_of_zero_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedKummerDuplication.branch_double' depends on axioms: [propext, Classical.choice, Quot.sound]

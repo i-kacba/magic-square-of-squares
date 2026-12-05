@@ -1,0 +1,32 @@
+cells=111111111 generators=84 symbols=3486
+p=5 boards=400 rank 0 -> 502
+p=7 boards=400 rank 502 -> 756
+p=11 boards=400 rank 756 -> 756
+p=13 boards=400 rank 756 -> 816
+p=17 boards=400 rank 816 -> 867
+p=19 boards=400 rank 867 -> 867
+p=23 boards=400 rank 867 -> 871
+p=29 boards=400 rank 871 -> 874
+p=31 boards=400 rank 874 -> 880
+p=37 boards=400 rank 880 -> 881
+p=41 boards=400 rank 881 -> 891
+p=43 boards=400 rank 891 -> 891
+p=47 boards=400 rank 891 -> 891
+p=53 boards=400 rank 891 -> 891
+p=59 boards=400 rank 891 -> 891
+p=61 boards=400 rank 891 -> 892
+p=67 boards=400 rank 892 -> 892
+p=71 boards=400 rank 892 -> 916
+p=73 boards=400 rank 916 -> 944
+p=79 boards=400 rank 944 -> 944
+p=83 boards=400 rank 944 -> 944
+p=89 boards=400 rank 944 -> 947
+p=97 boards=400 rank 947 -> 953
+rank W = 953  |A2|=64 |A3|=16 |Ainf|=1
+zero-sum triples (compatible local shapes): 16 of 16 (3,inf) pairs
+  example (2-adic valuations, 3-adic valuations, real (u,v)): ((3, 6), (1, 1), (0.531, -0.077))
+  example (2-adic valuations, 3-adic valuations, real (u,v)): ((3, 6), (1, 1), (0.531, -0.077))
+  example (2-adic valuations, 3-adic valuations, real (u,v)): ((3, 6), (1, 1), (0.531, -0.077))
+  example (2-adic valuations, 3-adic valuations, real (u,v)): ((3, 6), (1, 1), (0.531, -0.077))
+  example (2-adic valuations, 3-adic valuations, real (u,v)): ((3, 6), (1, 1), (0.531, -0.077))
+python3 hilbert_laws.py 111111111 400 1  15.67s user 0.04s system 99% cpu 15.734 total

@@ -1,0 +1,11 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+5196ff6070fdbed2e00b30907150a5ea4dc5ba83f7f5d9c66805abaec26a45a8  SquareSignedSubsetsCore.lean
+c1b1857a9f8db76b35e0b2ceef5ca119f05af4993c7aadc09fcf29c8cc24a626  SquareSignedSubsets.lean
+'SquareSignedSubsets.full_grid_signed_product_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSignedSubsets.grid_word_signed_product_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSignedSubsets.full_grid_subset_products_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSignedSubsets.grid_subset_products_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSignedSubsets.grid_word_subset_products_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.signed_exponents_not_in_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

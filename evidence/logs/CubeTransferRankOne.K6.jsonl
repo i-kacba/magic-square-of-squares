@@ -1,0 +1,6 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000011264
+{"K": 6, "primitive_vectors": 139, "polynomials": 7694, "planted_controls": 370, "records": 4, "admissible": 0, "magic": 0, "seconds": 0.2}
+{"k": [1, 1, 1], "t": ["O", "O", "O"], "identity": true}
+{"k": [1, 1, 1], "t": ["T0", "T0", "T0"], "identity": true}
+{"k": [1, 1, 1], "t": ["T1", "T1", "T1"], "identity": true}
+{"k": [1, 1, 1], "t": ["Tm1", "Tm1", "Tm1"], "identity": true}

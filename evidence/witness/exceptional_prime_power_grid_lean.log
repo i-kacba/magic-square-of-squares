@@ -1,0 +1,4 @@
+'ThreePrimeResidual.FullPrime.opposite_block_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.rational_square_divides_offset' depends on axioms: [propext]
+'ThreePrimeResidual.FullPrime.opposite_unit_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.primitive_grid_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]

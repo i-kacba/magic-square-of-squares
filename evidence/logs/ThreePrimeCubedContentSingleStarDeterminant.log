@@ -1,0 +1,13 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarDeterminant.lean:89:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarDeterminant.lean:96:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarDeterminant.lean:137:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.CubedContent.SingleStar.signed_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.square_excluded_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

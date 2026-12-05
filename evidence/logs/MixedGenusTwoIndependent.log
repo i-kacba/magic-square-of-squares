@@ -1,0 +1,36 @@
+69c86d3f135bef00bf70cad9a04d3b541373322de9b3670573e419804195731e  audit_selmer.gp
+S-unit basis (-1, fu, primes over 2,3,37): 8 elements; e,f of primes: [[2, 2, 1], [2, 2, 1], [3, 4, 1], [37, 2, 1], [37, 1, 2]]
+Hilbert-symbol coordinates are injective at 2, 3, 37
+Sampled local image ranks at 2,3,37: [4, 1, 2]
+Real image rank: 1
+Selmer group size: 4  (dimension 2)
+  mask 0: alpha=1 (square: 1)
+  mask 3: alpha=1 (square: 1)
+  mask 4: alpha=1 (square: 1)
+  mask 7: alpha=1 (square: 1)
+  Selmer element 1 equals certificate class #1
+  Selmer element 2 equals certificate class #2
+  Selmer element 3 equals certificate class #3
+  Selmer element 4 equals certificate class #4
+delta(P) = (1, u_P(theta)); u_P(theta)/eta square in K: 1, u_P(theta)/(-theta*eta) square: 0
+114f054a96f3d95470397eb6bf308754a42b45523b4dbfd57b9d3a6b1cbc8f82  audit_chabauty.gp
+#J(F_7) = 40
+v_7 of the coefficients of 40P (u; v): [0, 0, 0]; [-1, -1]
+41P mod 49: [x^2 + 15*x + 8, 29*x + 5]
+log(40P) = [4*7 + 5*7^2 + 4*7^3 + 7^4 + 7^6 + 7^7 + 2*7^9 + 4*7^10 + 2*7^11 + O(7^12), 3*7 + 7^2 + 3*7^3 + 4*7^4 + 2*7^5 + 3*7^6 + 5*7^8 + 4*7^9 + 2*7^10 + O(7^12)]
+log(40P)/7 mod 7 = [4, 3]
+consistency log(80P) - 2 log(40P), valuations: [12, 12]
+annihilator: dX/(2Y) + b*X dX/(2Y), b mod 7 = 1, v_7(b) = 0
+disk (0,0), parameter Y: first coefficients [1, 0, 2 + 5*7 + 5*7^2 + 3*7^3 + 2*7^4 + 2*7^5 + 5*7^6 + 6*7^7 + 7^8 + 7^9 + 2*7^10 + O(7^11), 0]
+disk infinity, parameter z: first coefficients [6 + 6*7 + 4*7^2 + 2*7^3 + 4*7^4 + 4*7^5 + 7^6 + 5*7^8 + 5*7^9 + 4*7^10 + O(7^11), 0, 1 + 2*7 + 4*7^2 + 5*7^3 + 6*7^4 + 2*7^5 + 7^6 + 3*7^7 + 3*7^8 + 6*7^9 + 6*7^10 + O(7^11), 0]
+9af678e2713a83c61354bcf1a87068d755c22b0433982a601c91e2cef45db08a  audit_dyadic.gp
+S-unit basis (-1, fu, primes over 2,3,37): 8 elements; e,f of primes: [[2, 2, 1], [2, 2, 1], [3, 4, 1], [37, 2, 1], [37, 1, 2]]
+Hilbert-symbol coordinates are injective at 2, 3, 37
+Sampled local image ranks at 2,3,37: [4, 1, 2]
+Real image rank: 1
+w divisor exists over Q2 (g mod u square in each completion): [1]
+F-valuations at the dyadic primes: [4, 40]; certificate classes rank 4, rank together with sampled image 4
+2009caa60e7d3dd7e7b983f1ea73618ac61bd4c9d54b015bcf8ef8cfe1a429fe  audit_points.gp
+affine rational points on y^2=xD(x), height <= 20000: [[0, 0]]
+in the 7-adic disks of (0,0) or oo: [[0, 0]]
+triple square at x=0

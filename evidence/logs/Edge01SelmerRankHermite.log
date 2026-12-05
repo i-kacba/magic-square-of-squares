@@ -1,0 +1,20 @@
+lean/MagicSquareResearch/Edge01SelmerRankHermite.lean:20:113: warning: This simp argument is unused:
+  QuadraticAlgebra.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [base, QuadraticAlgebra.im_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01SelmerRankHermite.lean:21:89: warning: This simp argument is unused:
+  QuadraticAlgebra.im_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [base, QuadraticAlgebra.re_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.ideal_hermite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.exists_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

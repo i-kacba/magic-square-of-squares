@@ -1,0 +1,31 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fe1a1528a8b5bd6264bdb96119563ff0fdd9f80b12ddab34edd2c14917c0f20e  Circle289Individual.lean
+850b1fe8201ef86b6fff39fa34d32e87ef50ce32c6c2fb4c74431264c305ab41  Circle289IndividualClasses.lean
+575e9941dcd8dc4ad900f3f75fcaa84333fb9b847e26da553358839ddaff8c85  Circle289IndividualEndpoint.lean
+9906cf1bd701ae26f204f6e899b35ee75979e12614951b9564b28ffa585b4441  Circle289IndividualTorsion.lean
+788d4c80510c26becb4b83c8370da9098906f4b5c3565db3baca29ae107a092b  Circle289IndividualQuotients.gp
+1431b773eeb28874111518f914604886e3d952fe394f7c16a4d55b64a2bc6144  Circle289IndividualDescent.py
+<stdin>:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'MagicSquareCircle289Individual.individual_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.corner_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.signed_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.axes_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.individual_locus_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.full_lifts_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.reduction_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.order_four_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MagicSquareCircle289Individual.TwistPoints : Prop :=
+∀ (d x y : ℚ),
+  d = -1 ∨ d = 119 ∨ d = 161 ∨ d = -391 →
+    y ^ 2 = x * (x - 64 * d) * (x - 289 * d) → y ≠ 0 → d = -1 ∧ (x = 136 ∨ x = -136)
+individual_locus_of_descent : TwistPoints →
+  ∀ {z w : ℚ}, z ^ 2 + w ^ 2 = 1 → (MagicSquareCoupled.corners (240 * w / 289) ↔ z = 0 ∨ w = 0)
+full_lifts_of_descent : TwistPoints →
+  ∀ {z w : ℚ},
+    z ^ 2 + w ^ 2 = 1 →
+      (MagicSquareCoupled.corners (161 * z / 289) ∧ MagicSquareCoupled.corners (240 * w / 289) ↔
+        z = 0 ∧ (w = 1 ∨ w = -1))

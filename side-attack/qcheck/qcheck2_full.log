@@ -1,0 +1,128 @@
+T=  3 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=  5 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=  6 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=  9 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 10 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 12 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 15 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 17 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 18 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 20 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 23 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 24 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 27 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 29 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 30 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 33 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 34 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 36 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 39 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 40 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 43 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 45 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 46 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 48 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 51 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 53 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 54 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 57 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 58 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 60 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 63 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T= 65 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 66 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 68 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 71 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 72 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 75 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 77 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 78 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 80 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 83 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 85 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 86 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 89 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 90 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 92 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T= 95 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T= 96 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T= 99 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=101 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=102 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=105 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=106 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=108 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=111 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=113 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=114 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=116 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=119 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=120 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=123 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=125 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=126 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=129 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=130 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=132 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=135 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=136 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=139 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=141 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=142 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=144 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=147 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=149 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=150 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=153 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=154 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=156 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=159 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=160 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=163 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=165 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=166 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=169 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=170 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=172 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=175 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=177 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=178 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=180 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=183 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=184 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=187 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=189 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=190 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=192 |T|=2 deg=4 forms=240 rank=144 dim=96 expected=96 ok
+T=195 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=197 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=198 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=201 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=202 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=204 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=207 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=209 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=210 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=212 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=215 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=216 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=219 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=221 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=222 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=225 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=226 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=228 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=231 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=232 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=235 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=237 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=238 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=240 |T|=4 deg=5 forms=432 rank=352 dim=80 expected=80 ok
+T=243 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=245 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=246 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=249 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=250 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=252 |T|=6 deg=6 forms=688 rank=624 dim=64 expected=64 ok
+T=255 |T|=8 deg=7 forms=1008 rank=960 dim=48 expected=48 ok
+characters checked: 127, mismatches: 0

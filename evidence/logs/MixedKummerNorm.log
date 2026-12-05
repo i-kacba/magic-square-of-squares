@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedKummerNorm.mumford_norm_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerNorm.mumford_abs_norm_square' depends on axioms: [propext, Classical.choice, Quot.sound]

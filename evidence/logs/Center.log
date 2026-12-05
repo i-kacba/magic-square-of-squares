@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/Center.lean:79:59: warning: Try `simp at hpos` instead of `simpa using hpos`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'MagicSquareCenter.lines_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.grid_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.opposite_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.official_iff_centered' depends on axioms: [propext, Classical.choice, Quot.sound]

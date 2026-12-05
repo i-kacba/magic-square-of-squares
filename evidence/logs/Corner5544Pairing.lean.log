@@ -1,0 +1,8 @@
+'MagicSquareCorner5544.coverA_identity' depends on axioms: [propext, Quot.sound]
+'MagicSquareCorner5544.coverB_identity' depends on axioms: [propext, Quot.sound]
+'MagicSquareCorner5544.conic_coefficients' depends on axioms: [propext]
+'MagicSquareCorner5544.tangent_points_on_conics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.local_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.torsion_representatives' depends on axioms: [propext]
+'MagicSquareCorner5544.classes_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.reduction_certificate' depends on axioms: [propext]

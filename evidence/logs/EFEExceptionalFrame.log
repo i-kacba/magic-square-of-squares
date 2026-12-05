@@ -1,0 +1,10 @@
+'ThreePrimeResidual.EFEExceptional.first_dyadic_signs_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFEExceptional.third_dyadic_signs_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFEExceptional.full_columns_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.frameSign_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.signed_to_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.signed_avoids_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]

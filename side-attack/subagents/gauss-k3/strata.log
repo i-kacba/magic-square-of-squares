@@ -1,0 +1,22 @@
+1. D(lucas) + J == 0 : True
+2. sigma_2^2 - 4 sigma_4 == D : True  sum y = 0
+   ten triple sums == {S} + nine entries : True
+   control K: semimagic True diagonals 1275 1275
+   control K: (m,a,b) = (425, -304, -104)  J = -20660068125 {3: 2, 5: 4, 17: 2, 71: 1, 179: 1}  D_of == -J: True
+   Bremner: squares among entries: 7  J = -1210047452853732984381 {3: 1, 11: 1, 17: 4, 97: 1, 229: 1, 263: 1, 5171: 1, 14533: 1}
+3. strata of the magic plane over F_p (points up to scaling):
+   p=5: on singular lines: [(0, 1, 1), (0, 1, 4)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 14, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=7: on singular lines: [(0, 1, 1), (0, 1, 6)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 16, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=11: on singular lines: [(0, 1, 1), (0, 1, 10)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 20, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=13: on singular lines: [(0, 1, 1), (0, 1, 12)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 22, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=17: on singular lines: [(0, 1, 1), (0, 1, 16)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 26, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=19: on singular lines: [(0, 1, 1), (0, 1, 18)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 28, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=23: on singular lines: [(0, 1, 1), (0, 1, 22)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 32, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=29: on singular lines: [(0, 1, 1), (0, 1, 28)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 38, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=31: on singular lines: [(0, 1, 1), (0, 1, 30)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 40, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=37: on singular lines: [(0, 1, 1), (0, 1, 36)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 46, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=41: on singular lines: [(0, 1, 1), (0, 1, 40)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 50, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+   p=43: on singular lines: [(0, 1, 1), (0, 1, 42)];  (tropes=0, D=0, line, special): count  {(2, False, False, False): 52, (3, False, False, False): 4, (4, False, False, False): 2, (4, True, True, False): 2}
+4. lift and association:
+   control K: D = 20660068125; conj(V) is the other lift: True; normalised Cof(V) (association) is the other lift: True
+   semi-magic [[11,23,71],[43,59,19],[61,41,17]]: D = -1587732301155; conj(V) is the other lift: True; normalised Cof(V) (association) is the other lift: True

@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedDyadicDivisors.exact_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.Factors.weierstrass_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

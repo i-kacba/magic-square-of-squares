@@ -1,0 +1,26 @@
+1092 primitive semi-magic squares of squares with 9 distinct roots, S <= 30000
+S=3249 X=[[4, 23, 52], [32, 44, 17], [47, 28, 16]] J=0 sign=-
+   J = {}
+   good primes []: S is QR mod each: True; unique class: True; prod J_sigma matches J on good primes: True
+   J_sigma = [8, 88, 8, 184, 32, 64, 8, 8, 32, 0, 376, 56, 104, 136, 8, 8]
+S=3249 X=[[4, 32, 47], [23, 44, 28], [52, 17, 16]] J=0 sign=-
+   J = {}
+   good primes []: S is QR mod each: True; unique class: True; prod J_sigma matches J on good primes: True
+   J_sigma = [8, 88, 32, 64, 8, 184, 8, 8, 32, 0, 104, 136, 376, 56, 8, 8]
+S=3249 X=[[4, 47, 32], [23, 28, 44], [52, 16, 17]] J=0 sign=-
+   J = {}
+   good primes []: S is QR mod each: True; unique class: True; prod J_sigma matches J on good primes: True
+   J_sigma = [8, 32, 88, 64, 32, 104, 0, 136, 8, 8, 184, 8, 376, 8, 56, 8]
+S=3249 X=[[4, 52, 23], [32, 17, 44], [47, 16, 28]] J=0 sign=-
+   J = {}
+   good primes []: S is QR mod each: True; unique class: True; prod J_sigma matches J on good primes: True
+   J_sigma = [8, 8, 88, 184, 32, 376, 0, 56, 32, 8, 64, 8, 104, 8, 136, 8]
+S=3249 X=[[16, 17, 52], [28, 44, 23], [47, 32, 4]] J=0 sign=-
+   J = {}
+   good primes []: S is QR mod each: True; unique class: True; prod J_sigma matches J on good primes: True
+   J_sigma = [8, 8, 104, 184, 376, 64, 8, 0, 32, 8, 32, 56, 8, 136, 8, 88]
+S=3249 X=[[16, 28, 47], [17, 44, 32], [52, 23, 4]] J=0 sign=-
+   J = {}
+   good primes []: S is QR mod each: True; unique class: True; prod J_sigma matches J on good primes: True
+   J_sigma = [8, 8, 376, 64, 104, 184, 8, 0, 32, 8, 8, 136, 32, 56, 8, 88]
+{'J>0': 144, 'J<0': 276, 'J=0': 672, 'qr_fail': 0, 'unique_fail': 0, 'match_fail': 0}

@@ -1,0 +1,5 @@
+'MagicSquareCenter.MixedFullPrimeSieve.mixed_pair_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedFullPrimeSieve.physical_full_prime_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedFullPrimeSieve.tangent_den_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

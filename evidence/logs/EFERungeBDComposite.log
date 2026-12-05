@@ -1,0 +1,10 @@
+'ThreePrimeResidual.EFERungeBDComposite.boundary_divisors_at_components' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFERungeBDComposite.no_composite_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFERungeBDComposite.no_composite_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERungeBDComposite.no_composite_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

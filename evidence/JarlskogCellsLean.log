@@ -1,0 +1,9 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+686cc04b1d27a6ddce18d72f0636866b218d437a4ba131d1d26ff834bd29bd56  JarlskogCells.lean
+'MagicSquareCenter.JarlskogCells.center_dvd' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.JarlskogCells.edge_dvd' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.JarlskogCells.corner_dvd' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.JarlskogCells.cell_sq_mod' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.JarlskogCells.grid_sq_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.JarlskogCells.grid_nonzero_sq_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.JarlskogCells.J_mod_144' depends on axioms: [propext, Quot.sound]

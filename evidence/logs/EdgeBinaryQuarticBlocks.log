@@ -1,0 +1,7 @@
+'MagicSquareCenter.EdgeBinaryQuartic.signClass_eq_iff' does not depend on any axioms
+'MagicSquareCenter.EdgeBinaryQuartic.sign_block_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.prime_dvd_sign_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.sign_blocks_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.original_word_sign_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

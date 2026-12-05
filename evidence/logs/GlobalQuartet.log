@@ -1,0 +1,3 @@
+'GlobalQuartet.circle_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.signed_products_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.official_implies_separated_products' depends on axioms: [propext, Classical.choice, Quot.sound]

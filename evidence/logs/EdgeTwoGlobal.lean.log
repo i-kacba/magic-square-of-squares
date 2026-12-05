@@ -1,0 +1,1 @@
+'MagicSquares.Witness.EdgeSieve.edge_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ThreePrimeResidual.SharedEdge.JointPhase.opposite_sign_mod_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

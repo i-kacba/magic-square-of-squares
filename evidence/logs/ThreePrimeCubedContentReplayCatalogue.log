@@ -1,0 +1,2 @@
+'ThreePrimeResidual.CubedContent.new_square_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.remaining_of_census' depends on axioms: [propext, Classical.choice, Quot.sound]

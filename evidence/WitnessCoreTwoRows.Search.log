@@ -1,0 +1,46 @@
+AP REUSE 40 primitive triples 331 {'pairs in same square class': 49, 'scaled pairs coprime to 6': 12, 'two rows reconstructed': 24, 'positive grid with 6 squares': 11, 'nonpositive third row': 12, 'positive grid with 7 squares': 1} minimum positive core (47, 37, (5, 2), (6, 1), (1, 29, 41), (23, 37, 47), (((1, 29, 41), (23, 37, 47)), ((1, 841, 1681), (529, 1369, 2209), (1057, 1897, 2737)), (1, 1, 1), (1, 1))) nonunit axes (353, 725, (9, 8), (17, 8), (47, 353, 71), (127, 145, 23), (((47, 353, 497), (635, 725, 805)), ((2209, 124609, 247009), (403225, 525625, 648025), (804241, 926641, 1049041)), (1, 1, 7), (1, 5)))
+CORE (1, 5, 7) (1, 5, 7) RECONSTRUCTION None RESULTS {'rank or signs': 1}
+CORE (1, 1, 5) (1, 7, 1) RECONSTRUCTION None RESULTS {'rank or signs': 1}
+FINAL GUARD CONTROL (1, 1, 1) {'positive grid with 9 squares': 1, 'illegal square board': 1}
+FINAL GUARD CONTROL (1, 5, 7) {'positive grid with 9 squares': 1, 'canonical core mismatch': 1}
+AP REUSE 256 primitive triples 13332 {'pairs in same square class': 624, 'scaled pairs coprime to 6': 160, 'two rows reconstructed': 320, 'positive grid with 6 squares': 178, 'nonpositive third row': 141, 'positive grid with 7 squares': 1} minimum positive core (47, 37, (5, 2), (6, 1), (1, 29, 41), (23, 37, 47), (((1, 29, 41), (23, 37, 47)), ((1, 841, 1681), (529, 1369, 2209), (1057, 1897, 2737)), (1, 1, 1), (1, 1))) nonunit axes (353, 725, (9, 8), (17, 8), (47, 353, 71), (127, 145, 23), (((47, 353, 497), (635, 725, 805)), ((2209, 124609, 247009), (403225, 525625, 648025), (804241, 926641, 1049041)), (1, 1, 7), (1, 5)))
+SCOPE 301 alphabet 101 buckets 24 indices 0 4
+BUCKET 1 column pairs 313 {'triplets tested': 3202010, 'column square vector': 3202002, 'row-content ratio': 4, 'zero or opposite steps': 4}
+BUCKET 25 column pairs 379 {'triplets tested': 6139412, 'column square vector': 6139412}
+SCANNED RECONSTRUCTION (1, 29, 41) (23, 37, 47) (((1, 29, 41), (23, 37, 47)), ((1, 841, 1681), (529, 1369, 2209), (1057, 1897, 2737)), (1, 1, 1), (1, 1))
+BUCKET 49 column pairs 381 {'triplets tested': 6010630, 'column square vector': 6010620, 'row-content ratio': 5, 'two rows reconstructed': 1, 'positive grid with 6 squares': 1, 'zero or opposite steps': 4}
+BUCKET 73 column pairs 389 {'triplets tested': 6463070, 'column square vector': 6463070}
+SLICE TOTAL {'triplets tested': 21815122, 'column square vector': 21815104, 'row-content ratio': 9, 'zero or opposite steps': 8, 'two rows reconstructed': 1, 'positive grid with 6 squares': 1}
+SCOPE 301 alphabet 101 buckets 24 indices 4 8
+BUCKET 97 column pairs 384 {'triplets tested': 6401011, 'column square vector': 6401000, 'zero or opposite steps': 4, 'row-content ratio': 7}
+BUCKET 121 column pairs 386 {'triplets tested': 6347064, 'column square vector': 6347064}
+SCANNED RECONSTRUCTION (31, 109, 151) (167, 197, 223) (((31, 109, 151), (167, 197, 223)), ((961, 11881, 22801), (27889, 38809, 49729), (54817, 65737, 76657)), (1, 1, 1), (1, 1))
+BUCKET 145 column pairs 397 {'triplets tested': 6806130, 'column square vector': 6806116, 'zero or opposite steps': 8, 'row-content ratio': 5, 'two rows reconstructed': 1, 'positive grid with 6 squares': 1}
+BUCKET 169 column pairs 386 {'triplets tested': 6259821, 'column square vector': 6259821}
+SLICE TOTAL {'triplets tested': 25814026, 'column square vector': 25814001, 'zero or opposite steps': 12, 'row-content ratio': 12, 'two rows reconstructed': 1, 'positive grid with 6 squares': 1}
+SCOPE 301 alphabet 101 buckets 24 indices 8 12
+BUCKET 193 column pairs 406 {'triplets tested': 7028936, 'column square vector': 7028926, 'zero or opposite steps': 7, 'row-content ratio': 3}
+BUCKET 217 column pairs 395 {'triplets tested': 6694828, 'column square vector': 6694828}
+BUCKET 241 column pairs 388 {'triplets tested': 6524125, 'column square vector': 6524109, 'zero or opposite steps': 10, 'row-content ratio': 6}
+BUCKET 265 column pairs 392 {'triplets tested': 6621265, 'column square vector': 6621265}
+SLICE TOTAL {'triplets tested': 26869154, 'column square vector': 26869128, 'zero or opposite steps': 17, 'row-content ratio': 9}
+SCOPE 301 alphabet 101 buckets 24 indices 12 16
+BUCKET 289 column pairs 406 {'triplets tested': 6860338, 'column square vector': 6860330, 'zero or opposite steps': 4, 'row-content ratio': 4}
+BUCKET 313 column pairs 392 {'triplets tested': 6621265, 'column square vector': 6621265}
+BUCKET 337 column pairs 388 {'triplets tested': 6524125, 'column square vector': 6524109, 'zero or opposite steps': 10, 'row-content ratio': 6}
+BUCKET 361 column pairs 395 {'triplets tested': 6694828, 'column square vector': 6694828}
+SLICE TOTAL {'triplets tested': 26700556, 'column square vector': 26700532, 'zero or opposite steps': 14, 'row-content ratio': 10}
+SCOPE 301 alphabet 101 buckets 24 indices 16 20
+BUCKET 385 column pairs 406 {'triplets tested': 7028936, 'column square vector': 7028926, 'zero or opposite steps': 7, 'row-content ratio': 3}
+BUCKET 409 column pairs 386 {'triplets tested': 6259821, 'column square vector': 6259821}
+SCANNED RECONSTRUCTION (223, 197, 167) (151, 109, 31) (((223, 197, 167), (151, 109, 31)), ((49729, 38809, 27889), (22801, 11881, 961), (-4127, -15047, -25967)), (1, 1, 1), (1, 1))
+BUCKET 433 column pairs 397 {'triplets tested': 6806130, 'column square vector': 6806116, 'zero or opposite steps': 8, 'row-content ratio': 5, 'two rows reconstructed': 1, 'nonpositive third row': 1}
+BUCKET 457 column pairs 386 {'triplets tested': 6347064, 'column square vector': 6347064}
+SLICE TOTAL {'triplets tested': 26441951, 'column square vector': 26441927, 'zero or opposite steps': 15, 'row-content ratio': 8, 'two rows reconstructed': 1, 'nonpositive third row': 1}
+SCOPE 301 alphabet 101 buckets 24 indices 20 24
+BUCKET 481 column pairs 384 {'triplets tested': 6401011, 'column square vector': 6401000, 'zero or opposite steps': 4, 'row-content ratio': 7}
+BUCKET 505 column pairs 389 {'triplets tested': 6463070, 'column square vector': 6463070}
+SCANNED RECONSTRUCTION (47, 37, 23) (41, 29, 1) (((47, 37, 23), (41, 29, 1)), ((2209, 1369, 529), (1681, 841, 1), (1153, 313, -527)), (1, 1, 1), (1, 1))
+BUCKET 529 column pairs 381 {'triplets tested': 6010630, 'column square vector': 6010620, 'zero or opposite steps': 4, 'row-content ratio': 5, 'two rows reconstructed': 1, 'nonpositive third row': 1}
+BUCKET 553 column pairs 379 {'triplets tested': 6139412, 'column square vector': 6139412}
+SLICE TOTAL {'triplets tested': 25014123, 'column square vector': 25014102, 'zero or opposite steps': 8, 'row-content ratio': 12, 'two rows reconstructed': 1, 'nonpositive third row': 1}

@@ -1,0 +1,10 @@
+'MagicSquareCenter.OffsetDenominator.Profile.rank_four_of_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.OffsetDenominator.Profile.fixed_normal_groups' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.OffsetDenominator.Profile.rank_three_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetDenominator.Profile.rank_four_of_failed_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

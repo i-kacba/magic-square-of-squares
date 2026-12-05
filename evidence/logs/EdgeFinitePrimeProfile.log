@@ -1,0 +1,5 @@
+'MagicSquareCenter.EdgePole.physical_prime_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.finite_edge_prime_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.four_large_primes_of_missing_finite_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

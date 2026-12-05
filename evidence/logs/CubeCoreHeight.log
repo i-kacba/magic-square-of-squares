@@ -1,0 +1,2 @@
+'MagicSquareCenter.CubeCore.board_root_le_core_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.CubeCore.board_eq_of_core_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+MODULAR modulus=64 bank_entries=360 remaining=432
+MODULAR modulus=9 bank_entries=48 remaining=162
+MODULAR modulus=5 bank_entries=32 remaining=56
+MODULAR modulus=169 bank_entries=20 remaining=18
+MODULAR modulus=1369 bank_entries=20 remaining=8
+MODULAR modulus=23 bank_entries=26 remaining=4
+RETAIN [(2, 13, 37, 962), (15, 42, 2, 35), (935, 238, 22, 35), (539682, 1887, 143, 2)]

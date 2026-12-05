@@ -1,0 +1,9 @@
+'MagicSquareCenter.GaussianWords.sparse_phase_common_square_all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.GaussianWords.full_support_of_squarefree_phase_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.GaussianWords.full_support_of_squarefree_phase_relation_of_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

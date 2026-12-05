@@ -1,0 +1,3 @@
+'MagicSquareEuclidean.square_grid_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareEuclidean.opposite_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareEuclidean.official_iff_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ThreePrimeResidual.EFEScaled.powered_off_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.points_of_scaled_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.finite_row_scaled_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

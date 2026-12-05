@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarRemaining.lean:58:75: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.CubedContent.SingleStar.initial_structure_counts' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.remaining_exact' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.SingleStar.excluded_subset' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.SingleStar.remaining_structure_counts' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.square_remaining_after_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

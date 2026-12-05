@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/Edge01MordellWeilReduced.lean:149:15: warning: This simp argument is unused:
+  Y
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [base, ordinate, QuadraticAlgebra.re_mul, QuadraticAlgebra.im_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.reduced_of_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

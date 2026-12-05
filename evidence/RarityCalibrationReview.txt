@@ -1,0 +1,91 @@
+[offset-stats] <session-1>.jsonl <session-2>
+numpy 2.5.4
+16
+N = 2000000  exact hourglass hits: []
+range_hi  #e(|D|>=3)  pairs   exact  mean_bin(1<=|D|<=60)  uniform_model
+      256         9          2     0       0.0000       0.0065
+      512        23         14     0       0.0083       0.0130
+     1024        56         41     0       0.0083       0.0089
+     2048       136        138     0       0.0333       0.0123
+     4096       308        423     0       0.0333       0.0100
+     8192       690       1254     0       0.0250       0.0080
+    16384      1536       3249     0       0.0000       0.0057
+    32768      3338       8680     0       0.0000       0.0044
+    65536      7170      21948     0       0.0083       0.0031
+   131072     15314      55014     0       0.0000       0.0022
+   262144     32315     134451     0       0.0000       0.0015
+   524288     67982     325053     0       0.0000       0.0010
+  1048576    142303     774540     0       0.0000       0.0007
+  2097152    268450    1648897     0       0.0000       0.0004
+total expected exact hits for e<=N: empirical-bin 0.117, uniform model 0.078
+residue structure of Delta mod 5,7 (counts):
+5 [7, 3, 0, 1, 3]
+7 [2, 2, 4, 1, 3, 1, 1]
+11 [3, 2, 2, 0, 0, 0, 2, 1, 0, 0, 4]
+13 [0, 0, 1, 1, 0, 1, 2, 2, 3, 2, 0, 2, 0]
+
+[offset-kappa] <session-1>.jsonl <session-3>
+N=3000000 eta=0.002
+range_hi   near3_obs  near3_model  kappa3 | near4_obs  near4_model kappa4 | E[exact hourglass]  E[exact full]
+      256          0         0.0   0.000 |         0         0.0  0.000 |      0.00653    2.471e-05
+      512          0         0.3   0.000 |         0         0.0  0.000 |      0.01303    1.489e-05
+     1024          1         0.9   1.116 |         0         0.0  0.000 |      0.00893    2.247e-06
+     2048          7         4.0   1.731 |         0         0.1  0.000 |      0.01231    1.751e-06
+     4096         19        13.9   1.364 |         0         0.6  0.000 |      0.01003    3.354e-07
+     8192         55        46.6   1.179 |         0         2.2  0.000 |      0.00798    7.219e-08
+    16384        179       135.3   1.323 |         3         7.2  0.416 |      0.00574    1.443e-08
+    32768        539       417.3   1.292 |        15        27.6  0.544 |      0.00442    3.311e-09
+    65536       1581      1157.9   1.365 |        62        84.4  0.735 |      0.00311    6.717e-10
+   131072       4563      3327.7   1.371 |       233       288.6  0.807 |      0.00224    1.495e-10
+   262144      12684      9114.3   1.392 |       837       925.2  0.905 |      0.00153    2.940e-11
+   524288      34733     24668.1   1.408 |      2915      2854.7  1.021 |      0.00104    5.673e-12
+  1048576      93409     65443.9   1.427 |      9499      8591.5  1.106 |      0.00069    1.092e-12
+  2097152     249779    173375.1   1.441 |     31075     26651.3  1.166 |      0.00046    2.141e-13
+  4194304     262903    180818.0   1.454 |     38881     30865.4  1.260 |      0.00017    2.841e-14
+sum over e<=N: E[hourglass]=0.0782  E[full square]=4.402e-05
+X=1e+15: expected # full square with center root > X  <=  10^-33.4  (sigma=1.35)
+X=1e+15: expected # hourglass with center root > X  <=  10^-7.9  (sigma=1.2)
+X=5e+12: expected # full square with center root > X  <=  10^-27.4  (sigma=1.4)
+X=5e+12: expected # hourglass with center root > X  <=  10^-6.2  (sigma=1.25)
+
+[near-20000] <session-4>.jsonl <session-5>
+e <= 20000: grids with >=7 squares (non-square cells listed):
+  non-squares AN: 16
+  non-squares AEa: 16
+  examples: [(425, 138600, 41496, 'AN'), (425, 41496, 138600, 'AEa'), (2125, 3465000, 1037400, 'AN'), (2125, 1037400, 3465000, 'AEa'), (2975, 6791400, 2033304, 'AN'), (2975, 2033304, 6791400, 'AEa'), (4675, 16770600, 5021016, 'AN'), (4675, 5021016, 16770600, 'AEa'), (5525, 23423400, 7012824, 'AN'), (5525, 7012824, 23423400, 'AEa'), (7225, 40055400, 11992344, 'AN'), (7225, 11992344, 40055400, 'AEa')]
+  consequence checks (holds, #cells, primitive-lines): {(True, 2, False): 32}
+
+[near-6000] <session-4>.jsonl <session-6>
+e <= 6000: grids with >=7 squares (non-square cells listed):
+  non-squares ACN: 157
+  non-squares ACEa: 157
+  non-squares ABC: 155
+  non-squares ACD: 155
+  non-squares BDN: 140
+  non-squares BDEa: 140
+  non-squares CEaW: 135
+  non-squares CNS: 135
+  non-squares ACW: 105
+  non-squares ACS: 105
+  non-squares BCD: 90
+  non-squares EaNS: 73
+  non-squares EaNW: 73
+  non-squares AEaW: 39
+  non-squares ANS: 39
+  non-squares EaSW: 34
+  non-squares NSW: 34
+  non-squares DNS: 28
+  non-squares BEaW: 28
+  non-squares BNS: 24
+  non-squares DEaW: 24
+  non-squares ABD: 22
+  non-squares BDS: 15
+  non-squares BDW: 15
+  non-squares AN: 5
+  non-squares AEa: 5
+  examples: [(25, 336, 600, 'ABC'), (25, 336, 264, 'BDN'), (25, 264, 336, 'BDEa'), (25, 600, 264, 'ACN'), (25, 600, 336, 'ACD'), (25, 264, 600, 'ACEa'), (65, 6000, 3000, 'CEaW'), (65, 3000, 6000, 'CNS'), (65, 2856, 840, 'EaNS'), (65, 840, 2856, 'EaNW'), (85, 11544, 5544, 'ACW'), (85, 5544, 3360, 'CNS')]
+  consequence checks (holds, #cells, primitive-lines): {(True, 2, False): 10}
+
+da08614c3508f60e3e61165fb0a4739f5dddb2968ba008298bae3bf9f3547bb4  work/hourglass_kappa.py
+92968691c58dee907789aae4c145749a779e3476ffe2023f2a26b31167b30144  work/hourglass_stats.py
+6d2510d3bde16527bb63897e2cca583fa62189c94aeb0c26d9d056eaaa74816a  level3/nearmiss.py

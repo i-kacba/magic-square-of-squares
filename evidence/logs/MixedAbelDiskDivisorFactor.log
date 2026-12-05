@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelDiskDivisor.factor_of_ideal_equality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.restrict_cleared_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelPrepared.small_fraction_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelPrepared.small_fraction_circle_after' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelPrepared.small_fraction_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelPrepared.quotient_circle' depends on axioms: [propext, Classical.choice, Quot.sound]

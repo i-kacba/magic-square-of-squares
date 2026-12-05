@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedFullRow.full_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedFullRow.both_types' depends on axioms: [propext, Classical.choice, Quot.sound]

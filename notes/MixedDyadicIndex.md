@@ -1,0 +1,11 @@
+# The dyadic doubling quotient
+
+For any additive abelian group `J`, `doubling_index` takes a finite-index subgroup `H` and an additive equivalence from `H` to `ℤ_[2] × ℤ_[2]`. It proves that the index of the image of doubling is finite and equals four times the cardinality of its kernel.
+
+Reduction modulo 2 gives the factor four on `H`. Its intersection with the ambient kernel is trivial. Comparison of the indices of `2H` through `H` and through `2J` then yields the formula. [Index proof](../lean/MagicSquareResearch/MixedDyadicIndex.lean)
+
+For the exact factorization `X * F * G`, `reduced_two_torsion_iff` classifies the reduced charts fixed by negation. The four charts are `(1,0)`, `(X,0)`, `(F,0)` and `(G,0)`. The first is the identity chart and the second is the branch at zero. The proof splits the monic abscissa among the three irreducible factors and discards all products of degree greater than two. The theorem `torsion_card_le_four` turns this classification into a finite cardinal bound when the group has an injective reduced representation compatible with negation. [Torsion proof](../lean/MagicSquareResearch/MixedDyadicIndexTorsion.lean)
+
+The previous independence theorem gives sixteen distinct products of the four rows. With a Kummer homomorphism on the doubling quotient, realizing each individual row suffices to realize all sixteen products. The cardinal bound makes the sixteen chosen lifts exhaust the quotient. The theorem `local_image_of_rows` yields index 16, kernel cardinal 4 and the row-product representation of every image value. [Image proof](../lean/MagicSquareResearch/MixedDyadicIndexImage.lean)
+
+For the actual dyadic Jacobian, supply the finite-index additive lattice, the reduced chart map and its compatibility with negation, and the Kummer homomorphism on the quotient with the four row realizations. For a compact topological group, `AddSubgroup.quotient_finite_of_isOpen` and `AddSubgroup.finiteIndex_of_finite_quotient` supply finite index once the lattice is open. To use the result for a global descent class, identify its localization with the same Kummer evaluation. The existing `rows_iff` then converts the resulting row product into the finite mask condition.

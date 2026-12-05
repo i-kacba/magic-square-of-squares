@@ -1,0 +1,6 @@
+'MagicSquareCenter.DoubleDepthCorners.denominator_from_three_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.signed_triple_light_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

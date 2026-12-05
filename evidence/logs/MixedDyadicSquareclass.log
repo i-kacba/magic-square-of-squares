@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedDyadicSquareclass.component_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicSquareclass.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicSquareclass.global_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicSquareclass.local_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

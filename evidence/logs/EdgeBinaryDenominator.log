@@ -1,0 +1,14 @@
+'MagicSquareCenter.EdgeBinaryDenominator.depth_one_of_edge_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.complementary_prime_at_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.overlap_one_of_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.binary_rank_of_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.complementary_indices_at_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.primitive_support_of_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

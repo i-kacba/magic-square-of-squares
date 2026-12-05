@@ -1,0 +1,2 @@
+'ThreePrimeResidual.MagicNumbers.previousNames_count' does not depend on any axioms
+'ThreePrimeResidual.MagicNumbers.primitive_grid_avoids_six' depends on axioms: [propext, Classical.choice, Quot.sound]

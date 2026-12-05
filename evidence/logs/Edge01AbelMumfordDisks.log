@@ -1,0 +1,59 @@
+lean/MagicSquareResearch/Edge01AbelMumfordDisks.lean:76:28: warning: This simp argument is unused:
+  derivative_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_mul, derivative_ofNat, derivative_X, derivative_pow, zero_mul, mul_zero, zero_add,
+    sub_zero, add_zero, one_mul, mul_one, eval_mul, eval_add, eval_sub, eval_pow, eval_X, eval_ofNat, map_mul, map_add,
+    map_sub, map_pow, map_ofNat, rz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelMumfordDisks.lean:77:46: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_mul, derivative_sub, derivative_ofNat, derivative_X, derivative_pow, zero_mul, mul_zero,
+    zero_add, add_zero, one_mul, mul_one, eval_mul, eval_add, eval_sub, eval_pow, eval_X, eval_ofNat, map_mul, map_add,
+    map_sub, map_pow, map_ofNat, rz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelMumfordDisks.lean:77:64: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_mul, derivative_sub, derivative_ofNat, derivative_X, derivative_pow, zero_mul, mul_zero,
+    zero_add, sub_zero, add_zero, mul_one, eval_mul, eval_add, eval_sub, eval_pow, eval_X, eval_ofNat, map_mul, map_add,
+    map_sub, map_pow, map_ofNat, rz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ordinary_mumford_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.branch_mumford_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.BranchChart.abscissa_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+lean/MagicSquareResearch/Edge01AbelMumfordDisks.lean:191:33: warning: This simp argument is unused:
+  Cantor.mumford
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelMumfordDisks.lean:192:33: warning: This simp argument is unused:
+  Cantor.mumford
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.ordinary_numerator_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.branch_numerator_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.principal_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

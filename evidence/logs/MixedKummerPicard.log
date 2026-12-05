@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedKummerPicard.chart_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerPicard.class_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+lean/MagicSquareResearch/MixedKummerDuplicationTheta.lean:113:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedKummerDuplication.agrees_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerDuplication.theta_double' depends on axioms: [propext, Classical.choice, Quot.sound]

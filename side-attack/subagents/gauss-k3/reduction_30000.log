@@ -1,0 +1,150 @@
+Part B: p-adic points of the magic plane (entries need not be global squares)
+   p | m only                     p=5 (m,a,b)=(25, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 1, (1, 1): 2, (2, 2): 1}
+        brackets with positive valuation at the two primes: [('126', 1), ('135', 2), ('234', 1), ('456', 2)] | [('123', 2), ('156', 1), ('246', 2), ('345', 1)]
+   p | m, a   (0:0:1)             p=5 (m,a,b)=(75, 50, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 3}
+        brackets with positive valuation at the two primes: [('124', 3), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 3)]
+   p | m, b   (0:1:0)             p=5 (m,a,b)=(75, 1, 50): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 3}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 3)] | [('126', 3), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=5 (m,a,b)=(75, 26, 1): v_p(D)=4, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=5 (m,a,b)=(75, 26, -1): v_p(D)=4, not split -> skipped
+   p | m+a only                   p=5 (m,a,b)=(1, 24, 7): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 1}
+        brackets with positive valuation at the two primes: [('124', 2), ('346', 1)] | [('125', 1), ('356', 2)]
+   p | m+a+b only                 p=5 (m,a,b)=(1, 21, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2, (0, 2): 1}
+        brackets with positive valuation at the two primes: [('146', 2), ('236', 1)] | [('145', 1), ('235', 2)]
+   p | m+a, m-a-b (two entries)   p=5 (m,a,b)=(1, 24, 27): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('346', 2)] | [('125', 2), ('356', 2)]
+   p | m only                     p=7 (m,a,b)=(49, 3, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('135', 2), ('456', 2)] | [('123', 2), ('246', 2)]
+   p | m, a   (0:0:1)             p=7 (m,a,b)=(147, 98, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=7 (m,a,b)=(147, 1, 98): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=7 (m,a,b)=(147, 50, 1): v_p(D)=5, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=7 (m,a,b)=(147, 50, -1): v_p(D)=5, not split -> skipped
+   p | m+a only                   p=7 (m,a,b)=(1, 48, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2)] | [('356', 2)]
+   p | m+a+b only                 p=7 (m,a,b)=(1, 45, 3): v_p(D)=2, not split -> skipped
+   p | m+a, m-a-b (two entries)   p=7 (m,a,b)=(1, 48, 51): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=11 (m,a,b)=(121, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('246', 2)] | [('135', 2), ('456', 2)]
+   p | m, a   (0:0:1)             p=11 (m,a,b)=(363, 242, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=11 (m,a,b)=(363, 1, 242): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=11 (m,a,b)=(363, 122, 1): v_p(D)=4, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=11 (m,a,b)=(363, 122, -1): v_p(D)=4, not split -> skipped
+   p | m+a only                   p=11 (m,a,b)=(1, 120, 3): v_p(D)=2, not split -> skipped
+   p | m+a+b only                 p=11 (m,a,b)=(1, 117, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('235', 2)] | [('146', 2)]
+   p | m+a, m-a-b (two entries)   p=11 (m,a,b)=(1, 120, 123): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=13 (m,a,b)=(169, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('135', 2), ('456', 2)] | [('123', 2), ('246', 2)]
+   p | m, a   (0:0:1)             p=13 (m,a,b)=(507, 338, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=13 (m,a,b)=(507, 1, 338): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=13 (m,a,b)=(507, 170, 1): v_p(D)=4, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=13 (m,a,b)=(507, 170, -1): v_p(D)=4, not split -> skipped
+   p | m+a only                   p=13 (m,a,b)=(1, 168, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2)] | [('356', 2)]
+   p | m+a+b only                 p=13 (m,a,b)=(1, 165, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('235', 2)] | [('146', 2)]
+   p | m+a, m-a-b (two entries)   p=13 (m,a,b)=(1, 168, 171): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=29 (m,a,b)=(841, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('246', 2)] | [('135', 2), ('456', 2)]
+   p | m, a   (0:0:1)             p=29 (m,a,b)=(2523, 1682, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=29 (m,a,b)=(2523, 1, 1682): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=29 (m,a,b)=(2523, 842, 1): v_p(D)=4; v_p(tropes)={'S': 2, (1, 0): 2, (1, 1): 2, (1, 2): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m, a+b (0:1:-1) cusp       p=29 (m,a,b)=(2523, 842, -1): v_p(D)=4; v_p(tropes)={'S': 2, (0, 1): 2, (1, 1): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m+a only                   p=29 (m,a,b)=(1, 840, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('356', 2)] | [('124', 2)]
+   p | m+a+b only                 p=29 (m,a,b)=(1, 837, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('146', 2)] | [('235', 2)]
+   p | m+a, m-a-b (two entries)   p=29 (m,a,b)=(1, 840, 843): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=37 (m,a,b)=(1369, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('246', 2)] | [('135', 2), ('456', 2)]
+   p | m, a   (0:0:1)             p=37 (m,a,b)=(4107, 2738, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=37 (m,a,b)=(4107, 1, 2738): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=37 (m,a,b)=(4107, 1370, 1): v_p(D)=4; v_p(tropes)={'S': 2, (1, 0): 2, (1, 1): 2, (1, 2): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m, a+b (0:1:-1) cusp       p=37 (m,a,b)=(4107, 1370, -1): v_p(D)=4; v_p(tropes)={'S': 2, (0, 1): 2, (1, 1): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m+a only                   p=37 (m,a,b)=(1, 1368, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('356', 2)] | [('124', 2)]
+   p | m+a+b only                 p=37 (m,a,b)=(1, 1365, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('146', 2)] | [('235', 2)]
+   p | m+a, m-a-b (two entries)   p=37 (m,a,b)=(1, 1368, 1371): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('346', 2)] | [('125', 2), ('356', 2)]
+Part A: 1092 primitive semi-magic squares of squares, S <= 30000
+   NO STABLE MODEL 10011 [[7, 41, 91], [61, 77, 19], [79, 49, 37]] 7 cells [(0, 0), (0, 2), (1, 1), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[7, 61, 79], [41, 77, 49], [91, 19, 37]] 7 cells [(0, 0), (1, 1), (1, 2), (2, 0)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[7, 79, 61], [41, 49, 77], [91, 37, 19]] 7 cells [(0, 0), (1, 1), (1, 2), (2, 0)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[7, 91, 41], [61, 19, 77], [79, 37, 49]] 7 cells [(0, 0), (0, 1), (1, 2), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[19, 37, 91], [61, 79, 7], [77, 49, 41]] 7 cells [(0, 2), (1, 2), (2, 0), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[19, 61, 77], [37, 79, 49], [91, 7, 41]] 7 cells [(0, 2), (1, 2), (2, 0), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[19, 77, 61], [37, 49, 79], [91, 41, 7]] 7 cells [(0, 1), (1, 1), (2, 0), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[19, 91, 37], [61, 7, 79], [77, 41, 49]] 7 cells [(0, 1), (1, 1), (2, 0), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[37, 19, 91], [49, 77, 41], [79, 61, 7]] 7 cells [(0, 2), (1, 0), (1, 1), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[37, 91, 19], [49, 41, 77], [79, 7, 61]] 7 cells [(0, 1), (1, 0), (1, 2), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[41, 7, 91], [49, 79, 37], [77, 61, 19]] 7 cells [(0, 1), (0, 2), (1, 0), (2, 0)] p|S False v_p(D) 6
+   NO STABLE MODEL 10011 [[41, 91, 7], [49, 37, 79], [77, 19, 61]] 7 cells [(0, 1), (0, 2), (1, 0), (2, 0)] p|S False v_p(D) 6
+   NO STABLE MODEL 16625 [[6, 58, 115], [67, 106, 30], [110, 45, 50]] 5 cells [(0, 2), (1, 2), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[6, 67, 110], [58, 106, 45], [115, 30, 50]] 5 cells [(0, 2), (1, 2), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[6, 110, 67], [58, 45, 106], [115, 50, 30]] 5 cells [(0, 1), (1, 1), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[6, 115, 58], [67, 30, 106], [110, 50, 45]] 5 cells [(0, 1), (1, 1), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[30, 50, 115], [67, 110, 6], [106, 45, 58]] 5 cells [(0, 0), (0, 1), (0, 2), (1, 1), (2, 1)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[30, 67, 106], [50, 110, 45], [115, 6, 58]] 5 cells [(0, 0), (1, 0), (1, 1), (1, 2), (2, 0)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[30, 106, 67], [50, 45, 110], [115, 58, 6]] 5 cells [(0, 0), (1, 0), (1, 1), (1, 2), (2, 0)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[30, 115, 50], [67, 6, 110], [106, 58, 45]] 5 cells [(0, 0), (0, 1), (0, 2), (1, 2), (2, 2)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[45, 50, 110], [58, 115, 6], [106, 30, 67]] 5 cells [(0, 0), (0, 1), (0, 2), (1, 1), (2, 1)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[45, 58, 106], [50, 115, 30], [110, 6, 67]] 5 cells [(0, 0), (1, 0), (1, 1), (1, 2), (2, 0)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[45, 106, 58], [50, 30, 115], [110, 67, 6]] 5 cells [(0, 0), (1, 0), (1, 1), (1, 2), (2, 0)] p|S True v_p(D) 6
+   NO STABLE MODEL 16625 [[45, 110, 50], [58, 6, 115], [106, 67, 30]] 5 cells [(0, 0), (0, 1), (0, 2), (1, 2), (2, 2)] p|S True v_p(D) 6
+   NO STABLE MODEL 22499 [[21, 77, 127], [103, 89, 63], [107, 93, 49]] 7 cells [(0, 0), (0, 1), (1, 2), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[21, 103, 107], [77, 89, 93], [127, 63, 49]] 7 cells [(0, 0), (1, 0), (2, 1), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[21, 107, 103], [77, 93, 89], [127, 49, 63]] 7 cells [(0, 0), (1, 0), (2, 1), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[21, 127, 77], [103, 63, 89], [107, 49, 93]] 7 cells [(0, 0), (0, 2), (1, 1), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[49, 63, 127], [93, 89, 77], [107, 103, 21]] 7 cells [(0, 0), (0, 1), (1, 2), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[49, 93, 107], [63, 89, 103], [127, 77, 21]] 7 cells [(0, 0), (1, 0), (2, 1), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[49, 107, 93], [63, 103, 89], [127, 21, 77]] 7 cells [(0, 0), (1, 0), (2, 1), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[49, 127, 63], [93, 77, 89], [107, 21, 103]] 7 cells [(0, 0), (0, 2), (1, 1), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[63, 49, 127], [89, 93, 77], [103, 107, 21]] 7 cells [(0, 0), (0, 1), (1, 2), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[63, 127, 49], [89, 77, 93], [103, 21, 107]] 7 cells [(0, 0), (0, 2), (1, 1), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[77, 21, 127], [89, 103, 63], [93, 107, 49]] 7 cells [(0, 0), (0, 1), (1, 2), (2, 2)] p|S False v_p(D) 6
+   NO STABLE MODEL 22499 [[77, 127, 21], [89, 63, 103], [93, 49, 107]] 7 cells [(0, 0), (0, 2), (1, 1), (2, 1)] p|S False v_p(D) 6
+   NO STABLE MODEL 26250 [[11, 65, 148], [100, 125, 25], [127, 80, 61]] 5 cells [(0, 1), (1, 0), (1, 1), (1, 2), (2, 1)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[11, 100, 127], [65, 125, 80], [148, 25, 61]] 5 cells [(0, 1), (1, 0), (1, 1), (1, 2), (2, 1)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[11, 127, 100], [65, 80, 125], [148, 61, 25]] 5 cells [(0, 2), (1, 0), (1, 1), (1, 2), (2, 2)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[11, 148, 65], [100, 25, 125], [127, 61, 80]] 5 cells [(0, 2), (1, 0), (1, 1), (1, 2), (2, 2)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[25, 61, 148], [100, 127, 11], [125, 80, 65]] 5 cells [(0, 0), (1, 0), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[25, 100, 125], [61, 127, 80], [148, 11, 65]] 5 cells [(0, 0), (0, 1), (0, 2), (1, 2), (2, 2)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[25, 125, 100], [61, 80, 127], [148, 65, 11]] 5 cells [(0, 0), (0, 1), (0, 2), (1, 1), (2, 1)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[25, 148, 61], [100, 11, 127], [125, 65, 80]] 5 cells [(0, 0), (1, 0), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[61, 25, 148], [80, 125, 65], [127, 100, 11]] 5 cells [(0, 1), (1, 0), (1, 1), (1, 2), (2, 1)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[61, 148, 25], [80, 65, 125], [127, 11, 100]] 5 cells [(0, 2), (1, 0), (1, 1), (1, 2), (2, 2)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[65, 11, 148], [80, 127, 61], [125, 100, 25]] 5 cells [(0, 0), (1, 0), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 8
+   NO STABLE MODEL 26250 [[65, 148, 11], [80, 61, 127], [125, 25, 100]] 5 cells [(0, 0), (1, 0), (2, 0), (2, 1), (2, 2)] p|S True v_p(D) 8
+   statistics: {'single_ok': 2172, 'single_bad': 0, 'S_ok': 300, 'S_bad': 0, 'tang': 396, 'tang_pred_ok': 396, 'tang_pred_bad': 0, 'nostable': 48, 'multi': 84, 'multi_ok': 84, 'multi_bad': 0, 'inert_or_ram_skipped': 660, 'squares': 420}
+   tangency examples (S, X, p, v_p(x_c), v_p(q_c), v_p(D), predicted (alpha,beta), observed at the two primes, ok):
+     (5691, [[11, 23, 71], [43, 59, 19], [61, 41, 17]], 11, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[11, 23, 71], [43, 59, 19], [61, 41, 17]], 17, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[11, 43, 61], [23, 59, 41], [71, 19, 17]], 11, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[11, 43, 61], [23, 59, 41], [71, 19, 17]], 17, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[11, 61, 43], [23, 41, 59], [71, 17, 19]], 11, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[11, 61, 43], [23, 41, 59], [71, 17, 19]], 17, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[11, 71, 23], [43, 19, 59], [61, 17, 41]], 11, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[11, 71, 23], [43, 19, 59], [61, 17, 41]], 17, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[17, 19, 71], [41, 59, 23], [61, 43, 11]], 11, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[17, 19, 71], [41, 59, 23], [61, 43, 11]], 17, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[17, 41, 61], [19, 59, 43], [71, 23, 11]], 11, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)
+     (5691, [[17, 41, 61], [19, 59, 43], [71, 23, 11]], 17, 1, 1, 2, (1, 1), [(1, 1), (1, 1)], True)

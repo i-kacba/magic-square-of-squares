@@ -1,0 +1,5 @@
+'MagicSquareGlobalHeight.slopeProduct_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareGlobalHeight.slopeCoefficients_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareGlobalHeight.centered_slope_product_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareGlobalHeight.markedCrossRatio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareGlobalHeight.markedCrossRatio_strictMonoOn' depends on axioms: [propext, Classical.choice, Quot.sound]

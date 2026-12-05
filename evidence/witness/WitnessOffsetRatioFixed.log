@@ -1,0 +1,10 @@
+'MagicSquares.Witness.OffsetRatio.descent_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.descent_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.class_and_torsion_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.fixed_curve_of_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.no_fixed_lift_of_torsion_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.OffsetRatio.square_denominator_is_insufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

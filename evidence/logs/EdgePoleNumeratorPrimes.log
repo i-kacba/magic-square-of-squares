@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.quartic_prime_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.quartic_numerator_prime_minima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.numerator_residue_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.quartic_numerator_residues' depends on axioms: [propext, Classical.choice, Quot.sound]

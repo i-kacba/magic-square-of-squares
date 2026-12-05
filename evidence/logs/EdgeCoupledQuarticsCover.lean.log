@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.denominator_residue_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.noncollision_quartic_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.exact_edge_denominator_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.noncollision_on_quartics' depends on axioms: [propext, Classical.choice, Quot.sound]

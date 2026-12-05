@@ -1,0 +1,6 @@
+SELECTION 60 single_options 138 LCM_options 34036 chosen 16
+BLOCK ((5, 1), (17, 1), (37, 1), (89, 1), (173, 1)) m 48423565 origins ((41, 85613571682813895341, 1), (46, 1536565557579068848542649, 1)) mode seed used 63 total_words 243 {'trials_1': 158844, 'trials_2': 476532, 'fourth_roots_1': 158, 'fourth_roots_2': 158}
+BLOCK ((5, 1), (17, 1), (89, 1), (173, 1), (1277, 1)) m 1671267365 origins ((29, 172672646849963569, 1), (41, 85613571682813895341, 1)) mode seed used 49 total_words 243 {'trials_1': 73696, 'trials_2': 221088, 'fourth_roots_1': 120, 'fourth_roots_2': 120}
+BLOCK ((5, 1), (17, 1), (37, 1), (113, 1), (1175297, 1)) m 417682924345 origins ((25, 572098304669, 1), (46, 1536565557579068848542649, 1)) mode seed used 63 total_words 243 {'trials_1': 158844, 'trials_2': 476532, 'fourth_roots_1': 158, 'fourth_roots_2': 158}
+BLOCK ((5, 1), (17, 1), (37, 1), (1277, 1), (337949, 1)) m 1357258945585 origins ((29, 172672646849963569, 1), (47, 14597755229467353269, 1)) mode seed used 63 total_words 243 {'trials_1': 158844, 'trials_2': 476532, 'fourth_roots_1': 158, 'fourth_roots_2': 158}
+TOTAL 12 16 {'trials_1': 550228, 'trials_2': 1650684, 'fourth_roots_1': 594, 'fourth_roots_2': 594}

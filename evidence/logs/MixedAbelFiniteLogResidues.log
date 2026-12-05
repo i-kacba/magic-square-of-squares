@@ -1,0 +1,1 @@
+'MagicSquareCenter.MixedAbelPolar.finite_log_residue_on_disk' depends on axioms: [propext, Classical.choice, Quot.sound]

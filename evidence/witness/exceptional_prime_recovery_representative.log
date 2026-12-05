@@ -1,0 +1,2 @@
+BLOCK ((5, 1), (13, 1), (17, 1)) m 1105 words 27 {'signed_triples': 35100, 'fourth_power': 98}
+TOTAL representative blocks 1 m_range (1105, 1105) m_above_10^15 0 {'signed_triples': 35100, 'fourth_power': 98}

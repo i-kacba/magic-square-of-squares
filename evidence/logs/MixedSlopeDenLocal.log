@@ -1,0 +1,1 @@
+'MagicSquareCenter.SquarefreeDoublePair.balanced_den' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'MagicSquareSmoothOffset.sum_prime_dvd_offset_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSmoothOffset.smooth_parameter_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSmoothOffset.smooth_offset_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSmoothOffset.smooth_offset_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSmoothOffset.smooth_pair_unique_index' depends on axioms: [propext, Classical.choice, Quot.sound]

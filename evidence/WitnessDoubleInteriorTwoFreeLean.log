@@ -1,0 +1,11 @@
+'MagicSquareCenter.Witness.DoubleInteriorTwoFree.square_part' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.DoubleInteriorTwoFree.oriented_word' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.DoubleInteriorTwoFree.determinant_required' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.DoubleInteriorTwoFree.physical_mod7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.DoubleInteriorTwoFree.recovery_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

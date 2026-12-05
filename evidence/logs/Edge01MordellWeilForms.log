@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.theta_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.branch_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

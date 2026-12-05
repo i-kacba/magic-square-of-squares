@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.GammaFormula.partition_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.GammaFormula.sum_of_certified_summands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.GammaFormula.certified_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

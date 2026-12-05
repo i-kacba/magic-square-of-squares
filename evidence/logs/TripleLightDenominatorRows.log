@@ -1,0 +1,6 @@
+'MagicSquareCenter.TripleLightDenominators.physical_denominator_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightDenominators.denominator_supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

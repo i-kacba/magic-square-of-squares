@@ -1,0 +1,18 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledDeep.lean:44:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledDeep.lean:51:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'_private.ThreePrimeCubedContentCoupledDeep.0.ThreePrimeResidual.CubedContent.Coupled.deep_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.excluded_deep_0020_0012_0201' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.excluded_deep_0020_0102_0221' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.excluded_deep_0020_0210_0212' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

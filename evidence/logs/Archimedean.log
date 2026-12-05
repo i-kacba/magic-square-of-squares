@@ -1,0 +1,2 @@
+'MagicSquareCenter.Archimedean.square_box_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Archimedean.grid_fourth_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'MixedQuarticOrder.changeMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.candidate_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.norm_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.candidate_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'MagicSquareCenter.MixedDyadicSquareclass.rows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicSquareclass.masks_before_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicSquareclass.local_basis_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

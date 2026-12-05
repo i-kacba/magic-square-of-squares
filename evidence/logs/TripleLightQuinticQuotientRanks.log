@@ -1,0 +1,3 @@
+quotient model=[1, 0, 0, -1, 9] rank bounds=[1, 1] torsion=1
+first sextic companion model=[1, 0, 1, 0, 10] rank bounds=[1, 1] torsion=1
+second sextic companion model=[0, 1, 0, -56, 148] rank bounds=[2, 2] torsion=1

@@ -1,0 +1,6 @@
+'BinaryTraceDescent.interpret_mul' depends on axioms: [propext, Quot.sound]
+'BinaryTraceDescent.theta_relation' depends on axioms: [propext, Quot.sound]
+'BinaryTraceDescent.pi_relation' depends on axioms: [propext, Quot.sound]
+'BinaryTraceDescent.cubic_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.quadratic_mod_five_no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.cubic_mod_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'MagicSquares.Witness.EdgeSieve.kummer_same_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.conflicting_characters' depends on axioms: [propext, Classical.choice, Quot.sound]

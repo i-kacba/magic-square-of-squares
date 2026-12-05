@@ -1,0 +1,4 @@
+'ThreePrimeResidual.CubedContent.SingleStar.catalogue_free_rows' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.SingleStar.square_free_line_candidates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

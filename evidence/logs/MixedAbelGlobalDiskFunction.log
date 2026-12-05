@@ -1,0 +1,11 @@
+lean/MagicSquareResearch/MixedAbelGlobalDiskFunction.lean:53:2: warning: Unused tactic linter: `change
+  ps (((MixedAbelDiskPole.shift q hq f).map PadicInt.Coe.ringHom).map (algebraMap Q₇ K)) = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MagicSquareCenter.MixedAbelGlobalDisk.extended_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.localFiniteExpansion_xy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.localInfinityExpansion_xy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

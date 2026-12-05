@@ -1,0 +1,1 @@
+'ThreePrimeResidual.Physical.physical_frustration' depends on axioms: [propext, Classical.choice, Quot.sound]

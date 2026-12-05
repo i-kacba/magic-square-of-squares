@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.inPairingRadical_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.rank_of_kummer_radical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.edge_collision_of_kummer_radical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'MagicSquares.Witness.OffsetRatio.Fixed120.dup_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.Fixed120.translate_four' depends on axioms: [propext, Classical.choice, Quot.sound]

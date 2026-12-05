@@ -1,0 +1,11 @@
+lean/MagicSquareResearch/MixedQuarticOrderMaximal.lean:142:33: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MixedQuarticOrder.field_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.integerBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.expand_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.real_places' depends on axioms: [propext, Classical.choice, Quot.sound]

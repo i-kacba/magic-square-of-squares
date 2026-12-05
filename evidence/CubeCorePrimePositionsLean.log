@@ -1,0 +1,4 @@
+'MagicSquareCenter.CubeCore.board_core_prime_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.CubeCore.board_core_prime_positions_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

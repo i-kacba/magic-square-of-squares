@@ -1,0 +1,10 @@
+support [2, 3, 7, 13, 17, 257] masks [2, 2, 2, 2, 2, 2] sign patterns 2
+1 rows [(1, -257, -257, 1), (1, 1, 1, 1), (17, -1, -17, 1), (17, 257, 4369, 1)] 2-torsion [(1, -257, -257, 1), (1, 1, 1, 1), (17, -1, -17, 1), (17, 257, 4369, 1)]
+good reduction 11 12
+good reduction 19 24
+good reduction 23 20
+support [2, 3, 5, 7, 13, 17, 37, 257] masks [2, 2, 4, 2, 2, 2, 4, 2] sign patterns 2
+185 rows [(1, 1, 1, 1), (17, -185, -3145, 1), (185, -257, -47545, 1), (3145, 47545, 4369, 1)] 2-torsion [(1, 1, 1, 1), (17, -185, -3145, 1), (185, -257, -47545, 1), (3145, 47545, 4369, 1)]
+good reduction 11 12
+good reduction 19 16
+Both cubics have exactly their four rational 2-torsion points.

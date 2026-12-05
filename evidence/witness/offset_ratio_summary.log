@@ -1,0 +1,20 @@
+TOTAL {"counts": {"z_offsets": 41711, "ordered_u_lt_z": 869856890, "indexed_pairs": 175644, "square_denominator": 101153, "reserved_z": 1}, "scores": {}}
+DESCENT model=base d=3 modulus=9
+DESCENT model=base d=5 modulus=7
+DESCENT model=base d=13 modulus=7
+DESCENT model=base d=15 modulus=9
+DESCENT model=base d=39 modulus=9
+DESCENT model=base d=65 modulus=17
+DESCENT model=base d=195 modulus=9
+DESCENT model=isogenous d=7 modulus=5
+DESCENT model=isogenous d=17 modulus=5
+DESCENT model=isogenous d=119 modulus=13
+REDUCTION p=11 order=8
+REDUCTION p=19 order=24
+REDUCTION p=23 order=32
+REDUCTION p=29 order=32
+REDUCTION p=31 order=32
+REDUCTION p=37 order=32
+REDUCTION p=41 order=32
+REDUCTION p=43 order=40
+REDUCTION p=47 order=48

@@ -1,0 +1,4 @@
+SELECTION 60 single_options 138 LCM_options 34036 chosen 16
+COMPLEMENT ((5, 1), (17, 1), (37, 1), (89, 1), (173, 1)) m 48423565 full_words 243 old_words 63 first_index_range (70, 243) new_triples 835705
+BLOCK ((5, 1), (17, 1), (37, 1), (89, 1), (173, 1)) m 48423565 origins ((41, 85613571682813895341, 1), (46, 1536565557579068848542649, 1)) mode seed used 63 total_words 243 {'trials_1': 3342820, 'trials_2': 10028460, 'fourth_roots_1': 1030, 'fourth_roots_2': 1030}
+TOTAL_COMPLEMENT 12 70 243 {'trials_1': 3342820, 'trials_2': 10028460, 'fourth_roots_1': 1030, 'fourth_roots_2': 1030}

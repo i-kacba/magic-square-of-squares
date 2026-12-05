@@ -1,0 +1,2 @@
+'MagicSquareEdgeDescent.common_class_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareEdgeDescent.three_products_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFEExceptional.small_skew_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.small_norm_axis' depends on axioms: [propext, Classical.choice, Quot.sound]

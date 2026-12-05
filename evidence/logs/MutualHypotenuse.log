@@ -1,0 +1,7 @@
+'MagicSquareMutualHypotenuse.square_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.partner_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.mutual_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.character_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.own_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.hypotenuse_prime_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.oriented_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/MixedAbelResidueParameter.lean:18:8: warning: automatically included section variable(s) unused in theorem `_private.MixedAbelResidueParameter.0.MagicSquareCenter.MixedAbelResidueParameter.pulled_eq`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'MagicSquareCenter.MixedAbelResidueParameter.pulled_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelResidueParameter.finite_principal_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

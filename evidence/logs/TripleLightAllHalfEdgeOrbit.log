@@ -1,0 +1,13 @@
+'MagicSquareCenter.TripleLightAllHalfEdge.signed_fit_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.signed_fit_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.remaining_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.dyadic_chart_values' depends on axioms: [propext]
+'MagicSquareCenter.TripleLightAllHalfEdge.plane_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.equal_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.opposite_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.cubic_components_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.same_sign_orbit_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

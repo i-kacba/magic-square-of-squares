@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.etaleEvaluation_eq_zero_iff_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.edge_collision_of_eight_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.edge_collision_of_pairing_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

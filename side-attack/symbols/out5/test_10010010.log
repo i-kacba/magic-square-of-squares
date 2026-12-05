@@ -1,0 +1,3 @@
+type 10010010: 298 primes (max 68633), rank W = 974
+   codim-1 boards per form: [659, 129, 656, 50, 239, 52, 659, 131, 660, 2762, 2762, 2395, 2395, 1563, 1563, 1563, 1563]; codim-2 pairs hit: 87
+RESULT type 10010010 rank=974 |A2|=64 |A3|=4 |Ainf|=1 zero-sum pairs=2/4 COMPATIBLE

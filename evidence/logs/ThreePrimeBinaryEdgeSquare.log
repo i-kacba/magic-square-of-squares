@@ -1,0 +1,5 @@
+'ThreePrimeResidual.Physical.Binary.two_full_edge_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.square_alternative_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.square_named_of_three_exclusions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

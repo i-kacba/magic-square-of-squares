@@ -1,0 +1,4 @@
+'ThreePrimeResidual.EFERunge.ACFibers.phase_pow_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.ACFibers.rotated_phase_pow_four_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

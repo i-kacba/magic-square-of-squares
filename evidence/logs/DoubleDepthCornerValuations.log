@@ -1,0 +1,3 @@
+'MagicSquareCenter.DoubleDepthCorners.double_depth_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.truncated_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.shared_offset' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'MagicSquareNoncongruentAxis.abs_cross_ne_of_corner_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareNoncongruentAxis.grid_pos_of_corner_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ThreePrimeResidual.CubedContent.Axis.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.AxisRow.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.square_excluded_0010_0012_0120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

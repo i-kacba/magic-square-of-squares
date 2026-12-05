@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarNormalize.lean:6:41: warning: Ambiguous namespace `Geometry`: it is interpreted as `_root_.ThreePrimeResidual.CubedContent.Geometry` because this `open` occurs inside `namespace ThreePrimeResidual.CubedContent.SingleStar`, while `_root_.Geometry` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.ThreePrimeResidual.CubedContent.Geometry`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+'ThreePrimeResidual.CubedContent.SingleStar.geometric_of_fit_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'ThreePrimeResidual.Physical.grid_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.grid_catalogue_of_no_balanced_extreme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

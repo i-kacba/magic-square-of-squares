@@ -1,0 +1,15 @@
+lean/MagicSquareResearch/ThreePrimeMagicNumbersPrimeDenom.lean:26:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeMagicNumbersPrimeDenom.lean:96:24: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeMagicNumbersPrimeDenom.lean:96:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeMagicNumbersPrimeDenom.lean:168:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.MagicNumbers.square_eq_of_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.cff_like_poly_not_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.eff_like_poly_not_square' depends on axioms: [propext, Classical.choice, Quot.sound]

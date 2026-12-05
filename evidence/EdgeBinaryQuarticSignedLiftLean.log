@@ -1,0 +1,3 @@
+'MagicSquareCenter.EdgeBinaryQuartic.primitive_signed_quartic_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

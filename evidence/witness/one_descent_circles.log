@@ -1,0 +1,4 @@
+NO_SEED parameter=2/3 u=120/169 0<X<=57122 squareclasses=16
+SEED parameter=1/4 u=240/289 integral=(20808,13046616) curve_x=72/289 curve_y=45144/83521 doubled_x=132496/393129
+CIRCLES x,y,z,w=(Fraction(183604, 209525), Fraction(100947, 209525), Fraction(43500, 45901), Fraction(14651, 45901))
+LIFT u=240/289 v=1478974497/9617407025 edges=(Fraction(7, 17), Fraction(23, 17), None, None) corners=(None, None, None, None) AC=2445525085732470784/92494517884519350625 AC_root=1563817472/9617407025

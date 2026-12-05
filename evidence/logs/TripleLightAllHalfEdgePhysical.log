@@ -1,0 +1,12 @@
+'MagicSquareCenter.TripleLightAllHalfEdge.selectedNorm_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.selected_recovery_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.primitive_eighth_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.official_of_signed_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

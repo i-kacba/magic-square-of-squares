@@ -1,0 +1,3 @@
+'MagicSquares.Witness.OffsetRatio.Fixed120.dup_sub_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.Fixed120.depth_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.Fixed120.dup_depth' depends on axioms: [propext, Classical.choice, Quot.sound]

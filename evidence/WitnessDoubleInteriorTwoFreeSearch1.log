@@ -1,0 +1,12 @@
+FIXED (17, 12) p 433 p^2 187489 mode both
+REJECTED Q SQUARE (3, 0, 0, 4) (3, 4, 0, 4) (1, 1, 1, 1) (145, -408) (12, 17) 433
+PROJECTIVE ROOTS 433 {'same': [(145, -408), (145, 408), (263, -553), (408, -145), (408, 145), (553, 263)], 'different': [(0, 1), (1, 0)]}
+FINAL 433 both unique forms 1344 {'Q norm equals p': 72, 'different forms': 4608, 'different mod obstruction': 4416, 'different rational directions': 192, 'different rational forms': 192, 'no odd nonunit Q square': 312, 'same forms': 768, 'same mod obstruction': 624, 'same rational directions': 192, 'same rational forms': 144}
+FIXED (23, 8) p 593 p^2 351649 mode both
+REJECTED Q SQUARE (3, 0, 0, 4) (3, 4, 0, 4) (1, 1, 1, 1) (465, -368) (8, 23) 593
+PROJECTIVE ROOTS 593 {'same': [(97, 833), (368, -465), (368, 465), (465, -368), (465, 368), (833, -97)], 'different': [(0, 1), (1, 0)]}
+FINAL 593 both unique forms 1344 {'Q norm equals p': 72, 'different forms': 4608, 'different mod obstruction': 4416, 'different rational directions': 192, 'different rational forms': 192, 'no odd nonunit Q square': 312, 'same forms': 768, 'same mod obstruction': 624, 'same rational directions': 192, 'same rational forms': 144}
+FIXED (6000, 19) p 36000361 p^2 1296025992130321 mode both
+REJECTED Q SQUARE (3, 0, 0, 4) (3, 4, 0, 4) (1, 1, 1, 1) (35999639, -228000) (19, 6000) 36000361
+PROJECTIVE ROOTS 36000361 {'same': [(228000, -35999639), (228000, 35999639), (35771639, 36227639), (35999639, -228000), (35999639, 228000), (36227639, -35771639)], 'different': [(0, 1), (1, 0)]}
+FINAL 36000361 both unique forms 1344 {'Q norm equals p': 72, 'different forms': 4608, 'different mod obstruction': 4416, 'different rational directions': 192, 'different rational forms': 192, 'no odd nonunit Q square': 312, 'same forms': 768, 'same mod obstruction': 624, 'same rational directions': 192, 'same rational forms': 144}

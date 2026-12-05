@@ -1,0 +1,5 @@
+'MagicSquares.Witness.EdgeSieve.lift_edge_finite_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.lift_edge_finite_pole_A_at17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_quartic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_quartics_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_factors_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

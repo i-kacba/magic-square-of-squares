@@ -1,0 +1,21 @@
+K residues modulo 24: [1, 17, 9, 1, 17, 9, 1, 17, 9]
+ABC ++++
+GHI +-+-
+ADG ++--
+CFI +--+
+DEF ----
+BEH ----
+AEI -+-+
+CEG ++++
+FAH ++--
+DCH --++
+BGF --++
+BID ++--
+independent line dependency: ABC GHI ADG CFI DEF BEH
+independent line dependency: ABC GHI DEF AEI DCH BGF
+independent line dependency: ABC GHI DEF CEG FAH BID
+positive sorted sphere triples, odd radii coprime to 3 through 501 {'all': 8053, 'primitive': 7183}
+edge pair selections, center <= 100000 {'primitive pairs': 86020, 'fail': 43001, 'pass': 43019}
+after center support/depth, block balance and corner local squares at 2,3 and p|e [(False, 1)] first new rejection (87125, 2074287096, 6385912104, 17, 1, [11820865225, 3360666025, 9746578129, 5434953121])
+locally eligible passing inferred corner signs {'all outer': 0, 'all outer and diagonals': 0}
+number of square corners among eligible pairs [((False, 0), 42921), ((False, 1), 80), ((True, 0), 42949), ((True, 1), 70)]

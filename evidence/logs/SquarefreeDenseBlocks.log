@@ -1,0 +1,10 @@
+5cb0d213cdd0d0ef7af7c443d3d9d8c3ac3e4566a9182c293e8fa4fd0679feed  SquarefreeDenseBlocks.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.SquarefreeDenseBlocks.profile_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDenseBlocks.physical_blocks_of_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.SquarefreeDenseBlocks.profile_not_in_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

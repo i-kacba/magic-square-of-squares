@@ -1,0 +1,2 @@
+'GlobalQuartet.extreme_multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.phaseExponent_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]

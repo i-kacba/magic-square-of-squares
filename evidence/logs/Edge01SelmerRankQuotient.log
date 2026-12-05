@@ -1,0 +1,9 @@
+lean/MagicSquareResearch/Edge01SelmerRankQuotient.lean:41:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'_private.Edge01SelmerRankQuotient.0.MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.finite_two_quotient_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.rank_le_one_from_three_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

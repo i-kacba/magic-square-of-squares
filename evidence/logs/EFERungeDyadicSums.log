@@ -1,0 +1,8 @@
+lean/MagicSquareResearch/EFERungeDyadicSums.lean:57:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EFERungeDyadicSums.lean:64:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.EFERunge.congruences_of_odd_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.physical_congruences' depends on axioms: [propext, Classical.choice, Quot.sound]

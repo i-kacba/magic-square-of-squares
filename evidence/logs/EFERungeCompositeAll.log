@@ -1,0 +1,4 @@
+'ThreePrimeResidual.EFEComposite.no_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.rootSet_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.no_aggregate_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.no_row_product_layout' depends on axioms: [propext, Classical.choice, Quot.sound]

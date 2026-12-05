@@ -1,0 +1,14 @@
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneFullRowEdges.lean:42:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneFullRowEdges.lean:44:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneFullRowEdges.lean:89:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneFullRowEdges.lean:92:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.Physical.cfe_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.efc_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

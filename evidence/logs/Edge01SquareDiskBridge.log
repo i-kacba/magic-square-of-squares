@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.relaxed_counterexample43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.rational_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.disk_iff_quartic_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

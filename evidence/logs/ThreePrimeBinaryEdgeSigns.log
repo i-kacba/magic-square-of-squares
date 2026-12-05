@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/ThreePrimeBinaryEdgeSigns.lean:39:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryEdgeSigns.lean:40:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.Physical.Binary.edge_sign_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

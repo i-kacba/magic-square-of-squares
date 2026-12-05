@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFC.small_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFC.finite_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

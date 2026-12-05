@@ -1,0 +1,1 @@
+'MagicSquareCenter.MixedDyadicIndex.doubling_index' depends on axioms: [propext, Classical.choice, Quot.sound]

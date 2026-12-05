@@ -1,0 +1,9 @@
+lean/MagicSquareResearch/CornerFiber.lean:63:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CornerFiber.lean:64:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCornerFiber.fiber_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCornerFiber.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCornerFiber.decode' depends on axioms: [propext, Classical.choice, Quot.sound]

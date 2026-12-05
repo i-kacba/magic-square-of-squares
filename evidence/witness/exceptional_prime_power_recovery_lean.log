@@ -1,0 +1,2 @@
+'ThreePrimeResidual.FullPrime.primitive_gaussian_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.recover_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]

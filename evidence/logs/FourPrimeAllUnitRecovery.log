@@ -1,0 +1,18 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.named_determinants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.rank_iff_unique_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.real_torus_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.inverse_character' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.adjugate_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.physical_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,61 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+fe1a1528a8b5bd6264bdb96119563ff0fdd9f80b12ddab34edd2c14917c0f20e  Circle289Individual.lean
+850b1fe8201ef86b6fff39fa34d32e87ef50ce32c6c2fb4c74431264c305ab41  Circle289IndividualClasses.lean
+575e9941dcd8dc4ad900f3f75fcaa84333fb9b847e26da553358839ddaff8c85  Circle289IndividualEndpoint.lean
+9906cf1bd701ae26f204f6e899b35ee75979e12614951b9564b28ffa585b4441  Circle289IndividualTorsion.lean
+6db100a0db1e9d4ba6710fef0b6e730d081a8a5c4952eece7d1a6b80373ff6ec  Circle289Twist119Classes.lean
+8005b35a2f4f72bb294dd11cd4b281ef3eda39311c76f64946efb01c1736805f  Circle289Twist119P17.lean
+672f13b27da20931dde2801a6db1298a29ad6949ffbe55be2169661d8530f09e  Circle289Twist119P2.lean
+62ca79e3e652195583648b00bb56273e8d46b9ba4423d3eabd284368b92b4990  Circle289Twist119P3.lean
+0176d36598995911ff94e4a24fa6a1e37f0cc2410d7229782a79a2b701d3d0ce  Circle289Twist119P5.lean
+aff7e552436a4c9258225e784526ca59254cd7feb962e908b23b2f24934338e1  Circle289Twist119P7.lean
+c85cd4d0c79558d56aa58103b514c52a23c18326d78ec30098cab8778cf120e4  Circle289Twist119Support.lean
+7b4bdca4acf8880229b304b83b6d0c92062be6b4f7239bc3edc56be419ed2363  Circle289Twist161Classes.lean
+f017e414904c9cb29ea4434ab07386a03ccdbfcd25fa49f31fce2f50ada49f65  Circle289Twist161P17.lean
+0f2fefddd57e2fefa7e50cb9a51f5139da1f7c6899c40cf1b888e8081353a25e  Circle289Twist161P2.lean
+bf09d4f2e5a09283e6e30fbf0df0472a3afe83434842ee64e6c88df06fdf9f50  Circle289Twist161P23.lean
+72971a5b09f90c41dbf08649a509a5481724f16aaab1f74022ce6a2dc3d26938  Circle289Twist161P3.lean
+3fa7bba6cf64fde5b5a8fc20514d250f13eeae7387c2df2dfb38ee9234fdbc48  Circle289Twist161P5.lean
+5e012da41206467bc3f47ec5f8b00443cbfaa2001ae112f01c4c8551da7b5f2c  Circle289Twist161P7.lean
+344591b0b62c9f23211be9241b81e775296690dfaf25cfc04c8b6d9f4715a12c  Circle289Twist161Support.lean
+3a120c07d8947534a3ea48506fa20e0e37fe9a84cf81811bd2d37fcb5eb2d60f  Circle289TwistBase.lean
+432d32cc3f4567cb6219754e64b276e7759e7f09ff3302f32ab9324018ab3721  Circle289TwistChart.lean
+5c21178164e9e0bcb3e1eb7e2372b5f1f8579906efe1d5216c3c2f614f8da139  Circle289TwistCoordinates.lean
+acd575aab969412965d0f206175af87163df611ca4907d5a905d6d25c5316124  Circle289TwistDyadic.lean
+fc3eebe6b81eba0e06c0eba70ab7dfe73d63ec183bf55a0d5ae01b2e7ccaf8a1  Circle289TwistEndpoint.lean
+f8ac9d552b11cd1da0fd8f5297db4cc76024dc4ea9f0c2bbc62bf0f32c4c22fc  Circle289TwistNeg1Classes.lean
+b3d062d48b0ea320309de1af4c7d111ce917d0faae47e6720fbfeb2ef3d03fd2  Circle289TwistNeg1P17.lean
+20ccb94b1449282ab34d00e9c49db487f4e222c41fd611411b185a6c7bc0b697  Circle289TwistNeg1P2.lean
+07d5df6a0647b8f5950887a99257bf816a2db872c87c6dc7fc824cc6eb84f8bc  Circle289TwistNeg1P3.lean
+3097ee2ab773baf63833020db7010e21fd0b22c5f415afb2ffe7504b755f0717  Circle289TwistNeg1P5.lean
+391c752fb47fe3dc933610cfd7f5d4270c0cdc9a951d9223fb1aede155f61f79  Circle289TwistNeg1Support.lean
+4f8b92af0061133bc4f502143249c9c3c8c2b30f2ebbddab40e28b019ed9f771  Circle289TwistNeg391Classes.lean
+32b9b25af2d965ed29466ca186b1e89a3f5f3a4ed470af26a35705d2c5e69cad  Circle289TwistNeg391P17.lean
+56fdb664971e2cce442adbfed9f6348184d87fa870114f0f65f2b1bb1d44a936  Circle289TwistNeg391P2.lean
+bd1449dc72372e52c14cccc02782c35b5d1ab6d82f69121fb35f7b4b443aa6a1  Circle289TwistNeg391P23.lean
+cc4fbf0761a7f9251b0907a9d980c22d1fc1035889761dca774b5f64982f69cd  Circle289TwistNeg391P3.lean
+df55552c36b77313051bca1510ba6a5569933ae96113ee7cfed98acde68577ac  Circle289TwistNeg391P5.lean
+ae5552643f1f4c4ffce7167d0682f9f982b679f94ca9b59efc0c6f207d60fae4  Circle289TwistNeg391Support.lean
+fc2f98e9d86a5533419e448499a200de5fcf887d152c7a2ba64dc94ed5a4ad8a  Circle289TwistTranslate.lean
+b6521d3b113e51b8a1e3bfdafe1b4ed8747e97d9951f8883569affae7bab6991  Circle289TwistGenerate.py
+'MagicSquareCircle289Twist.upper_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Twist.chart_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Twist.upper_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Twist.halve_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Twist.predecessor_of_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Twist.split_dup_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Twist.negative_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Twist.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.twist_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.individual_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.full_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MagicSquareCircle289Individual.TwistPoints : Prop :=
+∀ (d x y : ℚ),
+  d = -1 ∨ d = 119 ∨ d = 161 ∨ d = -391 →
+    y ^ 2 = x * (x - 64 * d) * (x - 289 * d) → y ≠ 0 → d = -1 ∧ (x = 136 ∨ x = -136)
+@individual_locus : ∀ {z w : ℚ}, z ^ 2 + w ^ 2 = 1 → (MagicSquareCoupled.corners (240 * w / 289) ↔ z = 0 ∨ w = 0)
+@full_lifts : ∀ {z w : ℚ},
+  z ^ 2 + w ^ 2 = 1 →
+    (MagicSquareCoupled.corners (161 * z / 289) ∧ MagicSquareCoupled.corners (240 * w / 289) ↔ z = 0 ∧ (w = 1 ∨ w = -1))

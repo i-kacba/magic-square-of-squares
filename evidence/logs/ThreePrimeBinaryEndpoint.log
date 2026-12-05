@@ -1,0 +1,1 @@
+'ThreePrimeResidual.Physical.Binary.three_endpoint_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

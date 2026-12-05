@@ -1,0 +1,30 @@
+lean/MagicSquareResearch/WitnessFivePrimeGrouped.lean:268:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'MagicSquareCenter.Witness.FivePrimeGrouped.excluded_listed_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.norm_1769_chart' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.exclusion_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.grouped_extreme' depends on axioms: [propext]
+'MagicSquareCenter.Witness.FivePrimeGrouped.primitive_grouped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.small_grouped_norm_chart' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.grouped_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.determinant_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.quartic_intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.osculation_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeGrouped.excluded_small_grouped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

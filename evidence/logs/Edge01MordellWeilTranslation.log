@@ -1,0 +1,13 @@
+lean/MagicSquareResearch/Edge01MordellWeilTranslation.lean:92:41: warning: This simp argument is unused:
+  complement_v
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [reducedOnce, if_neg hs, complement_u, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.uniform_translation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.fg_of_radical_and_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

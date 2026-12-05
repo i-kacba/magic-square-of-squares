@@ -1,0 +1,5 @@
+'MagicSquareCenter.MixedAbelBoundary.derivative_logPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelBoundary.differential_logPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelBoundary.integration_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelBoundary.boundary_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelBoundary.boundary_poles' depends on axioms: [propext, Classical.choice, Quot.sound]

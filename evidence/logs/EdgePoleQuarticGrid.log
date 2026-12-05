@@ -1,0 +1,2 @@
+'MagicSquareCenter.EdgePole.primitive_edge_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.primitive_quartic_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

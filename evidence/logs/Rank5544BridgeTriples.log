@@ -1,0 +1,3 @@
+'MagicSquareRank5544.product_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.rankInput_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.rankInput_iff_three' depends on axioms: [propext, Classical.choice, Quot.sound]

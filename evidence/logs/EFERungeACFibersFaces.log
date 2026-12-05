@@ -1,0 +1,36 @@
+A (1, 1, 1) scale 1 F x**7*y**2 + x**7 - 2*x**6*y + 2*x**5*y**2 - 2*x**4*y**3 - x**4*y + x**3*y**2 + 2*x**3 - 2*x**2*y + 2*x*y**2 - y**3 - y
+face x zero equation -y**2 - 1 value 352*y**3 + 81*y
+reduced -271*y resultant -z**2 - 73441
+face x infinity equation y**2 + 1 value 2048*y**3 - 2087*y
+reduced -4135*y resultant z**2 + 17098225
+face y zero equation x**4 + 2 value 712*x**5 - 192*x**3 + 428*x
+reduced -192*x**3 - 996*x resultant z**4 + 1529856*z**2 + 2271620547072
+face y infinity equation -2*x**4 - 1 value 88*x**13 + 706*x**11 + 1196*x**9 - 5*x**7 + 570*x**5 - 551*x**3 - 822*x
+reduced -372*x**3 - 819*x resultant -4*(2*z**4 + 1218672*z**2 + 547530442209)
+A (1, 1, -1) scale 1 F x**8*y**2 + x**8 - x**7*y**3 + x**7*y - x**5*y + 2*x**4*y**4 - 2*x**4 + x**3*y**3 - x*y**3 + x*y - y**4 - y**2
+face x zero equation -y**2 - 1 value 416*y**3 + 209*y
+reduced -207*y resultant -z**2 - 42849
+face x infinity equation y**2 + 1 value -120*y**7 - 552*y**5 + 1076*y**3 - 579*y
+reduced -2087*y resultant z**2 + 4355569
+face y zero equation x**4 - 2 value 712*x**5 + 32*x**3 - 844*x
+reduced 32*x**3 + 580*x resultant z**4 - 148480*z**2 - 223582519808
+face y infinity equation 2*x**4 - 1 value -104*x**13 + 594*x**11 - 200*x**9 + 133*x**7 + 630*x**5 - 331*x**3 + 135*x
+reduced -116*x**3 + 387*x resultant 4*(2*z**4 + 179568*z**2 - 20460727681)
+C (-1, 1, 1) scale 1 F -x**8*y**2 + 2*x**8 + x**7*y**3 - x**7*y + x**5*y + x**4*y**4 - x**4 - x**3*y**3 + x*y**3 - x*y - 2*y**4 + y**2
+face x zero equation 1 - 2*y**2 value 10*y**3 + 13*y
+reduced 18*y resultant -2*(z**2 - 162)
+face x infinity equation 2 - y**2 value -3*y**7 - 12*y**5 - 8*y**3 + 33*y
+reduced -55*y resultant 6050 - z**2
+face y zero equation 2*x**4 - 1 value -4*x**5 + 16*x**3 + 52*x
+reduced 16*x**3 + 50*x resultant 8*(z**4 - 1600*z**2 - 2813192)
+face y infinity equation x**4 - 2 value 5*x**13 + 12*x**11 + 2*x**9 + 2*x**7 + 3*x**5 + 7*x**3 + 54*x
+reduced 59*x**3 + 108*x resultant z**4 - 50976*z**2 - 44217608
+C (-1, -1, -1) scale 1 F x**7*y**2 + 2*x**7 - x**6*y + x**5*y**2 - x**4*y**3 - x**4*y + x**3*y**2 + x**3 - x**2*y + x*y**2 - 2*y**3 - y
+face x zero equation -2*y**2 - 1 value 2*y**3 - 9*y
+reduced -10*y resultant -2*(z**2 + 50)
+face x infinity equation y**2 + 2 value y**3 - 5*y
+reduced -7*y resultant z**2 + 98
+face y zero equation 2*x**4 + 1 value 4*x**5 + 8*x
+reduced 6*x resultant 2*(z**4 + 648)
+face y infinity equation -x**4 - 2 value x**13 + 5*x**11 + 5*x**9 - x**7 - 7*x**3
+reduced 15*x**3 + 12*x resultant -z**4 - 1440*z**2 - 705672

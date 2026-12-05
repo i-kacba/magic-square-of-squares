@@ -1,0 +1,3 @@
+'MagicSquareCenter.MixedHalvingConic.scaled_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedHalvingConic.scaled_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedHalvingConic.conic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

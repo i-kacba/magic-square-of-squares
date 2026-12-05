@@ -1,0 +1,4 @@
+'GlobalQuartet.official_implies_primitive_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.pair_phase_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.primitive_grid_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.primitive_small_support_exception' depends on axioms: [propext, Classical.choice, Quot.sound]

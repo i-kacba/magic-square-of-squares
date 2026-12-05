@@ -1,0 +1,3 @@
+'MagicSquareTwistPair.excluded_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareTwistPair.split_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareTwistPair.control_no_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.GammaFormula.e_numerators_divisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,21 @@
+ORBITS 52 [((6, 6, 2), 2), ((6, 6, 4), 2), ((7, 7, 4), 6), ((8, 8, 2), 6), ((8, 8, 4), 36)]
+UNIVERSAL 2 degree 7 representative ((3, 0, 0, 4), (3, 4, 0, 4), (1, 1, 1, 1))
+UNIVERSAL 2 degree 7 representative ((3, 0, 0, 4), (3, 4, 0, 4), (1, -1, 1, 1))
+UNIVERSAL 2 degree 6 representative ((3, 0, 4, 4), (3, 4, 0, 4), (1, 1, 1, 1))
+UNIVERSAL 2 degree 6 representative ((3, 0, 4, 4), (3, 4, 0, 4), (1, -1, -1, -1))
+UNIVERSAL 2 degree 7 representative ((3, 4, 0, 4), (3, 0, 0, 4), (1, 1, 1, 1))
+UNIVERSAL 2 degree 7 representative ((3, 4, 0, 4), (3, 0, 0, 4), (1, -1, 1, 1))
+UNIVERSAL 2 degree 6 representative ((3, 4, 0, 4), (3, 0, 4, 4), (1, 1, 1, 1))
+UNIVERSAL 2 degree 6 representative ((3, 4, 0, 4), (3, 0, 4, 4), (1, -1, -1, -1))
+UNIVERSAL 2 degree 6 representative ((3, 4, 0, 4), (3, 4, 4, 0), (1, 1, -1, 1))
+UNIVERSAL 2 degree 6 representative ((3, 4, 0, 4), (3, 4, 4, 0), (1, -1, 1, -1))
+UNIVERSAL 2 degree 7 representative ((0, 0, 3, 4), (0, 4, 3, 4), (1, 1, 1, 1))
+UNIVERSAL 2 degree 7 representative ((0, 0, 3, 4), (0, 4, 3, 4), (1, -1, 1, 1))
+UNIVERSAL 2 degree 7 representative ((0, 4, 3, 0), (4, 4, 3, 0), (1, 1, 1, -1))
+UNIVERSAL 2 degree 7 representative ((0, 4, 3, 0), (4, 4, 3, 0), (1, -1, -1, 1))
+UNIVERSAL 2 degree 7 representative ((0, 4, 3, 4), (0, 0, 3, 4), (1, 1, 1, 1))
+UNIVERSAL 2 degree 7 representative ((0, 4, 3, 4), (0, 0, 3, 4), (1, -1, 1, 1))
+UNIVERSAL 2 degree 7 representative ((4, 4, 3, 0), (0, 4, 3, 0), (1, 1, 1, -1))
+UNIVERSAL 2 degree 7 representative ((4, 4, 3, 0), (0, 4, 3, 0), (1, -1, -1, 1))
+LOCAL [(('dyadic', 2, 6), 6), (('dyadic', 2, 7), 12)] SURVIVING [(6, 6), (7, 12), (8, 156)]
+EXCLUDED LAYOUTS {'corner': 40, 'edge': 32}

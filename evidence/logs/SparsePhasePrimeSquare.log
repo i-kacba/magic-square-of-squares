@@ -1,0 +1,4 @@
+'MagicSquareCenter.GaussianWords.dependent_triple_common_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.GaussianWords.sparse_phase_common_square' depends on axioms: [propext, Classical.choice, Quot.sound]

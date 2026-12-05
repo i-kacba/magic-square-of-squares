@@ -1,0 +1,6 @@
+RankThree masks 0 128 identity lines (1194369909550, 1194369909550, 1194369909550, 1194369909550, 1194369909550, 1194369909550, 1194369909550, 1187130579075)
+finished mask 31
+finished mask 63
+finished mask 95
+finished mask 127
+eight [('unit mod 1009', 128)] seven [('affine scale', 128), ('unit mod 1009', 1024)]

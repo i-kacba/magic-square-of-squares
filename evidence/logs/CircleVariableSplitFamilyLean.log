@@ -1,0 +1,4 @@
+'MagicSquareCircleVariableSplit.primitive_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.primitive_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.filtered_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

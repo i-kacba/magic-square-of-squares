@@ -1,0 +1,5 @@
+'MagicSquares.Witness.primitive_reduced_pair_centers_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.pairwise_rescaling_obstruction' depends on axioms: [propext]
+'MagicSquares.Witness.grid_quarter_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.grid_reflect_left_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.grid_symmetry_preserves_corners' depends on axioms: [propext]

@@ -1,0 +1,1 @@
+'MagicSquareCenter.MixedKummerDuplication.chart_relations' depends on axioms: [propext, Classical.choice, Quot.sound]

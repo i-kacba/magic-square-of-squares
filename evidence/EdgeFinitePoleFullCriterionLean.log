@@ -1,0 +1,5 @@
+'MagicSquares.Witness.EdgeSieve.finite_pole_local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_quartic_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_admissible_of_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

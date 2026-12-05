@@ -1,0 +1,13 @@
+{'AP instances': 21714, 'order-2 AP checks': 21362, 'sphere instances': 14341, 'prime profile instances': 17268, 'order-4 AP checks': 7121, 'order-8 AP checks': 4597}
+record 4935457 19047448626720 818607597360 outer [] diagonal [('A', 53), ('C', 446221), ('C', 18749), ('G', 41893), ('G', 5021)] profile []
+record 6290629 39554544571080 24280855442760 outer [] diagonal [] profile []
+record 8498521 69667287411360 68641678988400 outer [] diagonal [] profile []
+record 12262321 148715118071520 57538401800880 outer [] diagonal [] profile [('I', 137)]
+record 16086965 248438825194776 111608488642776 outer [] diagonal [] profile [('I', 17)]
+record 16178509 256586717005080 160602694601160 outer [] diagonal [] profile []
+record 18850025 292036596678816 282293548163616 outer [] diagonal [] profile [('G', 41)]
+record 21897649 464115462869520 455717991212400 outer [] diagonal [] profile []
+record 22950397 521315204407080 55317725016120 outer [] diagonal [] profile []
+record 28324873 790069652267040 687518212582320 outer [] diagonal [] profile []
+{'checked': 516, 'outer_support_pass': 516, 'center_diagonal_support_pass': 9, 'prime_profile_pass': 269, 'combined_support_pass': 6}
+K control has common line sum 1275; its reduction over 5 has zero profile DEF in F_25.

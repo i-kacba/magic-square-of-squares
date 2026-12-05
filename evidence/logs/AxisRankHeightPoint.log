@@ -1,0 +1,3 @@
+'AxisRankDuplication.canonical_height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankDuplication.area_of_rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankDuplication.height_lower_of_rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]

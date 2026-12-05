@@ -1,0 +1,4 @@
+'ThreePrimeResidual.SharedCornerBalanced.signed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.balanced_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.balanced_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.joint_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]

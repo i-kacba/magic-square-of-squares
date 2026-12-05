@@ -1,0 +1,5 @@
+'MagicSquareCenter.EdgeBinaryQuartic.first_bit_linear_sign_flip' does not depend on any axioms
+'MagicSquareCenter.EdgeBinaryQuartic.signed_edge_product_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.first_bit_local_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

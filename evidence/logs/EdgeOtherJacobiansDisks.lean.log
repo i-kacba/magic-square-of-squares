@@ -1,0 +1,10 @@
+'_private.EdgeOtherJacobiansDisks.0.MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.exact_factor_test43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.EdgeOtherJacobiansDisks.0.MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.good43' depends on axioms: [propext]
+'_private.EdgeOtherJacobiansDisks.0.MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.normalized_ratio_mod43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.edge_collision_of_disk01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

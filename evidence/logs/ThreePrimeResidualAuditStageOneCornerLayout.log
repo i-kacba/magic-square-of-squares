@@ -1,0 +1,1 @@
+'ThreePrimeResidual.AuditStageOne.corner_from_projections' depends on axioms: [propext, Classical.choice, Quot.sound]

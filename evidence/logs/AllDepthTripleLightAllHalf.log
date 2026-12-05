@@ -1,0 +1,1 @@
+'MagicSquareCenter.AllDepthTripleLight.all_half_three_tags' depends on axioms: [propext, Classical.choice, Quot.sound]

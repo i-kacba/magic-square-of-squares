@@ -1,0 +1,88 @@
+00000000: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+00000000 Q        972     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 0), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00000000 Q+i      994     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 0), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00000000 Q+sqrt2 1048     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 0), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00000000 all     1070     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 0), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00010111: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+00010111 Q        972     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 5), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00010111 Q+i      994     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 5), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00010111 Q+sqrt2 1048     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 5), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00010111 all     1070     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 5), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00100110: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+00100110 Q        972     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 69), (True, True, False, True, True, True, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00100110 Q+i      994     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 69), (True, True, False, True, True, True, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00100110 Q+sqrt2 1048     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 69), (True, True, False, True, True, True, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00100110 all     1070     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 69), (True, True, False, True, True, True, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00110001: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+00110001 Q        972     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 64), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00110001 Q+i      994     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 64), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00110001 Q+sqrt2 1048     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 64), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+00110001 all     1070     63      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 64), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10000101: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+10000101 Q        972     62      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 4), (False, True, False, False, True, False, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10000101 Q+i      994     62      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 4), (False, True, False, False, True, False, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10000101 Q+sqrt2 1048     62      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 4), (False, True, False, False, True, False, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10000101 all     1070     62      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 4), (False, True, False, False, True, False, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10010010: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+10010010 Q        972     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 1), (False, True, True, True, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10010010 Q+i      994     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 1), (False, True, True, True, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10010010 Q+sqrt2 1048     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 1), (False, True, True, True, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10010010 all     1070     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((8, 7, 1), (False, True, True, True, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10100011: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+10100011 Q        972     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 65), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10100011 Q+i      994     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 65), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10100011 Q+sqrt2 1048     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 65), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10100011 all     1070     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 65), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10110100: 203 primes (max 68633), classes mod48=[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47]
+codimension 1 hits: [324, 126, 320, 42, 107, 38, 321, 119, 334, 1472, 1472, 1209, 1209, 647, 647, 647, 647]
+codimension 2 pairs hit: 66
+10110100 Q        972     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 68), (True, True, False, True, True, False, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10110100 Q+i      994     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 68), (True, True, False, True, True, False, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10110100 Q+sqrt2 1048     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 68), (True, True, False, True, True, False, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+10110100 all     1070     64      4   1       2 COMPATIBLE
+  (2,3,real) example (((6, 6, 68), (True, True, False, True, True, False, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))

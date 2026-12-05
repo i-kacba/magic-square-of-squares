@@ -1,0 +1,7 @@
+'MagicSquareCenter.MixedAbelPolar.logarithmic_derivative_of_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelPolar.normalized_logarithmic_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelPolar.diskDerivative_series' depends on axioms: [propext, Classical.choice, Quot.sound]

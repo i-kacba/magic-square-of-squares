@@ -1,0 +1,10 @@
+'MagicSquareCenter.MixedFullPrimeSieve.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedFullPrimeSieve.right_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedFullPrimeSieve.right_lower_bound_of_29_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedFullPrimeSieve.grid_full_prime_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedFullPrimeSieve.witness_13_pow4' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.MixedFullPrimeSieve.witness_17_pow4' depends on axioms: [propext, Quot.sound]

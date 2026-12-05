@@ -1,0 +1,7 @@
+'ThreePrimeResidual.EFEPhaseBoundary.branch_model' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFEPhaseBoundary.splitting_intersection' does not depend on any axioms
+'ThreePrimeResidual.EFEPhaseBoundary.reciprocal' depends on axioms: [propext]
+'ThreePrimeResidual.EFEPhaseBoundary.affine' depends on axioms: [propext]
+'ThreePrimeResidual.EFEPhaseBoundary.fiber_B' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFEPhaseBoundary.fiber_D' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFEPhaseBoundary.node_jet_D' depends on axioms: [propext, Quot.sound]

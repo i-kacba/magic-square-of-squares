@@ -1,0 +1,6 @@
+'MagicSquareCenter.SquarefreeDoublePair.mixed_layout_of_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.residual_mixed_layout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.exact_anchor_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

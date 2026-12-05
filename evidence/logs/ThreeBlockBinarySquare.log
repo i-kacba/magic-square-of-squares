@@ -1,0 +1,16 @@
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.binary_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.not_local_binary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.physical_intermediate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.squarefree_grid_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.squarefree_square_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.no_primitive_center_root_pqr' depends on axioms: [propext, Classical.choice, Quot.sound]

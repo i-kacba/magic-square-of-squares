@@ -1,0 +1,90 @@
+Part B: p-adic points of the magic plane (entries need not be global squares)
+   p | m only                     p=5 (m,a,b)=(25, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 1, (1, 1): 2, (2, 2): 1}
+        brackets with positive valuation at the two primes: [('126', 1), ('135', 2), ('234', 1), ('456', 2)] | [('123', 2), ('156', 1), ('246', 2), ('345', 1)]
+   p | m, a   (0:0:1)             p=5 (m,a,b)=(75, 50, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 3}
+        brackets with positive valuation at the two primes: [('124', 3), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 3)]
+   p | m, b   (0:1:0)             p=5 (m,a,b)=(75, 1, 50): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 3}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 3)] | [('126', 3), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=5 (m,a,b)=(75, 26, 1): v_p(D)=4, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=5 (m,a,b)=(75, 26, -1): v_p(D)=4, not split -> skipped
+   p | m+a only                   p=5 (m,a,b)=(1, 24, 7): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 1}
+        brackets with positive valuation at the two primes: [('124', 2), ('346', 1)] | [('125', 1), ('356', 2)]
+   p | m+a+b only                 p=5 (m,a,b)=(1, 21, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2, (0, 2): 1}
+        brackets with positive valuation at the two primes: [('146', 2), ('236', 1)] | [('145', 1), ('235', 2)]
+   p | m+a, m-a-b (two entries)   p=5 (m,a,b)=(1, 24, 27): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('346', 2)] | [('125', 2), ('356', 2)]
+   p | m only                     p=7 (m,a,b)=(49, 3, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('135', 2), ('456', 2)] | [('123', 2), ('246', 2)]
+   p | m, a   (0:0:1)             p=7 (m,a,b)=(147, 98, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=7 (m,a,b)=(147, 1, 98): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=7 (m,a,b)=(147, 50, 1): v_p(D)=5, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=7 (m,a,b)=(147, 50, -1): v_p(D)=5, not split -> skipped
+   p | m+a only                   p=7 (m,a,b)=(1, 48, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2)] | [('356', 2)]
+   p | m+a+b only                 p=7 (m,a,b)=(1, 45, 3): v_p(D)=2, not split -> skipped
+   p | m+a, m-a-b (two entries)   p=7 (m,a,b)=(1, 48, 51): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=11 (m,a,b)=(121, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('246', 2)] | [('135', 2), ('456', 2)]
+   p | m, a   (0:0:1)             p=11 (m,a,b)=(363, 242, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=11 (m,a,b)=(363, 1, 242): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=11 (m,a,b)=(363, 122, 1): v_p(D)=4, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=11 (m,a,b)=(363, 122, -1): v_p(D)=4, not split -> skipped
+   p | m+a only                   p=11 (m,a,b)=(1, 120, 3): v_p(D)=2, not split -> skipped
+   p | m+a+b only                 p=11 (m,a,b)=(1, 117, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('235', 2)] | [('146', 2)]
+   p | m+a, m-a-b (two entries)   p=11 (m,a,b)=(1, 120, 123): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=13 (m,a,b)=(169, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('135', 2), ('456', 2)] | [('123', 2), ('246', 2)]
+   p | m, a   (0:0:1)             p=13 (m,a,b)=(507, 338, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=13 (m,a,b)=(507, 1, 338): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=13 (m,a,b)=(507, 170, 1): v_p(D)=4, not split -> skipped
+   p | m, a+b (0:1:-1) cusp       p=13 (m,a,b)=(507, 170, -1): v_p(D)=4, not split -> skipped
+   p | m+a only                   p=13 (m,a,b)=(1, 168, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2)] | [('356', 2)]
+   p | m+a+b only                 p=13 (m,a,b)=(1, 165, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('235', 2)] | [('146', 2)]
+   p | m+a, m-a-b (two entries)   p=13 (m,a,b)=(1, 168, 171): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=29 (m,a,b)=(841, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('246', 2)] | [('135', 2), ('456', 2)]
+   p | m, a   (0:0:1)             p=29 (m,a,b)=(2523, 1682, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=29 (m,a,b)=(2523, 1, 1682): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=29 (m,a,b)=(2523, 842, 1): v_p(D)=4; v_p(tropes)={'S': 2, (1, 0): 2, (1, 1): 2, (1, 2): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m, a+b (0:1:-1) cusp       p=29 (m,a,b)=(2523, 842, -1): v_p(D)=4; v_p(tropes)={'S': 2, (0, 1): 2, (1, 1): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m+a only                   p=29 (m,a,b)=(1, 840, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('356', 2)] | [('124', 2)]
+   p | m+a+b only                 p=29 (m,a,b)=(1, 837, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('146', 2)] | [('235', 2)]
+   p | m+a, m-a-b (two entries)   p=29 (m,a,b)=(1, 840, 843): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('125', 2), ('356', 2)] | [('124', 2), ('346', 2)]
+   p | m only                     p=37 (m,a,b)=(1369, 2, 5): v_p(D)=0; v_p(tropes)={'S': 2, (1, 1): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('246', 2)] | [('135', 2), ('456', 2)]
+   p | m, a   (0:0:1)             p=37 (m,a,b)=(4107, 2738, 1): v_p(D)=0; v_p(tropes)={'S': 2, (0, 2): 2, (1, 1): 2, (2, 0): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('135', 2), ('236', 2), ('456', 2)] | [('123', 2), ('145', 2), ('246', 2), ('356', 2)]
+   p | m, b   (0:1:0)             p=37 (m,a,b)=(4107, 1, 2738): v_p(D)=0; v_p(tropes)={'S': 2, (0, 0): 2, (1, 1): 2, (2, 2): 2}
+        brackets with positive valuation at the two primes: [('123', 2), ('156', 2), ('246', 2), ('345', 2)] | [('126', 2), ('135', 2), ('234', 2), ('456', 2)]
+   p | m, a-b (0:1:1) cusp        p=37 (m,a,b)=(4107, 1370, 1): v_p(D)=4; v_p(tropes)={'S': 2, (1, 0): 2, (1, 1): 2, (1, 2): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m, a+b (0:1:-1) cusp       p=37 (m,a,b)=(4107, 1370, -1): v_p(D)=4; v_p(tropes)={'S': 2, (0, 1): 2, (1, 1): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: NO STABLE MODEL | NO STABLE MODEL
+   p | m+a only                   p=37 (m,a,b)=(1, 1368, 3): v_p(D)=0; v_p(tropes)={(2, 0): 2}
+        brackets with positive valuation at the two primes: [('356', 2)] | [('124', 2)]
+   p | m+a+b only                 p=37 (m,a,b)=(1, 1365, 3): v_p(D)=0; v_p(tropes)={(0, 1): 2}
+        brackets with positive valuation at the two primes: [('146', 2)] | [('235', 2)]
+   p | m+a, m-a-b (two entries)   p=37 (m,a,b)=(1, 1368, 1371): v_p(D)=0; v_p(tropes)={(2, 0): 2, (2, 1): 2}
+        brackets with positive valuation at the two primes: [('124', 2), ('346', 2)] | [('125', 2), ('356', 2)]
+Part A: 24 primitive semi-magic squares of squares, S <= 4000
+   statistics: {'single_ok': 0, 'single_bad': 0, 'S_ok': 0, 'S_bad': 0, 'tang': 0, 'tang_pred_ok': 0, 'tang_pred_bad': 0, 'nostable': 0, 'multi': 0, 'multi_ok': 0, 'multi_bad': 0, 'inert_or_ram_skipped': 0, 'squares': 0}
+   tangency examples (S, X, p, v_p(x_c), v_p(q_c), v_p(D), predicted (alpha,beta), observed at the two primes, ok):

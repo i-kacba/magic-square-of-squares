@@ -1,0 +1,14 @@
+'MagicSquareCenter.Witness.FourPrimeOddInterior.physical_recovery_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeOddInterior.normalize_norm73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeOddInterior.no_norm73_physical_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeOddInterior.normalize_absolute' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeOddInterior.orient_shape' depends on axioms: [propext]
+'MagicSquareCenter.Witness.FourPrimeOddInterior.no_p73_interior_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

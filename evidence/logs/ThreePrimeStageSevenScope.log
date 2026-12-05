@@ -1,0 +1,10 @@
+ThreePrimeResidual.AuditFloors.excluded_2155 {p q r : ℕ} (hp : Nat.Prime p) (hq : Nat.Prime q) (hr : Nat.Prime r)
+  (pq : p ≠ q) (pr : p ≠ r) (qr : q ≠ r) (p4 : p % 4 = 1) (q4 : q % 4 = 1) (r4 : r % 4 = 1) {a b c : G}
+  (na : normZ a = ↑p) (nb : normZ b = ↑q) (nc : normZ c = ↑r)
+  (layout :
+    have d := fun j => offset (namedWord ThreePrimeResidual.AuditFloors.n2155✝ a b c j);
+    Layout (d 0) (d 1) (d 2) (d 3)) :
+  False
+'ThreePrimeResidual.StageSeven.stage_seven_intersection' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.StageSeven.stage_eight_intersection' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.StageSeven.remaining_after_stage_seven' depends on axioms: [propext, Quot.sound]

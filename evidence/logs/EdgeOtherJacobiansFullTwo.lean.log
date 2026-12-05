@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.FullTwo.local_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.FullTwo.matrix_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.FullTwo.units_nonsquare_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

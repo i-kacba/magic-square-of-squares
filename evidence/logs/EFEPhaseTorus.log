@@ -1,0 +1,5 @@
+'ThreePrimeResidual.EFEPhaseTorus.equation_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEPhaseTorus.off_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEPhaseTorus.finite_roots_of_finite_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

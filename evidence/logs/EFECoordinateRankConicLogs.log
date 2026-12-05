@@ -1,0 +1,6 @@
+d46cefbe2346b27e6aa35174fd4a94e5c9a4b69adc94c718fef2b0b247727442  EFECoordinateRankConicLogs.py
+tiny log base rows ((((0, 0, 1), (7, 0, -6)), (17591, 19208, 105525)), (((0, 1, 0), (21, -31, -49)), (115493, 103026, 17493)))
+conic seed rational points ((0, 1, 0), (15, 5, 3), (15, 5, 3), (15, 5, 3), (15, 5, 3))
+conic extra rational points ((0, 1, 1), (1, -1, 1), (3, -2, 0))
+conic coefficients mod 823543 [301962, 0, 55901, 3319, 449981, 1]
+tiny log row (87766, 68761, 114394) determinant mod 117649 13720 valuation 3

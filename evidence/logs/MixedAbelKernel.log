@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelKernel.endpoint_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.endpoint_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.endpoint_localLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.normalized_log_forty_of_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

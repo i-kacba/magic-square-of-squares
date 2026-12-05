@@ -1,0 +1,1 @@
+'MagicSquareCenter.SquarefreeDoublePair.layout_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

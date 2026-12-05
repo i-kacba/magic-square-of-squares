@@ -1,0 +1,5 @@
+'MagicSquareCenter.MixedChabautyDisk.affine_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.infinity_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.disk_uniqueness_of_primitive_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

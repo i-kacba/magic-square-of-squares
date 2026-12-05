@@ -1,0 +1,62 @@
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:61:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:70:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:95:41: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, diff, mixedAB, factorAB, star_mul, star_pow, star_star, map_mul, map_pow, mul_pow, ← pow_mul, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:166:65: warning: Variable name `ru` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ru
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:181:99: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:183:99: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:201:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:259:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:503:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeMixedDouble.lean:506:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.full_local_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.section_needed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.c_physical' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.c_at_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.c_at_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.b_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.d_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.real_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.q_elimination' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.norm_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.localized_diagonals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.localized_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.control_aligned' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.local_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.distinct_row_types' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeMixedDouble.full_rank_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

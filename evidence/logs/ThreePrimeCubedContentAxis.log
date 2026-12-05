@@ -1,0 +1,37 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:86:36: error: No goals to be solved
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:73:17: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hf, m, l, i, Nat.sub_sub_self H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:162:12: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [StageTwo.side, block, pow_add, Nat.add_sub_cancel_left, Nat.add_sub_cancel_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:162:42: warning: This simp argument is unused:
+  Nat.add_sub_cancel_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, StageTwo.side, block, pow_add, Nat.add_sub_cancel_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:162:66: warning: This simp argument is unused:
+  Nat.add_sub_cancel_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, StageTwo.side, block, pow_add, Nat.add_sub_cancel_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:200:21: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sharp] at more ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.CubedContent.Axis.inequality' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ThreePrimeResidual.FullPrime.Witness.no_coprime_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.Witness.no_block_layout' depends on axioms: [propext, Classical.choice, Quot.sound]

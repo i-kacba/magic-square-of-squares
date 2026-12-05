@@ -1,0 +1,10 @@
+'MagicSquareCenter.TripleLightDenominators.full_lights_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightDenominators.heavy_corner_requires_partial_light' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightDenominators.all_half_of_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightDenominators.all_half_forces_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

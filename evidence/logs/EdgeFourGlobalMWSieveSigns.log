@@ -1,0 +1,21 @@
+p= 19 group= 20 orders= 1 2 class= 1 remaining= 4096
+p= 19 group= 20 orders= 1 2 class= 2 remaining= 4096
+p= 19 group= 20 orders= 1 2 class= 3 remaining= 4096
+p= 19 group= 20 orders= 1 2 class= 4 remaining= 4096
+p= 23 group= 32 orders= 4 16 class= 1 remaining= 512
+p= 23 group= 32 orders= 4 16 class= 2 remaining= 512
+p= 23 group= 32 orders= 4 16 class= 3 remaining= 512
+p= 23 group= 32 orders= 4 16 class= 4 remaining= 512
+p= 29 group= 28 orders= 1 1 class= 1 remaining= 0
+p= 29 group= 28 orders= 1 1 class= 4 remaining= 0
+p= 131 group= 128 orders= 32 32 class= 2 remaining= 128
+p= 131 group= 128 orders= 32 32 class= 3 remaining= 128
+p= 139 group= 128 orders= 64 64 class= 2 remaining= 32
+p= 139 group= 128 orders= 64 64 class= 3 remaining= 32
+p= 269 group= 256 orders= 64 32 class= 2 remaining= 8
+p= 269 group= 256 orders= 64 32 class= 3 remaining= 8
+remaining [0, 8, 8, 0]
+(2, 13, 37, 962) mod 64 []
+(15, 42, 2, 35) mod 64 [(0, 11, 1, 1), (0, 21, 1, 1), (0, 43, 1, 1), (0, 53, 1, 1), (32, 11, 1, 1), (32, 21, 1, 1), (32, 43, 1, 1), (32, 53, 1, 1)]
+(935, 238, 22, 35) mod 64 [(0, 11, 0, 1), (0, 21, 0, 1), (0, 43, 0, 1), (0, 53, 0, 1), (32, 11, 0, 1), (32, 21, 0, 1), (32, 43, 0, 1), (32, 53, 0, 1)]
+(539682, 1887, 143, 2) mod 64 []

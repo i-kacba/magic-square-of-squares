@@ -1,0 +1,3 @@
+'GlobalQuartet.rationalHalf_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.product_cannot_project_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.signed_edge_edge_corner_product' depends on axioms: [propext, Classical.choice, Quot.sound]

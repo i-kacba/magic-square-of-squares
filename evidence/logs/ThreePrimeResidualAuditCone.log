@@ -1,0 +1,2 @@
+'ThreePrimeResidual.AuditCone.partition' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.AuditCone.excluded_given_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

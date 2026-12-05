@@ -1,0 +1,2 @@
+'MagicSquareEdgeClass.four_products_iff_common_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareEdgeClass.box_outer_products' depends on axioms: [propext, Classical.choice, Quot.sound]

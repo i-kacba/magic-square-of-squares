@@ -1,0 +1,9 @@
+Good reduction at 5: simple discriminant roots and a smooth triple fiber.
+section point (None, 0) residue (None, 0) tiny log / 5 (0, 0, 0, 0)
+section point (0, 3) residue (0, 3) tiny log / 5 (2, 1, 0, 0)
+section point (1, -1) residue (1, 4) tiny log / 5 (1, 4, 1, 4)
+section point (Fraction(-1, 3), Fraction(1, 3)) residue (3, 2) tiny log / 5 (2, 4, 1, 2)
+section point (Fraction(1, 3), 1) residue (2, 1) tiny log / 5 (4, 4, 3, 3)
+section point (Fraction(1, 9), None) residue (4, None) tiny log / 5 (0, 1, 0, 4)
+independent logarithms / 5: (1, 3, 0, 0) (4, 4, 0, 3) minor 2
+physical disk evaluations: [(1, 0, 3, 0), (0, 0, 1, 4)] the third coordinate is nonzero at both.

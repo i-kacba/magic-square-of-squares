@@ -1,0 +1,7 @@
+'MagicSquareCenter.OffsetProductOverlap.direction_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetProductOverlap.denominator_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetProductOverlap.overlap_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetProductOverlap.content_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetProductOverlap.exact_direction_of_partial_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

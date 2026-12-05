@@ -1,0 +1,16 @@
+[(-1, -1), (-1, 0), (-1, 1)] [17, 321, 625] content ideal squared 1 rational f None
+[(0, -1), (0, 0), (0, 1)] [121, 425, 729] content ideal squared 1 rational f None
+[(1, -1), (1, 0), (1, 1)] [225, 529, 833] content ideal squared 1 rational f None
+[(-1, -1), (0, -1), (1, -1)] [17, 121, 225] content ideal squared 1 rational f None
+[(-1, 0), (0, 0), (1, 0)] [321, 425, 529] content ideal squared 1 rational f None
+[(-1, 1), (0, 1), (1, 1)] [625, 729, 833] content ideal squared 1 rational f None
+[(-1, -1), (0, 0), (1, 1)] [17, 425, 833] content ideal squared 17 rational f None
+[(-1, 1), (0, 0), (1, -1)] [625, 425, 225] content ideal squared 25 rational f None
+[(-1, -1), (-1, 0), (-1, 1)] [83521, 222121, 360721] content ideal squared 1 rational f None
+[(0, -1), (0, 0), (0, 1)] [42025, 180625, 319225] content ideal squared 25 rational f 80
+[(1, -1), (1, 0), (1, 1)] [529, 139129, 277729] content ideal squared 1 rational f 196
+[(-1, -1), (0, -1), (1, -1)] [83521, 42025, 529] content ideal squared 1 rational f 98
+[(-1, 0), (0, 0), (1, 0)] [222121, 180625, 139129] content ideal squared 1 rational f None
+[(-1, 1), (0, 1), (1, 1)] [360721, 319225, 277729] content ideal squared 1 rational f None
+[(-1, -1), (0, 0), (1, 1)] [83521, 180625, 277729] content ideal squared 289 rational f 34
+[(-1, 1), (0, 0), (1, -1)] [360721, 180625, 529] content ideal squared 1 rational f None

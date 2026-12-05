@@ -1,0 +1,8 @@
+'MagicSquareCenter.MixedDyadicDivisors.Factors.own_squareClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.Factors.splitQuartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.Factors.localRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicDivisors.Factors.rational_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

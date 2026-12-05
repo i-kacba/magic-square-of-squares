@@ -1,0 +1,11 @@
+MagicSquareCenter.PrimeSlopes.exists_local_grid_of_directions {e : ℕ} (he : 1 < e)
+  (hpr : ∀ p ∈ e.primeFactors, p % 4 = 1 ∧ 29 ≤ p)
+  (hdir :
+    ∀ p ∈ e.primeFactors, ∃ t, (IsSquare t ∧ t ≠ 0) ∧ (IsSquare (t - 1) ∧ t - 1 ≠ 0) ∧ IsSquare (t + 1) ∧ t + 1 ≠ 0) :
+  ∃ B, MagicSquareCenter.PrimeSlopes.LocalGrid e B
+MagicSquareCenter.PrimeSlopes.exists_local_grid {e : ℕ} (he : 1 < e) (hpr : ∀ p ∈ e.primeFactors, p % 4 = 1 ∧ 29 ≤ p) :
+  ∃ B, MagicSquareCenter.PrimeSlopes.LocalGrid e B
+'MagicSquareCenter.PrimeSlopes.exists_local_grid_of_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.PrimeSlopes.exists_local_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

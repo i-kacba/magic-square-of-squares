@@ -1,0 +1,8 @@
+lean/MagicSquareResearch/HeavyCornerElevenHalving.lean:32:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/HeavyCornerElevenHalving.lean:32:24: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'HeavyCornerEleven.primitive_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.half_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+lean/MagicSquareResearch/ThreePrimeRemainingFirstArithmetic.lean:31:63: warning: Variable name `R` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _R
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ThreePrimeResidual.RemainingFirst.two_edges_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.RemainingFirst.two_edges_first_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.RemainingFirst.two_corners_last_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.RemainingFirst.opposite_middle_corner_last_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.class_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.exact_anchor_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.edge_collision_of_exact_anchor_abel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

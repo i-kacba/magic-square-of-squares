@@ -1,0 +1,2 @@
+'ThreePrimeResidual.SharedEdge.grid_extreme_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.square_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

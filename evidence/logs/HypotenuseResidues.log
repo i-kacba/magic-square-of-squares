@@ -1,0 +1,4 @@
+'MagicSquareHypotenuse.diagonal_at_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareHypotenuse.squareclass_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareHypotenuse.excluded_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareHypotenuse.hypotenuse_residues' depends on axioms: [propext, Classical.choice, Quot.sound]

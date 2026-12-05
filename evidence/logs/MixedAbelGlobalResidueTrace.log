@@ -1,0 +1,13 @@
+'MagicSquareCenter.MixedAbelGlobalResidue.quadratic_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.quadratic_coefficient_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.unramified_finite_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.ramified_finite_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.ramified_infinity_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

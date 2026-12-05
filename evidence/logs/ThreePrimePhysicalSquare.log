@@ -1,0 +1,3 @@
+'ThreePrimeResidual.Physical.grid_named_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.primitive_square_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.primitive_square_named' depends on axioms: [propext, Classical.choice, Quot.sound]

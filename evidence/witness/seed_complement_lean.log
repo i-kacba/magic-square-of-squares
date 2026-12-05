@@ -1,0 +1,5 @@
+'ThreePrimeResidual.FullPrime.SeedComplement.exact_seed_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.SeedComplement.control_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.SeedComplement.no_control_fourth_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

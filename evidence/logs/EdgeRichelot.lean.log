@@ -1,0 +1,23 @@
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.rational_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.richelot_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.dual_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.correspondence_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.nonsplit_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.reduction_support' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.original_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.dual_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.independent_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.isogeny_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.rank_at_least_three' depends on axioms: [propext, Quot.sound]

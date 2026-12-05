@@ -1,0 +1,20 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+aefc53aae1b33e28b00a3bb5afb9e335d4e8a1ac34877ad5523880d0f58f4889  lean/MagicSquareResearch/SixAxisConics.lean
+'SixAxisConics.equation_from_coefficients' depends on axioms: [propext, Quot.sound]
+'SixAxisConics.proportional_coefficients_same_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.admissible_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.affine_missing_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.six_grid_constant_and_axis_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.six_grid_forms_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.rectangle_mixed_coefficient_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.tangent_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.tangent_ratio_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.tangent_ratios_force_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.tangent_middle_reducible' depends on axioms: [propext, Quot.sound]
+'SixAxisConics.gaussian_norm_two_not_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.equal_degree_two_forces_unit_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.real_mobius_preserves_nonreal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.norm_two_abscissa_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.norm_two_abscissa_nonreal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAxisConics.torsion_abscissa_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]

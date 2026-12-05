@@ -1,0 +1,3 @@
+'ThreePrimeResidual.Audit.named_catalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Audit.outstanding_count' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.signed_catalogue_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

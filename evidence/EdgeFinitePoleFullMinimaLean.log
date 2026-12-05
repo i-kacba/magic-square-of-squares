@@ -1,0 +1,4 @@
+'MagicSquares.Witness.EdgeSieve.finite_pole_full_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_full_minimum_of_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

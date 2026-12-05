@@ -1,0 +1,16 @@
+BLOCK ((5, 1), (13, 1), (17, 1), (29, 1)) m 32045 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (13, 1), (17, 1), (1000033, 1)) m 1105036465 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (13, 1), (17, 1), (1000037, 1)) m 1105040885 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (13, 1), (29, 1), (1000033, 1)) m 1885062205 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (13, 1), (29, 1), (1000037, 1)) m 1885069745 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (13, 1), (1000033, 1), (1000037, 1)) m 65004550079365 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (17, 1), (29, 1), (1000033, 1)) m 2465081345 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (17, 1), (29, 1), (1000037, 1)) m 2465091205 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (17, 1), (1000033, 1), (1000037, 1)) m 85005950103785 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((5, 1), (29, 1), (1000033, 1), (1000037, 1)) m 145010150177045 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((13, 1), (17, 1), (29, 1), (1000033, 1)) m 6409211497 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((13, 1), (17, 1), (29, 1), (1000037, 1)) m 6409237133 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((13, 1), (17, 1), (1000033, 1), (1000037, 1)) m 221015470269841 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((13, 1), (29, 1), (1000033, 1), (1000037, 1)) m 377026390460317 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+BLOCK ((17, 1), (29, 1), (1000033, 1), (1000037, 1)) m 493034510601953 words 81 {'signed_triples': 341280, 'fourth_power': 544}
+TOTAL four blocks 15 m_range (32045, 493034510601953) m_above_10^15 0 {'signed_triples': 5119200, 'fourth_power': 8160}

@@ -1,0 +1,77 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+b68b9fd8a5a6eb1cb770eecb281e3b95d6d15ea259128a75125f07ed77ee1017  MixedAbelMovingReciprocal.lean
+a2ff9d3678f24b3dda24b3503bd061d703fbbc3b8f614a1b1733ec92cf2254d4  MixedAbelMovingReciprocalChart.lean
+99b663c013ab4ce652d49c1bddc57bfe4233b353920a09cd1d2661bdc1ca4078  MixedAbelMovingReciprocalCoordinates.lean
+69d0c82830069e012f810b844c11b3725929457668398b64344ab62507141edc  MixedAbelMovingReciprocalEndpoint.lean
+383a91cfcecdd203227da539c279ab4e6a87795ded9042a3d81e55cb050036d6  MixedAbelMovingReciprocalSheet.lean
+'MagicSquareCenter.MixedAbelMovingReciprocal.centered_reciprocal_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.affine_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.affine_differential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.affine_parameter_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_sheet_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_log_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_log_residue_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.rational_moving_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_centered_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@moving_centered_residue : ∀ {K : Type u_1} [inst : Field K] [inst_1 : CharZero K] [inst_2 : Algebra ℚ_[7] K] {x y : ℚ},
+  y ^ 2 = x * MagicSquareCenter.MixedPairHalf.D x →
+    7 ∣ x.den →
+      ∀ (a b : ℤ_[7]) (v W : PowerSeries ℤ_[7]) (form : MagicSquareCenter.MixedAbelRelation.differential false a b v W)
+        (q : ℤ_[7]) (hq : ‖q‖ < 1),
+        ↑q = ↑y / ↑x ^ 3 →
+          ∀ (B : PowerSeries K),
+            PowerSeries.constantCoeff B = ↑y →
+              MagicSquareCenter.MixedAbelGlobalResidue.ps B ^ 2 =
+                  (MagicSquareCenter.MixedAbelGlobalResidue.finite ↑x)
+                    (MagicSquareCenter.MixedAbelGlobalResidue.pRat
+                      (MagicSquareCenter.MixedAbelSpecialization.modelPolynomial K)) →
+                ∀ (f : FractionRing MagicSquareCenter.MixedCantorGeometry.Affine) (c : ℚ_[7]ˣ) (N : ℕ),
+                  (algebraMap ℚ_[7] K)
+                      (MagicSquareCenter.MixedAbelActualExpansions.centeredResidue
+                        (MagicSquareCenter.MixedAbelActualExpansions.normalize c
+                          ((MagicSquareCenter.MixedAbelActualExpansions.targetFunction false form) f))
+                        W N q hq) =
+                    sheetResidue x a b B f ((Units.map ↑(algebraMap ℚ_[7] K)) c) N
+@rational_moving_residue : ∀ {K : Type u_1} [inst : Field K] [inst_1 : CharZero K] [inst_2 : Algebra ℚ_[7] K] {x y : ℚ}
+  (curve : y ^ 2 = x * MagicSquareCenter.MixedPairHalf.D x) (hx : 7 ∣ x.den) (a b : ℤ_[7]) (v W : PowerSeries ℤ_[7])
+  (form : MagicSquareCenter.MixedAbelRelation.differential false a b v W),
+  ∃ B,
+    PowerSeries.constantCoeff B = ↑y ∧
+      MagicSquareCenter.MixedAbelGlobalResidue.ps B ^ 2 =
+          (MagicSquareCenter.MixedAbelGlobalResidue.finite ↑x)
+            (MagicSquareCenter.MixedAbelGlobalResidue.pRat
+              (MagicSquareCenter.MixedAbelSpecialization.modelPolynomial K)) ∧
+        ∀ (f : FractionRing MagicSquareCenter.MixedCantorGeometry.Affine) (c : ℚ_[7]ˣ) (N : ℕ),
+          (algebraMap ℚ_[7] K)
+              (((MagicSquareCenter.MixedAbelPolar.localExpansion (movingParameter curve hx) ⋯)
+                    ((Polynomial.aeval
+                          ((MagicSquareCenter.MixedAbelDiskDivisor.infinityFunction (chart form)) f /
+                              MagicSquareCenter.MixedAbelIdenticalFraction.ofScalar ↑c -
+                            1))
+                        (MagicSquareCenter.MixedAbelBoundary.logPartial N) *
+                      MagicSquareCenter.MixedAbelDiskDivisor.frac
+                        (MagicSquareCenter.MixedAbelDiskDivisor.includeSeries W))).coeff
+                (-1)) =
+            sheetResidue x a b B f ((Units.map ↑(algebraMap ℚ_[7] K)) c) N

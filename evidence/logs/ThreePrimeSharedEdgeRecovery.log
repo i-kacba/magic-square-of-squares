@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/ThreePrimeSharedEdgeRecovery.lean:7:5: warning: Ambiguous namespace `Balanced`: it is interpreted as `_root_.ThreePrimeResidual.SharedEdge.Balanced` because this `open` occurs inside `namespace ThreePrimeResidual.SharedEdge`, while `_root_.Balanced` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.ThreePrimeResidual.SharedEdge.Balanced`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+lean/MagicSquareResearch/ThreePrimeSharedEdgeRecovery.lean:88:4: warning: Try `simp at LR` instead of `simpa using LR`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ThreePrimeResidual.SharedEdge.retained_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'MagicSquareCoupledAbscissa.SeedOrbit.ladder_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.square_center_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.full_lift_index' depends on axioms: [propext, Classical.choice, Quot.sound]

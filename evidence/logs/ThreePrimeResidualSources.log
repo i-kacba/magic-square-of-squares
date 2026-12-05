@@ -1,0 +1,26 @@
+Schwarz d35c18fd28ed6606e3d0c26c833c2fc2f8c73491 class_table.h SHA-256 4383ad6c37b9a1e195a23b947f442220ddb2b0d8c8112d1364b7d91f3112af7c
+Classification 134 residual 16
+Matrix, role, signed 4:3 relation, signed triple powers, common exceptional pair
+I0:0000/0011/0101 CFF True [] False
+I0:0000/0101/0110 CFF True [] False
+I2:0000/*001/01*1 ECE False [] False
+I2:0000/*001/010* ECE False [] False
+I2:0000/*011/01*1 ECE False [] False
+I2:0000/*011/011* ECE False [] False
+I2:0000/0011/01*0 EFE False [] False
+I2:0000/0011/010* EFE False [] False
+I2:0000/0011/0101 EFF True [] False
+I2:0000/01*0/01*1 EEE False [4] True
+I2:0000/010*/011* EEE False [2] False
+I2:0000/0101/*001 EFC False [] False
+I2:0000/0101/*011 EFC False [] False
+I2:0000/0101/00*1 EFE False [] False
+I2:0000/0101/01*0 EFE False [] False
+I2:0000/0101/0110 EFF True [] False
+MagicNumbers 28f3de3f5c1cd0535d1f7dc3dd9f71e7dae8a0d5 2026-10-04T06:29:14.352952+00:00 bundle SHA-256 85087011c024dfab85425c968b1ee9397da1bd88204a325ec5d6f17e2ddc4184
+c11263a12b1bae34e395efb19326683c09626807dcd36c4c2b675fe298b8f8aa structural-advance-20260910/UPPER_HALF_THEOREM.md
+5032baf01c06b8fc04e5bfc73d737aa9a0d8def0338c24955bbac2c0803f2a42 three-prime-20260909/README.md
+3f04a1e925ab4de13e4c4a53ee19573acc514b672d88af1694ee086aee367cf6 three-prime-20260909/audit/STATUS.md
+303f67631faa94f126fc40e46858910da1667282aca8b00a495b7bd707fa5ae5 three-prime-20260909/paired-phase/THEOREM.md
+aa617daa13f853881a0d4bbe52b172a2f465f9dd9bb126bd989f3adf0323fa08 three-prime-20260909/phase-obstruction/PROOF.md
+ef409143299028c883dc44aa1576315eeeb7ffbd5ae4c9a56a99d082d46250ce valuation-complement-20260909/THEOREM.md

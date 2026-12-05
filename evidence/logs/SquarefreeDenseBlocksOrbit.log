@@ -1,0 +1,5 @@
+495a6de66931bf84e3192c632d099feb8367f4d9f90476779cd340b249c9265d  SquarefreeDenseBlocksOrbit.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.SquarefreeDenseBlocks.covers_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDenseBlocks.pattern_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

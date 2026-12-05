@@ -1,0 +1,6 @@
+'ThreePrimeResidual.EFESaturatedCertificate.frame_nonzero_of_listed_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFESaturatedCertificate.no_layout_for_listed_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

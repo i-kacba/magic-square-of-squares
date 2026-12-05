@@ -1,0 +1,4 @@
+CATALOGUES pencil=46 tangent=52
+CENSUS {'alignments': 38024, 'fewer_than_three_common': 8377, 'old_lines': 448} SIGNATURES {(3, 3, 0): 17552, (4, 4, 0): 10491, (5, 5, 0): 1156}
+EXCEPTIONAL count=0 branch_counts={}
+POOL {('tangent', 'tangent'): 20238, ('pencil', 'tangent'): 36348, ('pencil', 'pencil'): 14490}

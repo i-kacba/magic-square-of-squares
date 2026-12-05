@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.ordinary_principal_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.branch_principal_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.principal_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.opposite_principal_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

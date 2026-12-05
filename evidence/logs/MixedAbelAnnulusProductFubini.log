@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/MixedAbelAnnulusProductFubini.lean:20:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedAbelAnnulusProductFubini.lean:21:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.conv_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]

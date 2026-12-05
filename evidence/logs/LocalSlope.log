@@ -1,0 +1,3 @@
+'MagicSquareCenter.fixed_slope_local_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.padic_square_near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.fixed_slope_finite_places' depends on axioms: [propext, Classical.choice, Quot.sound]

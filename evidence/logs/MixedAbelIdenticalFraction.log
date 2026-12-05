@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelIdenticalFraction.normalized_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelIdenticalFraction.prepare_same_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

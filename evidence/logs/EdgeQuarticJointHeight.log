@@ -1,0 +1,2 @@
+'MagicSquareCenter.EdgePole.quartic_height_and_prime_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.quartic_height_of_board' depends on axioms: [propext, Classical.choice, Quot.sound]

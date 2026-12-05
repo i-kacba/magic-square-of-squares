@@ -1,0 +1,9 @@
+lean/MagicSquareResearch/EdgePoleCenterDen.lean:55:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EdgePoleCenterDen.lean:55:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquares.Witness.EdgeSieve.pole_edge_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.pole_edge_den_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.six_square_pole_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

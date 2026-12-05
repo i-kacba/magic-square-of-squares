@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedDyadicIndex.reduced_two_torsion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDyadicIndex.torsion_card_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]

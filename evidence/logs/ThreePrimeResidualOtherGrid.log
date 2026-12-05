@@ -1,0 +1,9 @@
+ThreePrimeResidual.Other.primitive_grid_avoids_all_ece {e p q r : ℕ} (he : e = p ^ 2 * q * r) (hp : Nat.Prime p)
+  (hq : Nat.Prime q) (hr : Nat.Prime r) (pq : p ≠ q) (pr : p ≠ r) (qr : q ≠ r) {x y : ℤ}
+  (primitive : Primitive (grid (↑e ^ 2) x y)) (squares : ∀ (i j : Fin 3), PositiveSquare (grid (↑e ^ 2) x y i j))
+  {a b c : G} (na : normZ a = ↑p) (nb : normZ b = ↑q) (nc : normZ c = ↑r) (rAtLast t : Bool) :
+  have w := if rAtLast = true then column t a b c else ThreePrimeResidual.column t a b c;
+  have d := fun j => |offset (w j)|;
+  ¬(SamePair (d 0) (d 1) |x| |y| ∧ SamePair (d 2) (d 3) |x + y| |x - y|)
+'ThreePrimeResidual.Other.primitive_grid_avoids_other_ece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Other.primitive_grid_avoids_all_ece' depends on axioms: [propext, Classical.choice, Quot.sound]

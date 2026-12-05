@@ -1,0 +1,2 @@
+'ThreePrimeResidual.FullPrime.primitive_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.recover_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

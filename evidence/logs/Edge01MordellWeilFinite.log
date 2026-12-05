@@ -1,0 +1,25 @@
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.agrees_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.doubling_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.fg_of_finite_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.fg_of_finite_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.fg_of_finite_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.fg_of_image_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.rank_of_radical_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.edge_collision_of_radical_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.edge_collision_of_eight_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

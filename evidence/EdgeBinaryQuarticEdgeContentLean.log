@@ -1,0 +1,6 @@
+'MagicSquareCenter.EdgeBinaryQuartic.balanced_edge_pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.equal_norm_sum_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.retained_real_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.distinct_offset_phases' depends on axioms: [propext]

@@ -1,0 +1,1 @@
+'MagicSquares.Witness.EdgeSieve.local_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

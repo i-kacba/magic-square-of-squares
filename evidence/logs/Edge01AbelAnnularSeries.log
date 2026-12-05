@@ -1,0 +1,7 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.conv_assoc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.finiteLog_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

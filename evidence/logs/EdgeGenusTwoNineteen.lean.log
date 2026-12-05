@@ -1,0 +1,10 @@
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.monic_model03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.richelot_bad_prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.exact_edge_r_disk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.edge_collision_of_nineteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

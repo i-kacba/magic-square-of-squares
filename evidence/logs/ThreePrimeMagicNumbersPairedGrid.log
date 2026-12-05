@@ -1,0 +1,4 @@
+'ThreePrimeResidual.MagicNumbers.paired_hypotheses_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.primitive_grid_avoids_paired_of_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

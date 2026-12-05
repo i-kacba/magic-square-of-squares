@@ -1,0 +1,11 @@
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.normalize' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.bracket_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.dual_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.monic_nonsplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.separating_traces' depends on axioms: [propext, Quot.sound]

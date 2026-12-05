@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.reduction_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.special_unit_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+'MagicSquareAxisRankLattice.short_not_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankLattice.short_pair_independent_below_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankLattice.det_natAbs_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]

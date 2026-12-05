@@ -1,0 +1,13 @@
+lean/MagicSquareResearch/TripleLightSixAllHalfEdge.lean:182:61: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.gcd, Zsqrtd.re_mul, Zsqrtd.im_mul, Zsqrtd.re_intCast, Zsqrtd.im_intCast, Zsqrtd.re_star,
+    Zsqrtd.im_star, mul_zero, zero_mul, add_zero, Int.natAbs_mul, Int.natAbs_neg, Nat.gcd_mul_left, cop, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquareCenter.TripleLightSixAllHalf.reconstruction_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightSixAllHalf.skew_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightSixAllHalf.edge_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

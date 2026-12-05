@@ -1,0 +1,2 @@
+'MagicSquareSmoothOffset.smooth235_offset_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSmoothOffset.smooth235_offset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

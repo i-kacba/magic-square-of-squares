@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelInactiveCenters.equal_norm_degrees_of_zero_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelInactiveCenters.inactive_infinity_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

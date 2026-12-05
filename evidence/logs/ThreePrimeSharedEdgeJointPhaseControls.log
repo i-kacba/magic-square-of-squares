@@ -1,0 +1,6 @@
+'ThreePrimeResidual.SharedEdge.JointPhase.orbit_sizes_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.phase_choice_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+21831dbe247ca06817f27e53cd09ddcb470acfbf77503eee9c1a399ca5a0b56d  AxisRankPhysicalSecantDyadicDifference.lean
+'MagicSquareAxisRankPhysicalSecant.dyadic_endpoint_coefficient_difference_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.dyadic_endpoint_coefficient_difference_dvd_of_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

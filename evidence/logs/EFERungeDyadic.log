@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/EFERungeDyadic.lean:75:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.EFERunge.reciprocal_pair' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFERunge.physical_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.coprime_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]

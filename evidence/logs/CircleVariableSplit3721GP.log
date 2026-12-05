@@ -1,0 +1,6 @@
+PARI version [2, 17, 4]
+d=-1 ellrank=[0, 0, 2, []] torsion=[8, [4, 2], [[-3660, 3660], [-3600, 0]]] nonbranch abscissae=[-3660, 3660]
+d=-71 ellrank=[0, 0, 2, []] torsion=[4, [2, 2], [[-264191, 0], [0, 0]]] nonbranch abscissae=[]
+Both twist point sets certified by PARI.
+product quotient [0,b^2,h^2] rank=[0, 0, 0, []] torsion=[8, [4, 2], [[900482, 3132776878], [0, 0]]] open-interval abscissae=[900482]
+Product control passed.

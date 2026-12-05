@@ -1,0 +1,2 @@
+LOCAL p 113 i mod p^3 1010461 lambda roots mod p^2 [3289, 6939, 5830, 9480] slopes mod p^2 [7567, 7656, 8778, 9288]
+NO LOCAL REAL height 8192 {'p^3 survivors tested': 404, 11: 131, 13: 87, 17: 186}

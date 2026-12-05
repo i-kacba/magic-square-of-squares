@@ -1,0 +1,9 @@
+adcaeea9c1064260d76602f38bd891bb66e8d5cba8a60dbfdb82833585890129  BinaryDepthPhase.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.BinaryDepthPhase.rank_three_implies_mixed_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.BinaryDepthPhase.rank_four_of_disk_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

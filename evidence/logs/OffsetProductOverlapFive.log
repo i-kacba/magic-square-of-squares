@@ -1,0 +1,8 @@
+'MagicSquareCenter.OffsetProductOverlap.no_overlap_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetProductOverlap.three_prime_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetProductOverlap.five_factor_cubed_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.OffsetProductOverlap.five_factor_double_pair_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

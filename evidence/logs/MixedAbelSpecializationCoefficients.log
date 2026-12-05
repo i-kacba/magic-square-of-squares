@@ -1,0 +1,9 @@
+'MagicSquareCenter.MixedAbelSpecialization.subtract_residue_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.numerator_coefficients_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.parameter_numerator_coefficients_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

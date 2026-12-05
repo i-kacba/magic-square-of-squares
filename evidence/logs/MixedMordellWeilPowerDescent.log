@@ -1,0 +1,9 @@
+e1d727c0c6fb9a7c268d929b59d0f1076bf309cb7f9d12889bf18d186da82f12  MixedMordellWeilPowerDescent.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMordellWeil.moduleFinite_of_uniform_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedMordellWeil.moduleFinite_of_affine_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

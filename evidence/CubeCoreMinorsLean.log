@@ -1,0 +1,3 @@
+'CubeCoreMinors.reconstruction_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeCoreMinors.factors_le_core_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeCoreMinors.root_le_core_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]

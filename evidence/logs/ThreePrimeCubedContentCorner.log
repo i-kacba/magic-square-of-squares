@@ -1,0 +1,54 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentCorner.lean:68:54: error: Application type mismatch: The argument
+  block_units D.hp D.hr D.pr D.nc f 2 ?m.463
+has type
+  IsUnit.{0} (f (block D.c 2 ?m.463)) ∧ IsUnit (f (star (block D.c 2 ?m.463)))
+but is expected to have type
+  IsUnit.{u_1} (?m.450 ?m.447) ∧ IsUnit (?m.450 (star ?m.447))
+in the application
+  mul ?m.457 (block_units D.hp D.hr D.pr D.nc f 2 ?m.463)
+lean/MagicSquareResearch/ThreePrimeCubedContentCorner.lean:69:59: error: Application type mismatch: The argument
+  block_units D.hq D.hr D.qr D.nc f 2 ?m.485
+has type
+  IsUnit.{0} (f (block D.c 2 ?m.485)) ∧ IsUnit (f (star (block D.c 2 ?m.485)))
+but is expected to have type
+  IsUnit.{u_1} (?m.469 ?m.466) ∧ IsUnit (?m.469 (star ?m.466))
+in the application
+  mul ?m.479 (block_units D.hq D.hr D.qr D.nc f 2 ?m.485)
+lean/MagicSquareResearch/ThreePrimeCubedContentCorner.lean:70:59: error: Application type mismatch: The argument
+  block_units D.hr D.hq (Ne.symm D.qr) D.nb f 2 ?m.510
+has type
+  IsUnit.{0} (f (block D.b 2 ?m.510)) ∧ IsUnit (f (star (block D.b 2 ?m.510)))
+but is expected to have type
+  IsUnit.{u_1} (?m.491 ?m.488) ∧ IsUnit (?m.491 (star ?m.488))
+in the application
+  mul ?m.501 (block_units D.hr D.hq (Ne.symm D.qr) D.nb f 2 ?m.510)
+lean/MagicSquareResearch/ThreePrimeCubedContentCorner.lean:60:0: error: AddConstAsyncResult.commitConst: constant has level params [u_1] but expected []
+lean/MagicSquareResearch/ThreePrimeCubedContentCorner.lean:131:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ↑↑(rowPrime D i)
+in the target expression
+  ↑(rowPrime D i) ∣ rowBlock D I j i
+
+D : PrimeWords
+I : Indices
+range : InRange I
+L : HasLayout D I
+nz : HasNonzero D I
+i : Fin 3
+right : Bool
+middle :
+  let j := if right = true then 1 else 0;
+  0 < I j i ∧ I j i < 2 * exponents i
+extreme : ∀ (j : Fin 4), (j ≠ if right = true then 1 else 0) → I j i = 0 ∨ I j i = 2 * exponents i
+hs : Nat.Prime (rowPrime D i)
+so : rowPrime D i % 2 = 1
+nn : normZ (generators D i) = ↑(rowPrime D i)
+P : Component (rowPrime D i) (generators D i)
+odd : Odd (restNorm D i)
+N : ∀ (j : Fin 4), normZ (aligned D I i j) = restNorm D i
+U : ∀ (j : Fin 4), IsUnit (P.f (aligned D I i j))
+wide : 4 ≤ 4 * exponents i
+j : Fin 4 := if right = true then 1 else 0
+eq : ↑↑(rowPrime D i) = generators D i * star (generators D i)
+⊢ ↑(rowPrime D i) ∣ rowBlock D I j i
+lean/MagicSquareResearch/ThreePrimeCubedContentCorner.lean:93:8: error: (kernel) unknown constant '_private.ThreePrimeCubedContentCorner.0.ThreePrimeResidual.CubedContent.rest_units'
+'ThreePrimeResidual.CubedContent.corner_bound' depends on axioms: [propext, corner_bound]

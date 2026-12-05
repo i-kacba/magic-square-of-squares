@@ -1,0 +1,2 @@
+'MagicSquareCircleVariableSplit.signed_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.supported_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

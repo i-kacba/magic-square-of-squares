@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.annularResidue_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.principal_abel_of_finite_residue_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.edge_collision_of_exact_anchor_residue_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

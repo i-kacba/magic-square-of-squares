@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/EdgePoleCenterGrid.lean:42:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.EdgePole.primitive_fifth_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.center_pole_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.primitive_edge_den' depends on axioms: [propext, Classical.choice, Quot.sound]

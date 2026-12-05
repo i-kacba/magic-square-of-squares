@@ -1,0 +1,7 @@
+'MagicSquareCenter.Witness.CoreTwoRows.column_vector_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.CoreTwoRows.horizontal_step_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.CoreTwoRows.contents_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.CoreTwoRows.first_six_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CoreTwoRows.third_row_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.CoreTwoRows.rank_zero_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.CoreTwoRows.final_guard_control' depends on axioms: [propext]

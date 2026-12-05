@@ -1,0 +1,57 @@
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:61:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:89:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:92:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:124:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:127:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:130:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:187:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:203:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:208:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:213:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeTwoStars.lean:218:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.Witness.FivePrimeTwoStars.determinant_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.slope_relation' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.excluded_catalogue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.projected_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.corner_phase_divides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.edge_component_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.edge_two_is_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.excluded_small_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.distinct_row_types' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.reduced_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeTwoStars.tangent_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ThreePrimeResidual.SharedEdge.control_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.skew_lift_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.skew_residue_control' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.SharedEdge.nilpotent_control' depends on axioms: [propext, Quot.sound]

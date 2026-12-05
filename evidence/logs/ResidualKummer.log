@@ -1,0 +1,7 @@
+'MagicSquareResidualKummer.Rep.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareResidualKummer.Rep.support_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareResidualKummer.Rep.normalized_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareResidualKummer.Rep.normalized_support_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareResidualKummer.Rep.full_edges_of_gcd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareResidualKummer.Rep.prime_d₁_offset_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareResidualKummer.Rep.prime_d₂_offset_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]

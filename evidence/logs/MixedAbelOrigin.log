@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelRelation.origin_anchor_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelRelation.disk_uniqueness_of_nonzero_reciprocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

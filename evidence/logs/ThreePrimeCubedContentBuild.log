@@ -1,0 +1,13 @@
+'ThreePrimeResidual.CubedContent.exponent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.single_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Content.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Row.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.excluded_of_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.square_excluded_0020_0120_0221' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.square_excluded_0020_0201_0202' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.excluded_0020_0120_0221' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.excluded_0020_0201_0202' depends on axioms: [propext, Classical.choice, Quot.sound]

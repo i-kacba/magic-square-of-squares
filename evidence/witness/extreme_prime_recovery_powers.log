@@ -1,0 +1,11 @@
+BLOCK ((5, 2), (13, 1), (17, 1)) m 5525 words 45 {'signed_triples': 56760, 'fourth_power': 280}
+BLOCK ((5, 1), (13, 2), (17, 1)) m 14365 words 45 {'signed_triples': 56760, 'fourth_power': 280}
+BLOCK ((5, 1), (13, 1), (17, 2)) m 18785 words 45 {'signed_triples': 56760, 'fourth_power': 280}
+BLOCK ((5, 2), (13, 2), (17, 1)) m 71825 words 75 {'signed_triples': 270100, 'fourth_power': 770}
+BLOCK ((5, 3), (13, 1), (17, 1)) m 27625 words 63 {'signed_triples': 158844, 'fourth_power': 562}
+BLOCK ((1000033, 2), (1000037, 1), (1000081, 1)) m 1000184011874326307263733 words 45 {'signed_triples': 56760, 'fourth_power': 280}
+BLOCK ((1000033, 1), (1000037, 2), (1000081, 1)) m 1000188012478353871659337 words 45 {'signed_triples': 56760, 'fourth_power': 280}
+BLOCK ((1000033, 1), (1000037, 1), (1000081, 2)) m 1000232019122657080010981 words 45 {'signed_triples': 56760, 'fourth_power': 280}
+BLOCK ((1000033, 2), (1000037, 2), (1000081, 1)) m 1000221018682765657337101758121 words 75 {'signed_triples': 270100, 'fourth_power': 770}
+BLOCK ((1000033, 3), (1000037, 1), (1000081, 1)) m 1000217017946718160031872703189 words 63 {'signed_triples': 158844, 'fourth_power': 562}
+TOTAL powers blocks 10 m_range (5525, 1000221018682765657337101758121) m_above_10^15 5 {'signed_triples': 1198448, 'fourth_power': 4344}

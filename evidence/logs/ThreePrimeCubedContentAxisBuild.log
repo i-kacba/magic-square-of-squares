@@ -1,0 +1,118 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:73:17: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hf, m, l, i, Nat.sub_sub_self H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:162:12: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [StageTwo.side, block, pow_add, Nat.add_sub_cancel_left, Nat.add_sub_cancel_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:162:42: warning: This simp argument is unused:
+  Nat.add_sub_cancel_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, StageTwo.side, block, pow_add, Nat.add_sub_cancel_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:162:66: warning: This simp argument is unused:
+  Nat.add_sub_cancel_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, StageTwo.side, block, pow_add, Nat.add_sub_cancel_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentAxis.lean:200:21: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sharp] at more ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.CubedContent.Axis.inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+lean/MagicSquareResearch/ThreePrimeCubedContentAxisCertificate.lean:20:59: error: unsolved goals
+case «0»
+t : Axis
+D : PrimeWords
+⊢ (if 0 = 2 then ↑D.p ^ t.gammaExp else 1)⁻¹ * ↑D.q ^ (↑t.betaExp - if 1 = 2 then ↑t.gammaExp else 0) *
+      ↑D.r ^ ((if 2 = 1 then ↑t.betaExp else 0) - ↑t.gammaExp) =
+    ↑D.q ^ t.betaExp * (↑D.r)⁻¹ ^ t.gammaExp
+
+case «1»
+t : Axis
+D : PrimeWords
+⊢ (if 0 = 2 then
+      ↑D.p ^ t.betaExp * ↑D.q ^ ((if 1 = 2 then ↑t.betaExp else 0) - ↑t.gammaExp) *
+        ↑D.r ^ (↑t.betaExp - if 2 = 1 then ↑t.gammaExp else 0)
+    else
+      ↑D.q ^ ((if 1 = 2 then ↑t.betaExp else 0) - ↑t.gammaExp) *
+        ↑D.r ^ (↑t.betaExp - if 2 = 1 then ↑t.gammaExp else 0)) =
+    ↑D.r ^ t.betaExp * (↑D.q)⁻¹ ^ t.gammaExp
+
+case «2»
+t : Axis
+D : PrimeWords
+⊢ ↑D.p ^ (↑t.betaExp - if 0 = 2 then ↑t.gammaExp else 0) *
+      (if 1 = 2 then ↑D.q ^ t.gammaExp * ↑D.r ^ t.gammaExp else ↑D.r ^ t.gammaExp)⁻¹ =
+    ↑D.p ^ t.betaExp * (↑D.r)⁻¹ ^ t.gammaExp
+
+case «3»
+t : Axis
+D : PrimeWords
+⊢ (if 1 = 2 then ↑D.p ^ ((if 0 = 2 then ↑t.betaExp else 0) - ↑t.gammaExp) * ↑D.q ^ t.betaExp * ↑D.r ^ t.betaExp
+    else ↑D.p ^ ((if 0 = 2 then ↑t.betaExp else 0) - ↑t.gammaExp) * ↑D.r ^ t.betaExp) =
+    ↑D.r ^ t.betaExp * (↑D.p)⁻¹ ^ t.gammaExp
+
+case «4»
+t : Axis
+D : PrimeWords
+⊢ (2 = 1 → ↑D.q ^ t.gammaExp * ↑D.r ^ t.gammaExp = ↑D.q ^ t.gammaExp) ∨ D.p = 0 ∧ ¬t.betaExp = 0
+
+case «5»
+t : Axis
+D : PrimeWords
+⊢ (if 2 = 1 then (↑D.p)⁻¹ ^ t.gammaExp * ↑D.q ^ t.betaExp * ↑D.r ^ t.betaExp
+    else (↑D.p)⁻¹ ^ t.gammaExp * ↑D.q ^ t.betaExp) =
+    (↑D.p)⁻¹ ^ t.gammaExp * ↑D.q ^ t.betaExp
+'ThreePrimeResidual.CubedContent.Axis.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.AxisRow.excluded' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

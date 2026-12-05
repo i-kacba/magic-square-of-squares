@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.scaledLog_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.scaledLog_infinity_summand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.scaledLog_finite_global_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

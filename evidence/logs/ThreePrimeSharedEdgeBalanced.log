@@ -1,0 +1,5 @@
+'ThreePrimeResidual.SharedEdge.Balanced.grid_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.Balanced.square_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.Balanced.square_extreme_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

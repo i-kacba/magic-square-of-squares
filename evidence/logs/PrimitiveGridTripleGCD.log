@@ -1,0 +1,2 @@
+'ThreePrimeResidual.Physical.triple_gcd_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.primitive_grid_triple_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'GlobalQuartet.projected_edge_edge_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.projected_signed_edge_edge_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.word_rationalHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.grid_word_edge_edge_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.edge_edge_progression_not_in_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

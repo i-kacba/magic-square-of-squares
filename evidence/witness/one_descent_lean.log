@@ -1,0 +1,12 @@
+'MagicSquares.Witness.OneDescent.secant_plus_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.elliptic_minus_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.minus_pair_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.positive_rank_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.orbit_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.short_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.descent_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.torsion_reduction_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.two_isogeny_input' depends on axioms: [propext]
+'MagicSquares.Witness.OneDescent.slope_exclusion_of_plus_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

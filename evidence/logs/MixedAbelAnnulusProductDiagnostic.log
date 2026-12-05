@@ -1,0 +1,91 @@
+'MagicSquareCenter.MixedAbelAnnulusProduct.D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.finiteLog_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<stdin>:86:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<stdin>:173:130: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:185:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<stdin>:206:18: warning: This simp argument is unused:
+  show 0 ≤ -k by dsimp [d] at a; omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [down, up, PowerSeries.coeff_map, Polynomial.coeff_eq_zero_of_natDegree_lt b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:213:22: warning: This simp argument is unused:
+  show ¬0 ≤ -k by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [down, up, s, show 0 ≤ k + P.natDegree by omega, PowerSeries.coeff_map,
+    Polynomial.coeff_eq_zero_of_natDegree_lt b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:236:15: warning: This simp argument is unused:
+  p
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [up, PowerSeries.coeff_one, n, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:237:15: warning: This simp argument is unused:
+  p
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [up, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:237:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.prepared_inverse_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.prepared_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:274:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<stdin>:331:74: warning: This simp argument is unused:
+  nsmul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, map_pow, D.leibniz, D.leibniz_pow, C, smul_zero, mul_zero, zero_add, D_disk_integral,
+    smul_eq_mul] at J
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:334:23: warning: This simp argument is unused:
+  nsmul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MixedAbelPolar.diskDerivative.leibniz, MixedAbelPolar.diskDerivative.leibniz_pow, dc, smul_zero,
+    mul_zero, zero_add, MixedAbelPolar.diskDerivative_series, smul_eq_mul, map_mul, map_pow] at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.D_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:343:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.Rep.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.Rep.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.Rep.finiteLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:435:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+<stdin>:504:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.split_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.log_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:519:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.small_prepared_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.actual_finite_log' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'MagicSquareSupportTorus.distinct_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSupportTorus.normalized_rank_two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSupportTorus.rank_two_row_directions' depends on axioms: [propext, Classical.choice, Quot.sound]

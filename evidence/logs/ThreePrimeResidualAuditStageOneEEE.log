@@ -1,0 +1,49 @@
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:54:48: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:54:48: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:112:98: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:115:98: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:132:98: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:135:98: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:152:98: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:155:98: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:112:98: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:115:98: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:132:98: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:135:98: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:152:98: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:155:98: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:172:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneEEE.lean:175:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.AuditStageOne.eee_no_layout' depends on axioms: [propext, Classical.choice, Quot.sound]

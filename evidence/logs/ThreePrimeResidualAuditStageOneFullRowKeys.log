@@ -1,0 +1,4 @@
+'ThreePrimeResidual.Physical.full_row_counts' does not depend on any axioms
+'ThreePrimeResidual.Physical.full_row_overlap' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Physical.full_row_catalogue' does not depend on any axioms
+'ThreePrimeResidual.Physical.excluded_full_row_stage_one' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'MagicSquareCenter.PhaseRelations.physical_overlap_at_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.phase_relation_denominator_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.PhaseRelations.three_split_primes_denominator_gcd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

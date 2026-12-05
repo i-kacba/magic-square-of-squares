@@ -1,0 +1,6 @@
+'ThreePrimeResidual.RemainingFirst.EdgePlan.atLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.RemainingFirst.EdgePlan.atMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.RemainingFirst.opposite_from_first_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.RemainingFirst.opposite_from_first_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

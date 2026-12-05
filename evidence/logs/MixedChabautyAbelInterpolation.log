@@ -1,0 +1,9 @@
+lean/MagicSquareResearch/MixedChabautyAbelInterpolation.lean:13:0: warning: automatically included section variable(s) unused in theorem `MagicSquareCenter.MixedChabautyAbel.nodal_factorization`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'MagicSquareCenter.MixedChabautyAbel.nodal_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.sum_residues_eq_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.sum_velocities_eq_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

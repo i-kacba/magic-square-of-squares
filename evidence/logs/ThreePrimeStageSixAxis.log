@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/ThreePrimeStageSixAxis.lean:52:42: warning: Variable name `R` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _R
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ThreePrimeResidual.StageSix.sharp_axis' depends on axioms: [propext, Classical.choice, Quot.sound]

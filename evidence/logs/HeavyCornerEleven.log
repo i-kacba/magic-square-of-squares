@@ -1,0 +1,3 @@
+'HeavyCornerEleven.eleven_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.no_corner_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.no_doubled_corners' depends on axioms: [propext, Classical.choice, Quot.sound]

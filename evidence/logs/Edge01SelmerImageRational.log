@@ -1,0 +1,15 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.supportedEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.actual_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.coordinates_of_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.supported_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.fullTwo_rational_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

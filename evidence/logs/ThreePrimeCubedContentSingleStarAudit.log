@@ -1,0 +1,22 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+fc commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+'ThreePrimeResidual.CubedContent.SingleStar.simple_divides_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.square_remaining_with_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.square_free_simple_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarRemaining.lean:58:75: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.CubedContent.SingleStar.initial_structure_counts' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.remaining_exact' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.SingleStar.excluded_subset' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.SingleStar.remaining_structure_counts' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.square_remaining_after_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

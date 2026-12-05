@@ -1,0 +1,6 @@
+'MagicSquares.Witness.Rotation.gap_phase_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.gap_cube_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.gap_error_norm_not_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rotation.no_rational_unit_rotation_for_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

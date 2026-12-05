@@ -1,0 +1,11 @@
+'ThreePrimeResidual.EFEComposite.primitive_norm_of_composite_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFEComposite.candidate_of_composite_layout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFEComposite.phase_point_of_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.finite_roots_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEComposite.finite_all_roots_of_finite_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

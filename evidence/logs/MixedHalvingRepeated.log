@@ -1,0 +1,1 @@
+'MagicSquareCenter.MixedKummerHalving.repeated_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]

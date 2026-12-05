@@ -1,0 +1,4 @@
+A (1, 1, 1) invert_y True function (4393, Poly(712*x**5*y**2 + 712*x**5 + 704*x**4*y**3 - 720*x**4*y - 176*x**3*y**2 - 192*x**3 - 312*x**2*y + 4*x*y**2 + 428*x + 352*y**3 + 81*y, x, y, domain='ZZ'))
+A (1, 1, -1) invert_y True function (5025, Poly(712*x**5*y**2 + 712*x**5 - 832*x**4*y**3 + 592*x**4*y - 208*x**3*y**2 + 32*x**3 - 408*x**2*y + 60*x*y**2 - 844*x + 416*y**3 + 209*y, x, y, domain='ZZ'))
+C (-1, 1, 1) invert_y True function (136, Poly(2*x**5*y**2 - 4*x**5 - 5*x**4*y**3 + 8*x**4*y - 5*x**3*y**2 + 16*x**3 + 12*x**2*y - 9*x*y**2 + 52*x + 10*y**3 + 13*y, x, y, domain='ZZ'))
+C (-1, -1, -1) invert_y True function (32, Poly(2*x**5*y**2 + 4*x**5 + x**4*y**3 + x**3*y**2 + 5*x*y**2 + 8*x + 2*y**3 - 9*y, x, y, domain='ZZ'))

@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/ThreePrimeMagicNumbersQuotients.lean:71:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeMagicNumbersQuotients.lean:93:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.MagicNumbers.like_quotient_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.crossed_bracket_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.crossed_sextic_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.crossed_octic_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/Rank5544PlacesChart.lean:57:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareRank5544.Translated.chart_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.Translated.tangent_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.Translated.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.Translated.trivial_bad' depends on axioms: [propext, Classical.choice, Quot.sound]

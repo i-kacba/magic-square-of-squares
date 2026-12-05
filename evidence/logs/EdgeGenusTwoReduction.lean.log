@@ -1,0 +1,4 @@
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.square_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.finite_point_counts' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.extra_weierstrass_at_nineteen' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.torsion_arithmetic' does not depend on any axioms

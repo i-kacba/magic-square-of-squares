@@ -1,0 +1,2 @@
+'MagicSquareCenter.primitive_center_prime_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.primitive_center_edge_prime_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

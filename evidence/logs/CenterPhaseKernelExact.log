@@ -1,0 +1,2 @@
+'MagicSquareCenter.PhaseRelations.torsion_span_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.physical_word_kernel_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+be82ed8b03796d16f91074cefe1bd5616995d7c27252283a60405667f30228d1  OneInteriorPhase.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.OneInteriorPhase.rank_three_binary_part_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

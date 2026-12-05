@@ -1,0 +1,6 @@
+'MagicSquares.Witness.Elliptic.tangent_doubled_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.doubled_pair_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.board_seven_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.board_last_diagonal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.board_of_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.board_distinct_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.finite_log_derivative43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.logDerivative43_div_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

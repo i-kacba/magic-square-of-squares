@@ -1,0 +1,16 @@
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.residual_classes01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.dyadic_quadratic_evaluations' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.finite_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.all_local_spans' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.sUnit_normalizations' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.global_class_counts' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.rational_quadratic_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.rational_lower_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

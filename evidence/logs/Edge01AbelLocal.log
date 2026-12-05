@@ -1,0 +1,13 @@
+lean/MagicSquareResearch/Edge01AbelLocal.lean:73:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ordinary_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.chart_first_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.point_positive_sheet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ordinary_point_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

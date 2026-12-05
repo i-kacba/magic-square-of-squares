@@ -1,0 +1,12 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.triple_frustrated_with_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.shared_column_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.square_signature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.excluded_five_mod_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+'MagicSquareCenter.MixedPairHalf.balanced_layout_mixed_curve' depends on axioms: [propext, Classical.choice, Quot.sound]

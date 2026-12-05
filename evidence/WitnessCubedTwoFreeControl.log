@@ -1,0 +1,3 @@
+RECOVERY CONTROL (3, 4, 2, 0) (1, 1, -1, -1) (1, 1, 1, 1) (-642660000, 298322500, -32340000) ((7, 24), (1848, 10711)) (-7, -24) (-7, 24) (7, -24) (9765625, 390625, 19140625, 19140625, 9765625, 390625, 390625, 19140625, 9765625) (3125, 625, 4375, 4375, 3125, 625, 625, 4375, 3125)
+SINGLE-IDENTITY CONTROL ((1, 0), (0, 1), (-1, 1), (-1, -1)) (1, 1, -1, -1) (1, 1, 1, 1) {'first form identically zero': 1, 'forms with rational directions': 1, 'direction occurrences': 1, 'first free trivial norm': 1}
+DOUBLE-IDENTITY CONTROL ((1, 0), (1, 0), (1, 0), (1, 0)) (1, -1, -1, -1) (1, 1, 1, -1) {'first form identically zero': 1, 'both forms identically zero': 1, 'forced collisions in double identities': 1}

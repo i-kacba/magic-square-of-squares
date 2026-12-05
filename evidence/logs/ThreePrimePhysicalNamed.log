@@ -1,0 +1,1 @@
+'ThreePrimeResidual.Physical.intermediate_named' depends on axioms: [propext, Classical.choice, Quot.sound]

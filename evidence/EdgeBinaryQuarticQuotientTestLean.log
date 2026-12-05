@@ -1,0 +1,14 @@
+lean/MagicSquareResearch/EdgeBinaryQuarticQuotientTest.lean:121:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EdgeBinaryQuarticQuotientTest.lean:125:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.EdgeBinaryQuartic.norm_900_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.norm_1600_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.balanced_edge_nonaxial_quotients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.balanced_sum_phase_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

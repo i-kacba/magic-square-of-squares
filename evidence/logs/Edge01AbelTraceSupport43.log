@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.support_factor_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.supported_trace_annular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

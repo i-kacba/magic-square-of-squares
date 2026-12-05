@@ -1,0 +1,2 @@
+'MagicSquares.Witness.no_hourglass_at_1104569400928537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.not_admissible_at_1104569400928537' depends on axioms: [propext, Classical.choice, Quot.sound]

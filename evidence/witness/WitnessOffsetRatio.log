@@ -1,0 +1,9 @@
+'MagicSquares.Witness.OffsetRatio.paired_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.pair_is_parametrized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.required_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.same_two_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.recover_first_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.paired_values_iff_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.OffsetRatio.remaining_two_are_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

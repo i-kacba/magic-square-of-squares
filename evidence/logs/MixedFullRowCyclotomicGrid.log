@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedFullRow.grid_disjoint_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedFullRow.grid_positive_full_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

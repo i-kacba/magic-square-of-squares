@@ -1,0 +1,8 @@
+SOURCE Bremner opposite indices 1 7 root unit (24, 7, 25) hypotenuse factors [(5, 2)]
+SOURCE QuadraticMap opposite indices 2 6 root unit (63, 16, 65) hypotenuse factors [(5, 1), (13, 1)]
+SOURCE FiveRoot opposite indices 2 6 root unit (255, 32, 257) hypotenuse factors [(257, 1)]
+SOURCE CenterFirst opposite indices 3 5 root unit (148917667884, 125148787387, 194521697485) hypotenuse factors [(5, 1), (137, 1), (1901, 1), (149381, 1)]
+VALUATION 5 (1, 2) (-2, 1, 0, -1)
+VALUATION 13 (2, 3) (0, -1, 0, 0)
+VALUATION 257 (1, 16) (0, 0, -1, 0)
+VALUATION 149381 (34, 385) (0, 0, 0, -1)

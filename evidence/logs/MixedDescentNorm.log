@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedDescentValuations.divisor_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDescentValuations.closed_point_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

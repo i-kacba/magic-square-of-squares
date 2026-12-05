@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.replay_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.hilbert_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

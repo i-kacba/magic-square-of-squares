@@ -1,0 +1,8 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+245eabc81f790cc65acf3e1a3b05f945999ca15bacf63c62a31573b9ae68b903  lean/MagicSquareResearch/EFECoordinateAlgebra.lean
+'EFECoordinateAlgebra.fourth_mod_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFECoordinateAlgebra.prime_norm_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFECoordinateAlgebra.affine_axis_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFECoordinateAlgebra.axis_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFECoordinateAlgebra.norm_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

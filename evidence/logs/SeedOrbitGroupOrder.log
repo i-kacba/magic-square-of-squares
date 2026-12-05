@@ -1,0 +1,5 @@
+'MagicSquareCoupledAbscissa.SeedOrbit.nsmul_infinity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.seed_infinite_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.ladder_denominator_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

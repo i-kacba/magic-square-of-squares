@@ -1,0 +1,5 @@
+'MagicSquareCenter.MixedKummerDuplication.agrees_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerDuplication.bezout_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerDuplication.duplicationCertificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

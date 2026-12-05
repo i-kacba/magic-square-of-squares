@@ -1,0 +1,4 @@
+edge pair selections, center <= 1000000 {'primitive pairs': 1263492, 'fail': 626524, 'pass': 636968}
+after center support/depth, block balance and corner local squares at 2,3 and p|e [(False, 37), (True, 52)] first new rejection (87125, 2074287096, 6385912104, 17, 1, [11820865225, 3360666025, 9746578129, 5434953121])
+locally eligible passing inferred corner signs {'all outer': 8, 'all outer and diagonals': 0}
+number of square corners among eligible pairs [((False, 0), 626328), ((False, 1), 196), ((True, 0), 636744), ((True, 1), 224)]

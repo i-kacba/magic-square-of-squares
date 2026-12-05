@@ -1,0 +1,5 @@
+'MagicSquareCenter.SquarefreeDoublePair.physical_pair_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.physical_layout_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.residual_profile_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

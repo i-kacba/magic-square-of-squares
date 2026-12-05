@@ -1,0 +1,14 @@
+lean/MagicSquareResearch/ThreePrimeCubedContent.lean:66:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  normZ (block ?m.76 (2 * exponents 0) (I j 0))
+in the target expression
+  normZ (block D.a 6 (I j 0)) * normZ (block D.b 2 (I j 1)) * normZ (block D.c 2 (I j 2)) =
+    ↑D.p ^ 6 * ↑D.q ^ 2 * ↑D.r ^ 2
+
+D : PrimeWords
+I : Indices
+range : InRange I
+j : Fin 4
+⊢ normZ (block D.a 6 (I j 0)) * normZ (block D.b 2 (I j 1)) * normZ (block D.c 2 (I j 2)) =
+    ↑D.p ^ 6 * ↑D.q ^ 2 * ↑D.r ^ 2
+'ThreePrimeResidual.CubedContent.exponent_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.single_interior' depends on axioms: [propext, Classical.choice, Quot.sound]

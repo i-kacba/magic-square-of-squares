@@ -1,0 +1,2 @@
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.single_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.has_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]

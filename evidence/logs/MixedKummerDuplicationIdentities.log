@@ -1,0 +1,15 @@
+lean/MagicSquareResearch/MixedKummerDuplicationIdentities.lean:18:34: warning: This simp argument is unused:
+  rawL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [delta1, fourth, rawT, norm2, quot0, quot1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/MixedKummerDuplicationIdentities.lean:18:39: warning: This simp argument is unused:
+  norm2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [delta1, fourth, rawT, rawL, quot0, quot1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquareCenter.MixedKummerDuplication.input_values' depends on axioms: [propext, Classical.choice, Quot.sound]

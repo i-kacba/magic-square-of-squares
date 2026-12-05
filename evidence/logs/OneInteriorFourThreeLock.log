@@ -1,0 +1,7 @@
+abce0d7efdeb0a65fb4621cadb916139e34c251e55ed27e40aa8274c3f9ed595  OneInteriorFourThreeLock.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.OneInteriorFourThree.exact_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OneInteriorFourThree.integer_factor_of_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

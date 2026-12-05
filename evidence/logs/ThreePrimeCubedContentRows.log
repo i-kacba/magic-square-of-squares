@@ -1,0 +1,3 @@
+'ThreePrimeResidual.CubedContent.direct_rows_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.direct_square_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.control_0010_0001_0100' depends on axioms: [propext, Classical.choice, Quot.sound]

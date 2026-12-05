@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+b42f9b610096be239458420eea8a85c6f8d108c3b3f62da6395b0be31d6f1e92  AxisRankPhysicalSecant.lean
+275d1df4efb0d08694429f2f79a087d42465b4d896d398ba144e6d6b58372be9  AxisRankPhysicalSecantReduction.lean
+'MagicSquareAxisRankPhysicalSecant.physical_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.parameter_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.orient_ordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.oriented_ordinate_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.secant_denominator_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.first_digit_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.normalized_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.physical_opposite_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.secant_represents_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.secant_reduces_to_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

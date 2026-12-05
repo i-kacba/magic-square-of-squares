@@ -1,0 +1,2 @@
+'MagicSquareRank5544.bremner_corner_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.grid_excludes_bremner_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

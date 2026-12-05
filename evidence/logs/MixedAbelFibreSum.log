@@ -1,0 +1,5 @@
+lean/MagicSquareResearch/MixedAbelFibreSum.lean:47:4: warning: Try `simp at H` instead of `simpa using H`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'MagicSquareCenter.MixedAbelFibreSum.six_trace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelFibreSum.six_fibre_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

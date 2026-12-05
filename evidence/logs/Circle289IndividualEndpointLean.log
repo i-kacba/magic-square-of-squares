@@ -1,0 +1,6 @@
+'_private.Circle289IndividualEndpoint.0.MagicSquareCircle289Individual.quartic_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCircle289Individual.axes_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.individual_locus_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.full_lifts_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

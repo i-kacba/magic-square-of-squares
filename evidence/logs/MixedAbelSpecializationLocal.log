@@ -1,0 +1,12 @@
+'MagicSquareCenter.MixedAbelSpecialization.constant_reduction_of_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.genericLocalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.normalize_generic_element' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.normalize_function' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+'MagicSquareCenter.CubeCore.board_height_of_two_core_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'MagicSquareCenter.primitive_of_five_factors_three_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.primitive_three_prime_powers_of_total_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

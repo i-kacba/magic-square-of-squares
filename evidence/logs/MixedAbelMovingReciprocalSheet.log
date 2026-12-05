@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_sheet_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.moving_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]

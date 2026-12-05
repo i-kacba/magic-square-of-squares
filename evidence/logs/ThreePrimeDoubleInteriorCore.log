@@ -1,0 +1,3 @@
+'ThreePrimeResidual.DoubleInterior.pair_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.DoubleInterior.branch_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.DoubleInterior.corner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

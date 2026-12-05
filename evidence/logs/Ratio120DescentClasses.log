@@ -1,0 +1,2 @@
+'MagicSquares.Witness.OffsetRatio.Fixed120.base_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.Fixed120.dual_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+'MagicSquareCenter.PhaseRelations.rank_four_of_disk_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.PhaseRelations.independent_phases_of_disk_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.PhaseRelations.rank_three_implies_mixed_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.PhaseRelations.squarefree_relation_implies_mixed_point_of_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

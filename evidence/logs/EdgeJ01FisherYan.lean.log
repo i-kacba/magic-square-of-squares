@@ -1,0 +1,18 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.sextic_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.sextic_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.derivative_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.sum_orientation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.oriented_pencils' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.anchor_in_Fisher_Yan_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

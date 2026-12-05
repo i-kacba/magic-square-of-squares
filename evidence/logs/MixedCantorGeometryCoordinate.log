@@ -1,0 +1,6 @@
+d55164a3a47af4d9f52e07e7f12b835f253bfa52c7bbb3c2e3c313fa2dfdd375  MixedCantorGeometryCoordinate.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedCantorGeometry.quotient_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorGeometry.conjugation_mumford' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorGeometry.quotient_mumford' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,149 @@
+'ThreePrimeResidual.CubedContent.Coupled.signed_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.all_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.pair_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:37:4: error: 'change' tactic failed, pattern
+  activeGen D b * star (activeGen D b) = ?m.64
+is not definitionally equal to target
+  block (activeGen D b) 2 1 = ↑(activePrime D b)
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:63:63: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:66:35: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:63:63: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:66:35: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:74:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:76:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:99:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  star (?x ^ ?n)
+in the target expression
+  PM (↑b * (f (V ^ 2) * f B ^ 2)) (↑a * (f (star V ^ 2) * f B ^ 2))
+
+s : ℕ
+f : G →+* ZMod (s ^ 2)
+B V : G
+U : IsUnit (f B)
+Z : f (star B) ^ 2 = 0
+a b : ℤ
+H : PM (↑b * ↑(offset (B * V))) (↑a * ↑(offset (B * star V)))
+F : ∀ (z : G), diff f (B * z) = f (z ^ 2) * f B ^ 2
+K : PM (↑b * (f (V ^ 2) * f B ^ 2)) (↑a * (f (star V ^ 2) * f B ^ 2))
+⊢ PM (↑b * f (V ^ 2)) (↑a * f (star (V ^ 2)))
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:111:60: error: unexpected token ')'; expected term
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:170:59: error: Type mismatch
+  D.hr
+has type
+  Nat.Prime D.r
+but is expected to have type
+  Nat.Prime s
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:170:59: error: Type mismatch
+  D.hr
+has type
+  Nat.Prime D.r
+but is expected to have type
+  Nat.Prime s
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:171:59: error: Type mismatch
+  D.hr
+has type
+  Nat.Prime D.r
+but is expected to have type
+  Nat.Prime t
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:171:59: error: Type mismatch
+  D.hr
+has type
+  Nat.Prime D.r
+but is expected to have type
+  Nat.Prime t
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:172:57: error: Type mismatch
+  PrimeWords.ro D
+has type
+  D.r % 2 = 1
+but is expected to have type
+  s % 2 = 1
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:172:57: error: Type mismatch
+  PrimeWords.ro D
+has type
+  D.r % 2 = 1
+but is expected to have type
+  s % 2 = 1
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:154:44: error: unsolved goals
+case this
+P : PairSpec
+D : PrimeWords
+I : Indices
+range : InRange I
+σ : Fin 4 → Bool
+L : Both (signedOffsets (words D I) σ)
+mid : I P.m (activeRow P.atR) = 1
+ih : P.i ≠ P.m
+jh : P.j ≠ P.m
+ai : P.orientedIndices I P.i (activeRow P.atR) = 2
+aj : P.orientedIndices I P.j (activeRow P.atR) = 2
+eu : P.u = delta (P.orientedIndices I P.i 0) (P.orientedIndices I P.j 0)
+ev : P.v = delta (P.orientedIndices I P.i (otherRow P.atR)) (P.orientedIndices I P.j (otherRow P.atR))
+npos : 0 < P.u + P.v
+b : Bool := P.atR
+s : ℕ := activePrime D b
+t : ℕ := otherPrime D b
+Q : G := activeGen D b
+R : G := otherGen D b
+J : Indices := P.orientedIndices I
+x : ℕ := J P.i 0
+y : ℕ := J P.j 0
+z : ℕ := J P.i (otherRow b)
+w : ℕ := J P.j (otherRow b)
+U : G := pickSide D.a x y
+V : G := pickSide R z w
+T : G := U ^ P.u * V ^ P.v
+B : G := Q ^ 2 * (commonBlock D.a 6 x y * commonBlock R 2 z w)
+ss : Nat.Prime s
+tt : Nat.Prime t
+so : s % 2 = 1
+⊢ ?m.324
+
+P : PairSpec
+D : PrimeWords
+I : Indices
+range : InRange I
+σ : Fin 4 → Bool
+L : Both (signedOffsets (words D I) σ)
+mid : I P.m (activeRow P.atR) = 1
+ih : P.i ≠ P.m
+jh : P.j ≠ P.m
+ai : P.orientedIndices I P.i (activeRow P.atR) = 2
+aj : P.orientedIndices I P.j (activeRow P.atR) = 2
+eu : P.u = delta (P.orientedIndices I P.i 0) (P.orientedIndices I P.j 0)
+ev : P.v = delta (P.orientedIndices I P.i (otherRow P.atR)) (P.orientedIndices I P.j (otherRow P.atR))
+npos : 0 < P.u + P.v
+b : Bool := P.atR
+s : ℕ := activePrime D b
+t : ℕ := otherPrime D b
+Q : G := activeGen D b
+R : G := otherGen D b
+J : Indices := P.orientedIndices I
+x : ℕ := J P.i 0
+y : ℕ := J P.j 0
+z : ℕ := J P.i (otherRow b)
+w : ℕ := J P.j (otherRow b)
+U : G := pickSide D.a x y
+V : G := pickSide R z w
+T : G := U ^ P.u * V ^ P.v
+B : G := Q ^ 2 * (commonBlock D.a 6 x y * commonBlock R 2 z w)
+ss : Nat.Prime s
+tt : Nat.Prime t
+so : s % 2 = 1
+this : ?m.324
+⊢ let N := ↑D.p ^ P.u * ↑(otherPrime D P.atR) ^ P.v;
+  if skew P.m P.i P.j = true then 6 * ↑(activePrime D P.atR) ^ 2 < N ^ 2 else ↑(activePrime D P.atR) ^ 4 < 2 * N
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:173:7: error: unexpected token 'to'; expected command
+'ThreePrimeResidual.CubedContent.Coupled.simple_star_dvd' depends on axioms: [propext, sorryAx, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.PairSpec.height' depends on axioms: [propext, sorryAx]

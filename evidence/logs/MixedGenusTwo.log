@@ -1,0 +1,6 @@
+1c25167ce3156b3989ff8919945680f1d5cd6aa40e14b1f52f7de1f564feb727  MixedGenusTwo.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedGenusTwo.models_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedGenusTwo.zero_or_infinity_mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedGenusTwo.excluded_of_disk_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]

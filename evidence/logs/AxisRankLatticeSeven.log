@@ -1,0 +1,5 @@
+'MagicSquareAxisRankLattice.Seven.short_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankLattice.Seven.progression_of_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankLattice.Seven.no_short_rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankLattice.Seven.hexagonal_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankLattice.Seven.equality_example' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,35 @@
+6b7dcde2c51e62dae8caabcdbcdb03188e6cf93dd2b997d72fee38f315f18764  EFEFullPrimeFactors.py
+2b91fed8efdc8210e32b377d0a85652d5095efb24facc2cef7088a3646c8b5af  EFECoordinateGenus.py
+A all eight exact skew identifications and sign changes verified
+C all eight exact skew identifications and sign changes verified
+A (1, 1, 1) scalar -1 bidegree (4, 3) discriminant degree 15 degree deficit 1 gcd derivative degree 0
+D= -w*(4*w**14 + 20*w**13 - 24*w**12 + 95*w**11 - 124*w**10 + 218*w**9 - 224*w**8 + 313*w**7 - 224*w**6 + 218*w**5 - 124*w**4 + 95*w**3 - 24*w**2 + 20*w + 4)
+primes certifying squarefree D: [11, 13, 17, 19, 23, 29, 31, 37, 41]
+fibers w=0 / infinity: -u**2 / u
+H coefficient list asc: [4, 20, -24, 95, -124, 218, -224, 313, -224, 218, -124, 95, -24, 20, 4]
+Bezout U coeff asc: [3, -5, -4, -5, 2, -1, 5, -2, 5, 5, 2, -4, -1]
+Bezout V coeff asc: [0, -2, -2, -2, -3, 4, 3, 4, 3, 3, -1, 0, -3, 4]
+A (1, 1, -1) scalar 1 bidegree (4, 4) discriminant degree 23 degree deficit 1 gcd derivative degree 0
+D= -w*(4*w**22 + 12*w**21 - 476*w**20 + 499*w**19 + 1230*w**18 - 3183*w**17 + 234*w**16 + 11163*w**15 - 3220*w**14 - 24406*w**13 + 2228*w**12 + 31938*w**11 + 2228*w**10 - 24406*w**9 - 3220*w**8 + 11163*w**7 + 234*w**6 - 3183*w**5 + 1230*w**4 + 499*w**3 - 476*w**2 + 12*w + 4)
+primes certifying squarefree D: [5, 11, 13, 17, 19, 23, 29, 31, 37, 41]
+fibers w=0 / infinity: u**2*(u - 1) / u*(u - 1)
+reciprocal boundary node tangent cone: y*(x - y)
+A (1, -1, -1) scalar 1 bidegree (4, 4) discriminant degree 23 degree deficit 1 gcd derivative degree 0
+D= -w*(4*w**22 + 12*w**21 - 476*w**20 + 499*w**19 + 1230*w**18 - 3183*w**17 + 234*w**16 + 11163*w**15 - 3220*w**14 - 24406*w**13 + 2228*w**12 + 31938*w**11 + 2228*w**10 - 24406*w**9 - 3220*w**8 + 11163*w**7 + 234*w**6 - 3183*w**5 + 1230*w**4 + 499*w**3 - 476*w**2 + 12*w + 4)
+primes certifying squarefree D: [5, 11, 13, 17, 19, 23, 29, 31, 37, 41]
+fibers w=0 / infinity: -u**2*(u + 1) / u*(u + 1)
+reciprocal boundary node tangent cone: -y*(x + y)
+C (-1, 1, 1) scalar 1 bidegree (4, 4) discriminant degree 23 degree deficit 1 gcd derivative degree 0
+D= w*(8*w**22 - 39*w**21 - 466*w**20 - 337*w**19 + 2604*w**18 + 3021*w**17 - 6948*w**16 - 11163*w**15 + 9922*w**14 + 24595*w**13 - 5120*w**12 - 32262*w**11 - 5120*w**10 + 24595*w**9 + 9922*w**8 - 11163*w**7 - 6948*w**6 + 3021*w**5 + 2604*w**4 - 337*w**3 - 466*w**2 - 39*w + 8)
+primes certifying squarefree D: [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41]
+fibers w=0 / infinity: -u**2*(u - 1) / -u*(u - 1)
+reciprocal boundary node tangent cone: -y*(x - y)
+C (-1, -1, 1) scalar 1 bidegree (4, 4) discriminant degree 23 degree deficit 1 gcd derivative degree 0
+D= w*(8*w**22 - 39*w**21 - 466*w**20 - 337*w**19 + 2604*w**18 + 3021*w**17 - 6948*w**16 - 11163*w**15 + 9922*w**14 + 24595*w**13 - 5120*w**12 - 32262*w**11 - 5120*w**10 + 24595*w**9 + 9922*w**8 - 11163*w**7 - 6948*w**6 + 3021*w**5 + 2604*w**4 - 337*w**3 - 466*w**2 - 39*w + 8)
+primes certifying squarefree D: [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41]
+fibers w=0 / infinity: u**2*(u + 1) / -u*(u + 1)
+reciprocal boundary node tangent cone: y*(x + y)
+C (-1, -1, -1) scalar 1 bidegree (4, 3) discriminant degree 15 degree deficit 1 gcd derivative degree 0
+D= -w*(8*w**14 + 23*w**13 + 12*w**12 + 122*w**11 - 86*w**10 + 353*w**9 - 262*w**8 + 535*w**7 - 262*w**6 + 353*w**5 - 86*w**4 + 122*w**3 + 12*w**2 + 23*w + 8)
+primes certifying squarefree D: [13, 17, 19, 23, 29, 31, 37, 41]
+fibers w=0 / infinity: -u**2 / u

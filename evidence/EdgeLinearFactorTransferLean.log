@@ -1,0 +1,7 @@
+'MagicSquareCenter.EdgeBinaryQuartic.signed_linear_factor_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.linear_factor_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.rational_dvd_linear_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

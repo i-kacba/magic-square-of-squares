@@ -1,0 +1,21 @@
+lean/MagicSquareResearch/ThreePrimeBinaryEdgePhase.lean:34:70: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeBinaryEdgePhase.lean:39:53: warning: Unused tactic linter: `push_cast at E F` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeBinaryEdgePhase.lean:61:12: warning: This simp argument is unused:
+  Complex.div_ofReal_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeBinaryEdgePhase.lean:61:34: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.div_ofReal_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.Physical.Binary.edge_phase_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

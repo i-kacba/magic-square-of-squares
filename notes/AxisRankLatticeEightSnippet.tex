@@ -1,0 +1,120 @@
+\begin{corollary}\label{cor:nineteen-eight}
+On the axis of Theorem~\ref{thm:nineteen}, suppose \(19\nmid D\) and
+either \(9\mid S\) or \(32\mid S\). Then the three points are independent
+if \(2e^2\le K_n^8\). It also suffices that the largest reduced square on
+each of the three lines is at most \(K_n^8\).
+\end{corollary}
+\begin{proof}
+Both height tests give \(Q(v_i)<8L\) on the three half-points. Orient
+them at 19 as in Theorem~\ref{thm:nineteen}. A dependent pair would
+have distinct absolute indices one and two on a primitive line,
+contrary to their common reduction of order five. In rank two let
+\(c=(c_-,c_0,c_+)\) be a primitive relation and \(C=\sum_i c_i\).
+Its coefficients are nonzero and \(10\mid C\).
+
+Scale \(L\) to one. In a reduced lattice basis the form is
+\(Ax^2+Bxy+Ey^2\), with \(E\ge A\ge1\) and \(0\le B\le A\).
+Every marked vector has \(x^2-|xy|+y^2\le7\). The absolute coordinates
+are at most three, and a coordinate of magnitude three requires the
+other to have magnitude one or two. When \(xy\ge0\), the absolute
+coordinates sum to at most three, and an axis coordinate has magnitude
+at most two. Thus each pair determinant has magnitude at most eight.
+For two opposite-sign coordinate pairs, orient the first coordinates
+positive, so the determinant is the difference of products in \([1,9]\).
+If one pair has \(xy\ge0\), the bound is nine, with equality requiring
+both coordinates of the other pair to have magnitude three.
+Taking the primitive signed minors now gives \(|c_i|\le8\).
+If \(C=0\), the first secant digits at 19 force \(19\mid c_+-c_-\),
+hence \(c_+=c_-\) and the excluded signed group progression.
+Otherwise \(C=\pm10\) or \(\pm20\).
+
+If a coefficient has magnitude five, make it \(+5\) and call the
+opposite vectors \(V,W\). They agree modulo five since their
+coefficients are units and sum to zero modulo five. The vector
+\(z=(V-W)/5\) is primitive since \(Q(z)<32/25\). In a basis extending
+\(z\), the common second coordinate of \(V,W\) has magnitude one by
+the determinant bound. Make it positive and reduce the cross term
+to \(|B|\le A\). Write \(V=(j+5,1)\), \(W=(j,1)\). Completing the
+square gives \(|j+B/(2A)|,|j+5+B/(2A)|<\sqrt{29/4}\), using
+\(A,E\ge1\). Hence \(j=-3\) or \(-2\). Exchanging the pair and
+negating \(z\) if needed gives \(V=(2,1)\), \(W=(-3,1)\), so
+\(Q(W)<8\) forces \(B>0\). The relation
+\(5U+aV+(C-5-a)W=0\) gives
+\(U=(3(C/5-1)-a,1-C/5)\).
+For \(C=10\) the first coordinate of \(-U\) lies in \([-3,2]\),
+giving \(a=1,2,3,4\) after excluding zero coefficients. For \(C=-10\)
+or \(20\), use the sign of \(U\) with second coordinate three for the norm
+check. Its first coordinate is \(-1\) or \(-2\), since \(Q(x,3)\ge9\) for
+\(x\ge0\) or \(x\le-3\). For \(C=-20\), second coordinate five is
+impossible since \(Q(x,5)\ge25(E-B^2/(4A))>17\).
+Thus the magnitude patterns containing five are
+\((5,4,1),(5,3,2),(5,7,8)\).
+
+Without five, a positive sum 20 forces all coefficients even or two
+coefficients divisible by seven. The first contradicts primitivity.
+In the second, the remaining vector lies in seven times the lattice.
+For sum 10, magnitude eight leaves \((8,1,1)\) or \((8,3,-1)\)
+after excluding all-even triples. The first violates the triangle
+inequality. Magnitude seven with no eight leaves \((7,1,2)\) or
+\((7,-1,4)\), after excluding pairs of coefficients divisible by
+three or seven. With all magnitudes at most six, exactly two
+coefficients are odd and their magnitudes are at most three.
+The only sums of 10 are \((4,3,3)\) and \((6,3,1)\).
+Two coefficients divisible by three would force the remaining
+vector into three times the lattice, which has minimum norm nine.
+
+At each prime \(p\), choose the matching ordinate signs afresh and
+write \(C_p,\Delta_p,U_p\) for the signed coefficient sum, endpoint
+difference and endpoint sum. At three, the smooth cusp parameter
+satisfies \(t_i/t_0\equiv(1+iS/m)^{-1/2}\pmod 9\), giving
+\(C_3-\Delta_3 S/(2m)\equiv0\pmod9\).
+For magnitude patterns \((7,1,2),(7,1,4),(5,7,8)\), the only
+signed sums divisible by three, up to overall sign, come from
+\((7,1,-2),(7,1,4),(5,-7,8)\). All their coefficients agree modulo
+three and the sums have valuation one, which contradicts the
+congruence in every ordering. For \((8,3,1)\) every signed sum
+divisible by three has valuation one. For \((5,3,2)\) the possibilities
+are \(0,\pm6\). In the zero-sum case the endpoint difference is a
+unit, contrary to the secant divisibility \(3^{v_3(S)}\mid\Delta_3\).
+Thus both patterns require \(v_3(S)=1\).
+
+For \((5,4,1)\), the only sum divisible by three comes from
+\((5,-4,-1)\), up to overall sign and ordering. The sum is zero
+and \(U_3\) is a unit. Put \(\tau=S/m\), \(r=D^2/m^2\) and
+\(\alpha=(3-r)/(1-r)\). The logarithm of \(P(m(1+\tau))-P_0\), with the ordinate on the
+matching branch and normalization \(2y_0/m\), has derivative
+\[
+ \left(1+\alpha\tau+\frac{3\tau^2}{1-r}
+                       +\frac{\tau^3}{1-r}\right)^{-1/2}
+\]
+by the invariant differential. Its odd and even parts have leading
+terms \(\tau\) and \(-\alpha\tau^2/4\). Since \(v_3(\alpha)=1\) and
+degree \(j\) in the integrated series has valuation at least
+\(jv_3(S)-v_3(j)\), the odd and even parts have valuations
+\(v_3(S)\) and \(1+2v_3(S)\). Cancellation gives
+\(v_3(\Delta_3)=1+v_3(S)\). Among \(3,6,9\), the possible magnitudes
+of the endpoint difference, only 9 works. Thus \(v_3(S)=1\) and
+the midpoint coefficient has magnitude one.
+
+At two put \(k=S/(8m)\), \(h=v_2(k)\). The dyadic logarithm gives
+\[
+ 0=C_2-4\Delta_2 k+24U_2k^2-160\Delta_2 k^3
+                          +1120U_2k^4+128kJ(k)
+\]
+with \(J\) integral. If \(\Delta_2\) is odd, the nonconstant part
+has valuation \(2+h\). For \((8,3,1)\), the admissible sums
+modulo four are 4 and 12 up to sign, so reduction modulo eight
+forces \(\Delta_2\) and \(k\) odd. For \((5,4,1)\), the midpoint
+has magnitude one and \(\Delta_2\) is odd. With the coefficient
+four positive, the admissible sums are 0 and 8, forcing \(h=1\).
+For \((5,3,2)\), with two positive the admissible sums are 0 and 4.
+If two is at an endpoint, \(\Delta_2\) is odd and \(h=0\).
+If two is the midpoint, the signed endpoints are \(5,-3\) for
+sum four or \(-5,3\) for sum zero, up to exchange. Then
+\(|\Delta_2|=8\) and \(|U_2|=2\), so the sum must be zero.
+The linear and quadratic valuations \(5+h\) and \(4+2h\) must
+coincide, as all later terms have higher valuations. Thus \(h=1\).
+
+All remaining cases have \(v_3(S)=1\) and \(v_2(S)\in\{3,4\}\),
+contradicting the stated divisibility hypothesis.
+\end{proof}

@@ -1,0 +1,9 @@
+'MagicSquares.Witness.SphereRows.bremner_only_middle_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.SphereRows.bremner_no_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SphereRows.conic_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SphereRows.conic_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SphereRows.pole_left_requires_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SphereRows.bremner_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SphereRows.bremner_no_left_at_pole' depends on axioms: [propext, Classical.choice, Quot.sound]

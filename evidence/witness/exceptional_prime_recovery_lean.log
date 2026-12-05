@@ -1,0 +1,4 @@
+'ThreePrimeResidual.FullPrime.Exceptional.edge_relation' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.FullPrime.Exceptional.corner_relation' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.FullPrime.Exceptional.midpoint_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.FullPrime.Exceptional.no_corner_layout' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'GlobalQuartet.curve_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.quartic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

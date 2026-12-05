@@ -1,0 +1,3 @@
+'GlobalQuartet.full_grid_signed_edge_edge_corner_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.grid_rationalHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.grid_signed_edge_edge_corner_product' depends on axioms: [propext, Classical.choice, Quot.sound]

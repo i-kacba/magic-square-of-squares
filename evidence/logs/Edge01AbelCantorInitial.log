@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/Edge01AbelCantorInitial.lean:43:38: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_zero, map_neg, map_one, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

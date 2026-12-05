@@ -1,0 +1,8 @@
+'MagicSquareCenter.MixedAbelKernel.linearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.abel_coordinates_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.mumfordAbelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.mumford_abel_at_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

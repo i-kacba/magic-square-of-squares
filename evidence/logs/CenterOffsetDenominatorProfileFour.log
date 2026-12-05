@@ -1,0 +1,7 @@
+'MagicSquareCenter.OffsetDenominator.Profile.four_prime_fixed_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.OffsetDenominator.Profile.pqrs_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetDenominator.Profile.edge_group_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

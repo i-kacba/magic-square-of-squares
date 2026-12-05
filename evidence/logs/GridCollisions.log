@@ -1,0 +1,5 @@
+'MagicSquareCollisions.official_iff_four_corner_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCollisions.offset_double_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCollisions.symmetric_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCollisions.distinct_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCollisions.official_iff_nonzero_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]

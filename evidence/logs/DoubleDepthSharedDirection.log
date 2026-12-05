@@ -1,0 +1,15 @@
+'MagicSquareCenter.DoubleDepthCorners.six_factors_in_primitive_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.finite_order_requires_six_split_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.shared_direction_isolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.no_triple_light_at_double_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.triple_light_requires_six_split_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'GlobalQuartet.gaussPhase_eq_normalized_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.pure_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.integer_phase_projects' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.annRes_inverse_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.annRes_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.branch_abscissa_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

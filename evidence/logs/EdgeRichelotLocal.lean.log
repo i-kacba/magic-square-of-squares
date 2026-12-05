@@ -1,0 +1,8 @@
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.local_spans' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.sUnit_normalizations' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.global_class_codes' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.local_index_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.dyadic_root_arithmetic' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeRichelot.rank_eq_three' depends on axioms: [propext, Classical.choice, Quot.sound]

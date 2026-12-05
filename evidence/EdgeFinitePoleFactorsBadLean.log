@@ -1,0 +1,4 @@
+'MagicSquares.Witness.EdgeSieve.finite_pole_5_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_7_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_11_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_17_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]

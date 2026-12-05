@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFERungeBD.no_physical_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERungeBD.no_layout' depends on axioms: [propext, Classical.choice, Quot.sound]

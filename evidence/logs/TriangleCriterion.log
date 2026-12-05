@@ -1,0 +1,4 @@
+'MagicSquareTriangleCriterion.product_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareTriangleCriterion.official_iff_filtered_triangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

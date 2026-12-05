@@ -1,0 +1,21 @@
+lean/MagicSquareResearch/EdgeFiniteIntegralModel.lean:81:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EdgeFiniteIntegralModel.lean:86:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EdgeFiniteIntegralModel.lean:91:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EdgeFiniteIntegralModel.lean:95:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquares.Witness.EdgeSieve.FinitePole.Coordinates.sums_differences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.FinitePole.Coordinates.integral_tests_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.FinitePole.Coordinates.tests_iff_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

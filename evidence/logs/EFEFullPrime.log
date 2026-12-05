@@ -1,0 +1,3 @@
+'ThreePrimeResidual.EFEFullPrime.exact_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEFullPrime.candidate_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEFullPrime.candidate_of_layout' depends on axioms: [propext, Classical.choice, Quot.sound]

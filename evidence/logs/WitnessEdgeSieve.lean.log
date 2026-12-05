@@ -1,0 +1,1 @@
+'MagicSquares.Witness.EdgeSieve.integral_sieve_model' depends on axioms: [propext, Classical.choice, Quot.sound]

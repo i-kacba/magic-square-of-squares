@@ -1,0 +1,2 @@
+'MagicSquareRank5544.conic_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.hilbert_even_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

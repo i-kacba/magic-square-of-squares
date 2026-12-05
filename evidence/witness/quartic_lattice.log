@@ -1,0 +1,6 @@
+P=(Fraction(1225, 1), Fraction(45325, 1)) Q1=(Fraction(441, 1), Fraction(12789, 1)) E210_images=((Fraction(1369, 4), Fraction(39997, 8)), (Fraction(841, 4), Fraction(1189, 8)))
+X(P+Q1)=225/4 X(2P)=1168561/5476 X(2Q1)=1681/3364
+FIBER 12/35 tested=124 counts={(False, False, False): 124, 'pass_Q2': 32, 'pass_all_Qp': 0, 'even_sum_obstruction': 62, 'inside_catalogue': 4} local_controls=[]
+BEST ((0, 9, -119), 5, 2, Fraction(100361621192429671, 191820781318249729), Fraction(352535925293046195999989609840888435, 441542545746525410891035056102881292), 565014511607044243229927855570207317, (False, False, False), (2, 3, 5, 11, 13, 17, 19, 23, 31))
+FIBER 20/21 tested=124 counts={(False, False, False): 124, 'pass_Q2': 32, 'pass_all_Qp': 0, 'even_sum_obstruction': 62, 'inside_catalogue': 4} local_controls=[]
+BEST ((0, 9, -114), 2, 5, Fraction(3612204939733321, 25583021153385809), Fraction(274008515059309909151334551469861, 13089819426691715380503688051689620), 13092687015648118531621559939606189, (False, False, False), (2, 3, 5, 7, 11, 13, 17, 19, 23))

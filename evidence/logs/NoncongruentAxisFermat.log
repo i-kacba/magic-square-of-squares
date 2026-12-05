@@ -1,0 +1,5 @@
+'MagicSquareNoncongruentAxis.one_not_congruent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareNoncongruentAxis.no_square_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareNoncongruentAxis.fourth_power_difference_not_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

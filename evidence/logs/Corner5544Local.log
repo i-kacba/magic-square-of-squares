@@ -1,0 +1,362 @@
+E classes 256 survivors [1, 2, 77, 85, 154, 170, 6545, 9997, 13090, 19994, 769769, 849745, 1539538, 1699490, 65430365, 130860730]
+ survivor 1 local {2: ('yes', 1, 126336871818126592028656250, 0), 5: ('yes', 1, 1, 0), 7: ('yes', 1, 1, 0), 11: ('yes', 1, 1, 1), 13: ('yes', 1, 1, 1), 17: ('yes', 1, 1, 0), 41: ('yes', 1, 1, 2), 61: ('yes', 1, 1, 0), 73: ('yes', 1, 1, 0), 113: ('yes', 1, 1, 0), 769: ('yes', 1, 1, 4)}
+ survivor 2 local {2: ('yes', 2, 2, 2), 5: ('yes', 1, 2, 2), 7: ('yes', 1, 2, 0), 11: ('yes', 1, 2, 0), 13: ('yes', 1, 2, 3), 17: ('yes', 1, 2, 0), 41: ('yes', 1, 2, 3), 61: ('yes', 1, 2, 31), 73: ('yes', 1, 2, 0), 113: ('yes', 1, 2, 0), 769: ('yes', 1, 2, 1)}
+ survivor 77 local {2: ('yes', 2, 1640738595040605091281250, 2), 5: ('yes', 1, 77, 2), 7: ('yes', 1, 77, 1), 11: ('yes', 1, 77, 5), 13: ('yes', 1, 77, 1), 17: ('yes', 1, 77, 0), 41: ('yes', 1, 77, 5), 61: ('yes', 1, 77, 0), 73: ('yes', 1, 77, 0), 113: ('yes', 1, 77, 0), 769: ('yes', 1, 77, 4)}
+ survivor 85 local {2: ('yes', 2, 1486316139036783435631250, 2), 5: ('yes', 1, 85, 1), 7: ('yes', 1, 85, 0), 11: ('yes', 1, 85, 0), 13: ('yes', 1, 85, 3), 17: ('yes', 1, 85, 1), 41: ('yes', 1, 85, 0), 61: ('yes', 1, 85, 21), 73: ('yes', 1, 85, 0), 113: ('yes', 1, 85, 0), 769: ('yes', 1, 85, 1)}
+ survivor 154 local {2: ('yes', 1, 154, 0), 5: ('yes', 1, 154, 0), 7: ('yes', 1, 154, 5), 11: ('yes', 1, 154, 5), 13: ('yes', 1, 154, 1), 17: ('yes', 1, 154, 0), 41: ('yes', 1, 154, 1), 61: ('yes', 1, 154, 23), 73: ('yes', 1, 154, 0), 113: ('yes', 1, 154, 0), 769: ('yes', 1, 154, 2)}
+ survivor 170 local {2: ('yes', 1, 170, 0), 5: ('yes', 1, 170, 1), 7: ('yes', 1, 170, 0), 11: ('yes', 1, 170, 1), 13: ('yes', 1, 170, 1), 17: ('yes', 1, 170, 1), 41: ('yes', 1, 170, 0), 61: ('yes', 1, 170, 0), 73: ('yes', 1, 170, 0), 113: ('yes', 1, 170, 0), 769: ('yes', 1, 170, 1)}
+ survivor 6545 local {2: ('yes', 1, 19302807000477706956250, 0), 5: ('yes', 1, 6545, 1), 7: ('yes', 1, 6545, 4), 11: ('yes', 2, 6545, 14), 13: ('yes', 1, 6545, 1), 17: ('yes', 1, 6545, 1), 41: ('yes', 1, 6545, 0), 61: ('yes', 1, 6545, 10), 73: ('yes', 1, 6545, 0), 113: ('yes', 1, 6545, 0), 769: ('yes', 1, 6545, 1)}
+ survivor 9997 local {2: ('yes', 2, 12637478425340261281250, 2), 5: ('yes', 1, 9997, 2), 7: ('yes', 1, 9997, 0), 11: ('yes', 1, 9997, 1), 13: ('yes', 1, 9997, 2), 17: ('yes', 1, 9997, 0), 41: ('yes', 1, 9997, 0), 61: ('yes', 1, 9997, 14), 73: ('yes', 1, 9997, 0), 113: ('yes', 1, 9997, 0), 769: ('yes', 1, 9997, 0)}
+ survivor 13090 local {2: ('yes', 2, 13090, 2), 5: ('yes', 1, 13090, 1), 7: ('yes', 1, 13090, 6), 11: ('yes', 1, 13090, 7), 13: ('yes', 1, 13090, 1), 17: ('yes', 1, 13090, 1), 41: ('yes', 1, 13090, 0), 61: ('yes', 1, 13090, 0), 73: ('yes', 1, 13090, 0), 113: ('yes', 1, 13090, 0), 769: ('yes', 1, 13090, 1)}
+ survivor 19994 local {2: ('yes', 1, 19994, 0), 5: ('yes', 1, 19994, 0), 7: ('yes', 1, 19994, 0), 11: ('yes', 1, 19994, 0), 13: ('yes', 1, 19994, 0), 17: ('yes', 1, 19994, 0), 41: ('yes', 1, 19994, 0), 61: ('yes', 1, 19994, 0), 73: ('yes', 1, 19994, 0), 113: ('yes', 1, 19994, 0), 769: ('yes', 1, 19994, 0)}
+ survivor 769769 local {2: ('yes', 1, 164123096432990406250, 0), 5: ('yes', 1, 769769, 0), 7: ('yes', 1, 769769, 1), 11: ('yes', 1, 769769, 9), 13: ('yes', 1, 769769, 1), 17: ('yes', 1, 769769, 0), 41: ('yes', 1, 769769, 0), 61: ('yes', 1, 769769, 27), 73: ('yes', 1, 769769, 0), 113: ('yes', 1, 769769, 0), 769: ('yes', 1, 769769, 0)}
+ survivor 849745 local {2: ('yes', 1, 148676216768708956250, 0), 5: ('yes', 1, 849745, 1), 7: ('yes', 1, 849745, 0), 11: ('yes', 1, 849745, 0), 13: ('yes', 1, 849745, 0), 17: ('yes', 1, 849745, 1), 41: ('yes', 1, 849745, 2), 61: ('yes', 1, 849745, 0), 73: ('yes', 1, 849745, 0), 113: ('yes', 1, 849745, 0), 769: ('yes', 1, 849745, 0)}
+ survivor 1539538 local {2: ('yes', 2, 1539538, 2), 5: ('yes', 1, 1539538, 1), 7: ('yes', 1, 1539538, 5), 11: ('yes', 1, 1539538, 9), 13: ('yes', 1, 1539538, 0), 17: ('yes', 1, 1539538, 0), 41: ('yes', 1, 1539538, 0), 61: ('yes', 1, 1539538, 0), 73: ('yes', 1, 1539538, 0), 113: ('yes', 1, 1539538, 0), 769: ('yes', 1, 1539538, 0)}
+ survivor 1699490 local {2: ('yes', 2, 1699490, 2), 5: ('yes', 1, 1699490, 1), 7: ('yes', 1, 1699490, 0), 11: ('yes', 1, 1699490, 1), 13: ('yes', 1, 1699490, 2), 17: ('yes', 1, 1699490, 1), 41: ('yes', 1, 1699490, 1), 61: ('yes', 2, 1699490, 72), 73: ('yes', 1, 1699490, 0), 113: ('yes', 1, 1699490, 0), 769: ('yes', 1, 1699490, 0)}
+ survivor 65430365 local {2: ('yes', 2, 65430365, 3), 5: ('yes', 1, 65430365, 1), 7: ('yes', 1, 65430365, 4), 11: ('yes', 1, 65430365, 1), 13: ('yes', 1, 65430365, 0), 17: ('yes', 1, 65430365, 1), 41: ('yes', 1, 65430365, 2), 61: ('yes', 1, 65430365, 0), 73: ('yes', 1, 65430365, 0), 113: ('yes', 1, 65430365, 0), 769: ('yes', 1, 65430365, 0)}
+ survivor 130860730 local {2: ('yes', 1, 130860730, 0), 5: ('yes', 1, 130860730, 1), 7: ('yes', 1, 130860730, 6), 11: ('yes', 2, 130860730, 16), 13: ('yes', 1, 130860730, 1), 17: ('yes', 1, 130860730, 1), 41: ('yes', 1, 130860730, 3), 61: ('yes', 1, 130860730, 43), 73: ('yes', 1, 130860730, 0), 113: ('yes', 1, 130860730, 0), 769: ('yes', 1, 130860730, 0)}
+ obstruction counts at 2 {2: 128}
+ obstruction counts at 5 {}
+ obstruction counts at 7 {3: 64, 2: 64}
+ obstruction counts at 11 {}
+ obstruction counts at 13 {}
+ obstruction counts at 17 {}
+ obstruction counts at 41 {}
+ obstruction counts at 61 {}
+ obstruction counts at 73 {1: 128}
+ obstruction counts at 113 {1: 128}
+ obstruction counts at 769 {}
+ step 2 remaining 128 needed powers {2: 128}
+ step 7 remaining 64 needed powers {3: 32, 2: 32}
+ step 73 remaining 32 needed powers {1: 32}
+   [1, 2, 65, 77, 85, 130, 154, 170, 221, 442, 3845, 5005, 6545, 7690, 9997, 10010, 13073, 13090, 17017, 19994, 26146, 34034, 296065, 592130, 769769, 849745, 1006621, 1539538, 1699490, 2013242, 65430365, 130860730]
+ step 113 remaining 16 needed powers {1: 16}
+   [1, 2, 77, 85, 154, 170, 6545, 9997, 13090, 19994, 769769, 849745, 1539538, 1699490, 65430365, 130860730]
+ excluded 5 7 no 3
+ excluded 7 2 no 2
+ excluded 10 7 no 3
+ excluded 11 2 no 2
+ excluded 13 7 no 3
+ excluded 14 2 no 2
+ excluded 17 7 no 3
+ excluded 22 2 no 2
+ excluded 26 7 no 3
+ excluded 34 7 no 3
+ excluded 35 2 no 2
+ excluded 41 7 no 3
+ excluded 55 2 no 2
+ excluded 65 113 no 1
+ excluded 70 2 no 2
+ excluded 82 7 no 3
+ excluded 91 2 no 2
+ excluded 110 2 no 2
+ excluded 119 2 no 2
+ excluded 130 113 no 1
+ excluded 143 2 no 2
+ excluded 182 2 no 2
+ excluded 187 2 no 2
+ excluded 205 73 no 1
+ excluded 221 113 no 1
+ excluded 238 2 no 2
+ excluded 286 2 no 2
+ excluded 287 2 no 2
+ excluded 374 2 no 2
+ excluded 385 7 no 2
+ excluded 410 73 no 1
+ excluded 442 113 no 1
+ excluded 451 2 no 2
+ excluded 455 2 no 2
+ excluded 533 73 no 1
+ excluded 574 2 no 2
+ excluded 595 2 no 2
+ excluded 697 73 no 1
+ excluded 715 2 no 2
+ excluded 769 7 no 3
+ excluded 770 7 no 2
+ excluded 902 2 no 2
+ excluded 910 2 no 2
+ excluded 935 2 no 2
+ excluded 1001 7 no 2
+ excluded 1066 73 no 1
+ excluded 1105 7 no 3
+ excluded 1190 2 no 2
+ excluded 1309 7 no 2
+ excluded 1394 73 no 1
+ excluded 1430 2 no 2
+ excluded 1435 2 no 2
+ excluded 1538 7 no 3
+ excluded 1547 2 no 2
+ excluded 1870 2 no 2
+ excluded 2002 7 no 2
+ excluded 2210 7 no 3
+ excluded 2255 2 no 2
+ excluded 2431 2 no 2
+ excluded 2618 7 no 2
+ excluded 2665 7 no 3
+ excluded 2870 2 no 2
+ excluded 3094 2 no 2
+ excluded 3157 7 no 2
+ excluded 3485 7 no 3
+ excluded 3731 2 no 2
+ excluded 3845 113 no 1
+ excluded 4510 2 no 2
+ excluded 4862 2 no 2
+ excluded 4879 2 no 2
+ excluded 5005 113 no 1
+ excluded 5330 7 no 3
+ excluded 5383 2 no 2
+ excluded 5863 2 no 2
+ excluded 6314 7 no 2
+ excluded 6970 7 no 3
+ excluded 7462 2 no 2
+ excluded 7667 2 no 2
+ excluded 7690 113 no 1
+ excluded 7735 2 no 2
+ excluded 8459 2 no 2
+ excluded 9061 7 no 3
+ excluded 9758 2 no 2
+ excluded 10010 113 no 1
+ excluded 10766 2 no 2
+ excluded 11726 2 no 2
+ excluded 12155 2 no 2
+ excluded 13073 113 no 1
+ excluded 15334 2 no 2
+ excluded 15470 2 no 2
+ excluded 15785 73 no 1
+ excluded 16918 2 no 2
+ excluded 17017 113 no 1
+ excluded 18122 7 no 3
+ excluded 18655 2 no 2
+ excluded 24310 2 no 2
+ excluded 24395 2 no 2
+ excluded 26146 113 no 1
+ excluded 26915 2 no 2
+ excluded 29315 2 no 2
+ excluded 31529 73 no 1
+ excluded 31570 73 no 1
+ excluded 34034 113 no 1
+ excluded 37310 2 no 2
+ excluded 38335 2 no 2
+ excluded 41041 73 no 1
+ excluded 42295 2 no 2
+ excluded 45305 73 no 1
+ excluded 48790 2 no 2
+ excluded 49985 7 no 3
+ excluded 53669 73 no 1
+ excluded 53830 2 no 2
+ excluded 58630 2 no 2
+ excluded 59213 7 no 2
+ excluded 63058 73 no 1
+ excluded 63427 2 no 2
+ excluded 65365 7 no 3
+ excluded 69979 2 no 2
+ excluded 76670 2 no 2
+ excluded 82082 73 no 1
+ excluded 84590 2 no 2
+ excluded 85085 7 no 2
+ excluded 90610 73 no 1
+ excluded 91511 2 no 2
+ excluded 99671 2 no 2
+ excluded 99970 7 no 3
+ excluded 107338 73 no 1
+ excluded 109967 2 no 2
+ excluded 118426 7 no 2
+ excluded 126854 2 no 2
+ excluded 130730 7 no 3
+ excluded 139958 2 no 2
+ excluded 143803 2 no 2
+ excluded 157645 7 no 3
+ excluded 169949 7 no 3
+ excluded 170170 7 no 2
+ excluded 183022 2 no 2
+ excluded 199342 2 no 2
+ excluded 205205 7 no 2
+ excluded 219934 2 no 2
+ excluded 220703 2 no 2
+ excluded 268345 7 no 2
+ excluded 287606 2 no 2
+ excluded 296065 113 no 1
+ excluded 315290 7 no 3
+ excluded 317135 2 no 2
+ excluded 339898 7 no 3
+ excluded 346819 2 no 2
+ excluded 349895 2 no 2
+ excluded 409877 7 no 3
+ excluded 410410 7 no 2
+ excluded 441406 2 no 2
+ excluded 457555 2 no 2
+ excluded 498355 2 no 2
+ excluded 535993 7 no 3
+ excluded 536690 7 no 2
+ excluded 549835 2 no 2
+ excluded 592130 113 no 1
+ excluded 634270 2 no 2
+ excluded 693638 2 no 2
+ excluded 697697 7 no 2
+ excluded 699790 2 no 2
+ excluded 719015 2 no 2
+ excluded 819754 7 no 3
+ excluded 915110 2 no 2
+ excluded 996710 2 no 2
+ excluded 1006621 113 no 1
+ excluded 1071986 7 no 3
+ excluded 1099670 2 no 2
+ excluded 1103515 2 no 2
+ excluded 1189643 2 no 2
+ excluded 1395394 7 no 2
+ excluded 1438030 2 no 2
+ excluded 1734095 2 no 2
+ excluded 1869439 2 no 2
+ excluded 2013242 113 no 1
+ excluded 2049385 73 no 1
+ excluded 2207030 2 no 2
+ excluded 2379286 2 no 2
+ excluded 2427733 73 no 1
+ excluded 2679965 73 no 1
+ excluded 2869139 2 no 2
+ excluded 3468190 2 no 2
+ excluded 3488485 73 no 1
+ excluded 3738878 2 no 2
+ excluded 3751951 2 no 2
+ excluded 3848845 7 no 2
+ excluded 4098770 73 no 1
+ excluded 4508647 2 no 2
+ excluded 4855466 73 no 1
+ excluded 5033105 7 no 2
+ excluded 5359930 73 no 1
+ excluded 5738278 2 no 2
+ excluded 5895923 2 no 2
+ excluded 5948215 2 no 2
+ excluded 6967909 73 no 1
+ excluded 6976970 73 no 1
+ excluded 7503902 2 no 2
+ excluded 7697690 7 no 2
+ excluded 9017294 2 no 2
+ excluded 9347195 2 no 2
+ excluded 10066210 7 no 2
+ excluded 11791846 2 no 2
+ excluded 11896430 2 no 2
+ excluded 12138665 7 no 2
+ excluded 13086073 7 no 2
+ excluded 13935818 73 no 1
+ excluded 14345695 2 no 2
+ excluded 18694390 2 no 2
+ excluded 18759755 2 no 2
+ excluded 22543235 2 no 2
+ excluded 24277330 7 no 2
+ excluded 26172146 7 no 2
+ excluded 28691390 2 no 2
+ excluded 29479615 2 no 2
+ excluded 31560529 7 no 2
+ excluded 34839545 7 no 3
+ excluded 37519510 2 no 2
+ excluded 41271461 7 no 2
+ excluded 45086470 2 no 2
+ excluded 48775363 2 no 2
+ excluded 58959230 2 no 2
+ excluded 63121058 7 no 2
+ excluded 69679090 7 no 3
+ excluded 76646999 2 no 2
+ excluded 82542922 7 no 2
+ excluded 97550726 2 no 2
+ excluded 153293998 2 no 2
+ excluded 157802645 73 no 1
+ excluded 206357305 73 no 1
+ excluded 243876815 2 no 2
+ excluded 315605290 73 no 1
+ excluded 383234995 2 no 2
+ excluded 412714610 73 no 1
+ excluded 487753630 2 no 2
+ excluded 536528993 73 no 1
+ excluded 766469990 2 no 2
+ excluded 1073057986 73 no 1
+ excluded 2682644965 7 no 2
+ excluded 5365289930 7 no 2
+E_isog classes 64 survivors [1]
+ survivor 1 local {2: ('yes', 1, 1, 0), 5: ('yes', 1, 1, 0), 7: ('yes', 1, 1, 0), 11: ('yes', 1, 1, 0), 13: ('yes', 1, 1, 0), 17: ('yes', 1, 1, 0), 41: ('yes', 1, 1, 0), 61: ('yes', 1, 1, 0), 73: ('yes', 1, 1, 0), 113: ('yes', 1, 1, 0), 769: ('yes', 1, 1, 0)}
+ obstruction counts at 2 {5: 16, 4: 16}
+ obstruction counts at 5 {1: 32}
+ obstruction counts at 7 {2: 16, 3: 16}
+ obstruction counts at 11 {3: 16, 2: 32}
+ obstruction counts at 13 {2: 32}
+ obstruction counts at 17 {1: 32}
+ obstruction counts at 41 {1: 32}
+ obstruction counts at 61 {2: 32}
+ obstruction counts at 73 {}
+ obstruction counts at 113 {}
+ obstruction counts at 769 {1: 32}
+ step 2 remaining 32 needed powers {5: 16, 4: 16}
+   [1, 7, 73, 113, 511, 671, 791, 4697, 8249, 48983, 57743, 75823, 342881, 530761, 5535079, 38745553, -1, -7, -73, -113, -511, -671, -791, -4697, -8249, -48983, -57743, -75823, -342881, -530761, -5535079, -38745553]
+ step 5 remaining 16 needed powers {1: 16}
+   [1, 511, 671, 791, 8249, 342881, 530761, 5535079, -1, -511, -671, -791, -8249, -342881, -530761, -5535079]
+ step 7 remaining 8 needed powers {3: 4, 2: 4}
+   [1, 511, 530761, 5535079, -671, -791, -8249, -342881]
+ step 11 remaining 4 needed powers {2: 4}
+   [1, 511, -791, -8249]
+ step 13 remaining 2 needed powers {2: 2}
+   [1, 511]
+ step 41 remaining 1 needed powers {1: 1}
+   [1]
+ excluded 7 5 no 1
+ excluded 11 2 no 5
+ excluded 61 2 no 4
+ excluded 73 5 no 1
+ excluded 77 2 no 4
+ excluded 113 5 no 1
+ excluded 427 2 no 5
+ excluded 511 41 no 1
+ excluded 671 7 no 3
+ excluded 791 7 no 2
+ excluded 803 2 no 5
+ excluded 1243 2 no 5
+ excluded 4453 2 no 4
+ excluded 4697 5 no 1
+ excluded 5621 2 no 4
+ excluded 6893 2 no 4
+ excluded 8249 7 no 3
+ excluded 8701 2 no 4
+ excluded 31171 2 no 5
+ excluded 48251 2 no 5
+ excluded 48983 5 no 1
+ excluded 57743 5 no 1
+ excluded 75823 5 no 1
+ excluded 90739 2 no 5
+ excluded 342881 7 no 2
+ excluded 503189 2 no 4
+ excluded 530761 11 no 2
+ excluded 635173 2 no 4
+ excluded 3522323 2 no 5
+ excluded 5535079 11 no 2
+ excluded 38745553 5 no 1
+ excluded -1 7 no 3
+ excluded -7 5 no 1
+ excluded -11 2 no 4
+ excluded -61 2 no 5
+ excluded -73 5 no 1
+ excluded -77 2 no 5
+ excluded -113 5 no 1
+ excluded -427 2 no 4
+ excluded -511 7 no 2
+ excluded -671 11 no 2
+ excluded -791 13 no 2
+ excluded -803 2 no 4
+ excluded -1243 2 no 4
+ excluded -4453 2 no 5
+ excluded -4697 5 no 1
+ excluded -5621 2 no 5
+ excluded -6893 2 no 5
+ excluded -8249 13 no 2
+ excluded -8701 2 no 5
+ excluded -31171 2 no 4
+ excluded -48251 2 no 4
+ excluded -48983 5 no 1
+ excluded -57743 5 no 1
+ excluded -75823 5 no 1
+ excluded -90739 2 no 4
+ excluded -342881 11 no 2
+ excluded -503189 2 no 5
+ excluded -530761 7 no 2
+ excluded -635173 2 no 5
+ excluded -3522323 2 no 4
+ excluded -5535079 7 no 3
+ excluded -38745553 5 no 1

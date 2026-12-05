@@ -1,0 +1,39 @@
+p= 19 group= 20 orders= 1 2 class= 1 remaining= 8192
+p= 19 group= 20 orders= 1 2 class= 2 remaining= 4096
+p= 19 group= 20 orders= 1 2 class= 3 remaining= 4096
+p= 19 group= 20 orders= 1 2 class= 4 remaining= 8192
+p= 23 group= 32 orders= 4 16 class= 1 remaining= 1536
+p= 23 group= 32 orders= 4 16 class= 2 remaining= 768
+p= 23 group= 32 orders= 4 16 class= 3 remaining= 768
+p= 23 group= 32 orders= 4 16 class= 4 remaining= 1536
+p= 29 group= 28 orders= 1 1 class= 1 remaining= 768
+p= 29 group= 28 orders= 1 1 class= 4 remaining= 768
+p= 31 group= 40 orders= 4 4 class= 1 remaining= 384
+p= 31 group= 40 orders= 4 4 class= 2 remaining= 512
+p= 31 group= 40 orders= 4 4 class= 3 remaining= 512
+p= 31 group= 40 orders= 4 4 class= 4 remaining= 384
+p= 59 group= 68 orders= 2 2 class= 1 remaining= 128
+p= 59 group= 68 orders= 2 2 class= 4 remaining= 128
+p= 83 group= 80 orders= 8 8 class= 1 remaining= 64
+p= 83 group= 80 orders= 8 8 class= 4 remaining= 64
+p= 97 group= 112 orders= 8 4 class= 1 remaining= 32
+p= 97 group= 112 orders= 8 4 class= 4 remaining= 32
+p= 131 group= 128 orders= 32 32 class= 1 remaining= 8
+p= 131 group= 128 orders= 32 32 class= 2 remaining= 128
+p= 131 group= 128 orders= 32 32 class= 3 remaining= 128
+p= 131 group= 128 orders= 32 32 class= 4 remaining= 8
+p= 139 group= 128 orders= 64 64 class= 2 remaining= 32
+p= 139 group= 128 orders= 64 64 class= 3 remaining= 32
+p= 269 group= 256 orders= 64 32 class= 1 remaining= 4
+p= 269 group= 256 orders= 64 32 class= 2 remaining= 8
+p= 269 group= 256 orders= 64 32 class= 3 remaining= 8
+p= 269 group= 256 orders= 64 32 class= 4 remaining= 4
+p= 397 group= 384 orders= 64 16 class= 1 remaining= 2
+p= 397 group= 384 orders= 64 16 class= 4 remaining= 2
+p= 1399 group= 1408 orders= 64 64 class= 1 remaining= 1
+p= 1399 group= 1408 orders= 64 64 class= 4 remaining= 1
+remaining [1, 8, 8, 1]
+(2, 13, 37, 962) mod 8 [(0, 6, 0, 0)]
+(15, 42, 2, 35) mod 8 [(0, 3, 1, 1), (0, 5, 1, 1)]
+(935, 238, 22, 35) mod 8 [(0, 3, 0, 1), (0, 5, 0, 1)]
+(539682, 1887, 143, 2) mod 8 [(0, 2, 1, 0)]

@@ -1,0 +1,3 @@
+'SquareSignedSubsets.exact_grid_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSignedSubsets.grid_masked_product_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSignedSubsets.grid_signed_product_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

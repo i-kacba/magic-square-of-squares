@@ -1,0 +1,13 @@
+QUOTIENT q=65/4 three_square_roots=(Fraction(7, 2), Fraction(9, 2), Fraction(11, 2))
+CURVE q=65/4 t=1/2 w=11/4 c=42486 parents=((Fraction(-13968, 1), Fraction(-4742136, 1)), (Fraction(63948, 1), Fraction(-12086172, 1)), (Fraction(-10512, 1), Fraction(4220568, 1)))
+DOUBLED x=(Fraction(34869025, 784), Fraction(944025625, 15876), Fraction(99700225, 1936)) residuals=(Fraction(-3451346275, 156816), Fraction(88177648975, 3841992), Fraction(-7239330475, 7683984))
+JOHNSTONE-SPEARMAN q=65/4 c=42486 a=99700225/1936 b=83269875/11858 rational_defect=7239330475/7683984 primitive_roots=[584595, 885082, 263151, 361174, 629055, 817443, 849807, 123651, 675950] positive=True distinct=True line_sums=[1194369909550, 1194369909550, 1194369909550, 1194369909550, 1194369909550, 1194369909550, 1194369909550, 1187130579075]
+RESIDUAL middle=0 roots={4: 1} content=1
+FACTOR degree=1 exp=1 coefficients=[1, -4] projective_prime=None
+FACTOR degree=5 exp=1 coefficients=[1, -1, -522, -6088, -32240, -62400] projective_prime=17
+RESIDUAL middle=1 roots={} content=-2
+FACTOR degree=6 exp=1 coefficients=[1, 4, -302, -3712, -22936, -80320, -124800] projective_prime=7
+RESIDUAL middle=2 roots={} content=1
+FACTOR degree=6 exp=1 coefficients=[1, 13, -86, -3424, -37984, -227200, -499200] projective_prime=7
+QUOTIENT q=4 boundary_or_outside_real_domain
+SUMMARY all rational roots of the three quotient residuals=[Fraction(4, 1)]

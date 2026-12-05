@@ -1,0 +1,15 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.literal_norm_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.norm_bits_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.actual_norm_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.actual_fullTwo_norm_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.actual_literal_norm_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

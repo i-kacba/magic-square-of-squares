@@ -1,0 +1,22 @@
+'MagicSquareCenter.EdgeBinaryDenominator.overlap_and_split_support_of_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.torsion_eq_bot_of_edge_all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.den_of_24_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.primitive_24_25_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.overlap_and_split_support_of_24_25_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.not_24_25_edge_of_three_split_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.four_offset_large_prime_of_three_split_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryDenominator.four_offset_large_prime_of_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

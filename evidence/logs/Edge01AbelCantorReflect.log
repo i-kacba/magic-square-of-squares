@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/Edge01AbelCantorReflect.lean:59:25: warning: This simp argument is unused:
+  coeff_X_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [poly]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.Reflect.eq_of_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

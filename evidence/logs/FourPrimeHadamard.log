@@ -1,0 +1,6 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.projection_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.square_discriminants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

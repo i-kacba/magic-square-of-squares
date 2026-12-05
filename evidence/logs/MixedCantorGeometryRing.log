@@ -1,0 +1,7 @@
+c218c2283ee4ac1b81ddee304f10d29173e95e5a48d7bf0dd8b759a12a46874b  MixedCantorGeometryRing.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedCantorGeometry.curve_coprime_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedCantorGeometry.affineDomain' depends on axioms: [propext, Classical.choice, Quot.sound]

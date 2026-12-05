@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedKummerDuplication.tangent_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerDuplication.tangent_output' depends on axioms: [propext, Classical.choice, Quot.sound]

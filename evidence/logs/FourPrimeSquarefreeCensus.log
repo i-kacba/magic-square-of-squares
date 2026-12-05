@@ -1,0 +1,19 @@
+unit representative: ---- ---+ | --+- -+-- all-unit det 8 orbit size 96
+unit representative: ---- ---+ | --+- -+-+ all-unit det 8 orbit size 96
+unit representative: ---- --++ | ---+ -+-- all-unit det 8 orbit size 48
+unit representative: ---- --++ | ---+ -+-+ all-unit det 8 orbit size 96
+unit representative: ---- --++ | -+-+ -++- all-unit det 16 orbit size 12
+Nonzero projective columns: 40
+Corner/edge signatures before filters: 548340
+accepted: 58860
+all-unit deficient rank: 72
+compatible triple with a full row: 11712
+four compatible: 528
+repeated star in row: 477168
+all-unit det 16: 12 signatures in 1 switching classes
+all-unit det 8: 336 signatures in 4 switching classes
+mixed, separate columns: 29424 signatures in 187 switching classes
+mixed, shared column: 29088 signatures in 228 switching classes
+Total switching classes: 420
+Classes with proportional full rows (overlap allowed): 26
+Classes with proportional starred rows (overlap allowed): 79

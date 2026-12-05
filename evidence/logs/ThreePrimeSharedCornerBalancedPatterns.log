@@ -1,0 +1,2 @@
+'ThreePrimeResidual.SharedCornerBalanced.one_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.two_flips' depends on axioms: [propext, Classical.choice, Quot.sound]

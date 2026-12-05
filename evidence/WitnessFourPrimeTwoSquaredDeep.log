@@ -1,0 +1,3 @@
+PROJECTIVE CLASSES [(256, 128), (7, 8), (11, 8), (19, 6), (23, 4), (31, 6)]
+DEEP REAL (134, 125) 33581 ((137, 12156, 1492, 14183), (33581, 641971737, 233050461, 199578500))
+DEEP RESULT (11, 4) x range (129, 1024) {'prime generators': 100000, 'first residue rejection 19': 46572, 'first residue rejection 11': 33414, 'first residue rejection 23': 16705, 'first residue rejection 31': 2667, 'external residue survivors': 642, 'both interior primes': 327}

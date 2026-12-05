@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedAbelDiskPole.outerPole_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelDiskPole.local_residues_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

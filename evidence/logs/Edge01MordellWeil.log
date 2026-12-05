@@ -1,0 +1,15 @@
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.Weak.finite_unramified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.finite_etale_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.finite_generation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.finite_two_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.edge_collision_of_card_le_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

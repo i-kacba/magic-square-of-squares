@@ -1,0 +1,5 @@
+c7b3cba261e2be6175649033150dd0038295ea49dafbb5790ff5ecbfd97ad73e  EFECoordinateRankLocal.py
+local bitangent class basis accumulated [(0, 1, 0)]
+local bitangent class basis accumulated [(0, 1, 0), (0, 1, 1)]
+local bitangent class basis accumulated [(0, 1, 0), (0, 1, 1), (1, -1, 1)]
+three independent local classes; base (0, 0, 1) primes (2, 3, 5, 599699)

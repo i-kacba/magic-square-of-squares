@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedInertOffsets.table_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedInertOffsets.table_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedInertOffsets.table_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedInertOffsets.table_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedInertOffsets.layout_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedInertOffsets.layout_mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

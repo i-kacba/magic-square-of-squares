@@ -1,0 +1,20 @@
+e7c2acbc1aa7461447637f65966e606dee4b915003537e91cf76830e235d1866 three_block_signatures imports ['__future__', 'dataclasses', 'itertools']
+8cd8b5995e8b4eac476e55efa94e298ac4d56b4a97732fef32a167883ffa7764 three_block_squarefree imports ['__future__', 'dataclasses', 'fractions', 'itertools', 'three_block_signatures']
+a253b60533c9af7c61985204907040619e450b6346de23b29d6c6ba4af7bf300 three_block_p2qr_signatures imports ['__future__', 'dataclasses', 'itertools', 'three_block_signatures', 'three_block_squarefree']
+20fde7dccf1125e345519369a4d10888a7b6c3b54b8a2bc158009c69847cf190 p2qr_monomial_filter imports ['__future__', 'collections', 'dataclasses', 'fractions', 'functools', 'itertools', 'math', 'three_block_p2qr_signatures']
+bb8f3070118837dfbb4ed2174c13ca438e6a9ddc79fed6f2fc04d12143415d17 test_three_block_p2qr_signatures imports ['__future__', 'itertools', 'three_block_p2qr_signatures']
+fbaf7bfef0cea17d3f1d22f188863aee9588b2b3ca103a1ee201cc7cd2616a65 test_p2qr_monomial_filter imports ['__future__', 'collections', 'p2qr_monomial_filter']
+4383ad6c37b9a1e195a23b947f442220ddb2b0d8c8112d1364b7d91f3112af7c coupled-p2qr-scan/class_table.h
+5e3797254a17d8e315c290cda31702081c880a13d6f4bdafa82c672c073990a4 prime-support/three-block-p2qr.md
+85800b67738d632c9595f7c4bb329a2d205bd6907c5b8c48524dc870dac00a30 prime-support/three-block-squarefree.md
+b56cdc8b521513f4609d5c7a03b6396a9cf23743bde6ecf6a885e29df46ca164 prime-support/block-balance.md
+003c936e959141e967db17bbfadc26696c95a5a184d80c6a8c94251dde41b5e1 prime-support/hourglass-sunit.md
+3eaca4ef7571f3689e7005694af8013cdee516b68bdd8ae3bfdd9307a990b2b2 coupled-p2qr-scan/gen_class_table.py
+Census: patterns 22 assignments 14848 matrices 134
+test_direct_switch_enumeration_matches (test_three_block_p2qr_signatures.ThreeBlockP2QRSignatureTests.test_direct_switch_enumeration_matches) ... ok
+test_expected_weighted_breakdown (test_three_block_p2qr_signatures.ThreeBlockP2QRSignatureTests.test_expected_weighted_breakdown) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.368s
+
+OK

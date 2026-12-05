@@ -1,0 +1,11 @@
+lean/MagicSquareResearch/ThreePrimeBinaryCornerResidues.lean:37:84: warning: This simp argument is unused:
+  Int.cast_negOfNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Zsqrtd.re_mul, Zsqrtd.im_mul, Int.cast_add, Int.cast_mul, Int.cast_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeBinaryCornerResidues.lean:38:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.Physical.Binary.corner_residues' depends on axioms: [propext, Classical.choice, Quot.sound]

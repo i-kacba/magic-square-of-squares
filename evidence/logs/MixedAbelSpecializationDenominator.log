@@ -1,0 +1,12 @@
+'MagicSquareCenter.MixedAbelSpecialization.chart_denominator_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.zero_disk_denominator_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.affine_prepared_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.zero_chart_prepared_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedDyadicSquareclass.norm_residues' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.MixedDyadicSquareclass.finite_comparison' depends on axioms: [propext, Quot.sound]

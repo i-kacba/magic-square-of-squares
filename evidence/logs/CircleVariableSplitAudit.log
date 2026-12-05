@@ -1,0 +1,47 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+f2610ee97b38d2072a0d754657a156d7436e8b28fa507531fe309096d81eedcc  CircleVariableSplit.lean
+b88f0b5c1ec499e2f5a9781dcc74d4583181c3bd148e100ed4308387ab42ec8a  CircleVariableSplit3721.lean
+9583254d1a140a2c7538d0cffba8f104fa2f6f165df3fe4f2de9b9d776f871f9  CircleVariableSplitAudit.lean
+bbca5dd9ccea5ea7ee4569ccbe4fac22dd707c10349525c3db389378c95040a2  CircleVariableSplitCounterexample.lean
+53014a95504192d43656304c9422c7018c32b714c0be44e86333bbb388048925  CircleVariableSplitCriterion.lean
+a0c51ec08d70206ad81d9411400b3c1cbda705cb175a8c0b3841fe65e58a157a  CircleVariableSplitFamily.lean
+9809fc2721d2aecd3e955f3c92627e6c136a34cfa7446f8e52dda4579ff9fb77  CircleVariableSplitLocal.lean
+72f226c3ec1d58b136a3800544e7e909b727ae0d74f51fd7c96ea7aa570a0da4  CircleVariableSplitSupport.lean
+79f7a73c40ecd4af0cb692a69852b5d14318915be75d107eb5c28a0e86c5027a  CircleVariableSplitSearch.py
+d4ab233c7103cc4987f80859f72ee8623f0b87e3b128b32c910213d83d23a7da  CircleVariableSplit3721.gp
+'MagicSquareCircleVariableSplit.corners_iff_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.primitive_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.primitive_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.triangle_identity' depends on axioms: [propext, Quot.sound]
+'MagicSquareCircleVariableSplit.split_identity' depends on axioms: [propext, Quot.sound]
+'MagicSquareCircleVariableSplit.circle_iff_quartic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.rotation' depends on axioms: [propext, Quot.sound]
+'MagicSquareCircleVariableSplit.rotated_parameter' depends on axioms: [propext, Quot.sound]
+'MagicSquareCircleVariableSplit.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.twist_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.signed_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.supported_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.support_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.filtered_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.individual_of_axis_curves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.classes3721' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.covers3721' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.individual3721_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.full3721_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.both_signs_nonaxial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.sign_criterion_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MagicSquareCircleVariableSplit.Points3721 : Prop :=
+∀ (d x y : ℚ), d = -1 ∨ d = -71 → y ^ 2 = x * (x - 3600 * d) * (x - 3721 * d) → y ≠ 0 → d = -1 ∧ (x = 3660 ∨ x = -3660)
+@individual_of_axis_curves : ∀ {k z w : ℚ} {u v : ℤ},
+  IsCoprime u v →
+    Odd (u + v) →
+      k * ht ↑u ↑v = 4 * off ↑u ↑v →
+        off ↑u ↑v ≠ 0 → CoversAxes u v → z ^ 2 + w ^ 2 = 1 → (MagicSquareCoupled.corners (k * w) ↔ z = 0 ∨ w = 0)
+full3721_of_points : Points3721 →
+  ∀ {z w : ℚ},
+    z ^ 2 + w ^ 2 = 1 →
+      (MagicSquareCoupled.corners (3479 * z / 3721) ∧ MagicSquareCoupled.corners (1320 * w / 3721) ↔
+        z = 0 ∧ (w = 1 ∨ w = -1))
+sign_criterion_fails : 31824 / 34225 * ht 4 13 = 4 * off 4 13 ∧ ¬CoversAxes 4 13

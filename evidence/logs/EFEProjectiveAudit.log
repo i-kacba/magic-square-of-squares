@@ -1,0 +1,15 @@
+'ThreePrimeResidual.EFEProjective.reduce_ne_zero_of_prime_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFEProjective.determinant_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEProjective.no_layout_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEProjective.projective_table7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEProjective.layout_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEProjective.no_B_of_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEProjective.certificate_of_generator_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFEProjective.certificate_of_listed_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFEProjective.no_layout_for_listed_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

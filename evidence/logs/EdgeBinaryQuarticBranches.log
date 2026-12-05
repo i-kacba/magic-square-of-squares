@@ -1,0 +1,2 @@
+'MagicSquareCenter.EdgeBinaryQuartic.signed_product_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.signed_upper_products' depends on axioms: [propext, Classical.choice, Quot.sound]

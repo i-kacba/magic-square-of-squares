@@ -1,0 +1,8 @@
+'ThreePrimeResidual.SharedCornerBalanced.projection_reduce' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.balanced_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.pure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.skew_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.single_flip_bounds_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.opposite_height' depends on axioms: [propext, Classical.choice, Quot.sound]

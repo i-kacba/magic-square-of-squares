@@ -1,0 +1,4 @@
+'MagicSquareCircleVariableSplit.classes3721' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.covers3721' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.individual3721_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.full3721_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]

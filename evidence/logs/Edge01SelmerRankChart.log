@@ -1,0 +1,3 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.chart_kummer_principal_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

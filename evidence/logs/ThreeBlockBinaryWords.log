@@ -1,0 +1,7 @@
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.physical_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.ThreeBlock.powered_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

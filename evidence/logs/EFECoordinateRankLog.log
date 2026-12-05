@@ -1,0 +1,8 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+12117076c1a56396900a71031c8f75a95821c64bad76ee4f80e1c212d451947c  lean/MagicSquareResearch/EFECoordinateRankLog.lean
+lean/MagicSquareResearch/EFECoordinateRankLog.lean:22:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'EFECoordinateRankLog.residual_points_mod49' depends on axioms: [propext, Quot.sound]
+'EFECoordinateRankLog.reduced_log_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]

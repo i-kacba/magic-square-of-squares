@@ -1,0 +1,11 @@
+73f90b428af6127339182673a85eeb78a7eff39af13fd08febe5e6bdb266de8b  EFECoordinateRankField.py
+input degree 28
+integral polynomial t^28 - 2*t^27 - 40*t^26 + 94*t^25 + 693*t^24 - 1780*t^23 - 6780*t^22 + 18844*t^21 + 41409*t^20 - 125414*t^19 - 166420*t^18 + 561354*t^17 + 458445*t^16 - 1768200*t^15 - 892216*t^14 + 4023544*t^13 + 1460715*t^12 - 6668670*t^11 - 2958096*t^10 + 7833186*t^9 + 6457143*t^8 - 5202180*t^7 - 8721164*t^6 - 183700*t^5 + 5175699*t^4 + 2956006*t^3 - 559348*t^2 - 1290250*t - 399481
+signature [4, 12] field discriminant 149137649516237060501219629328684883564147681263616
+field discriminant factorization [2, 42; 3, 6; 599699, 6]
+prime decomposition (e,f) 2 [(4, 7)]
+prime decomposition (e,f) 3 [(1, 1), (2, 1), (1, 5), (1, 5), (2, 5), (1, 5)]
+prime decomposition (e,f) 599699 [(2, 1), (1, 1), (1, 5), (1, 5), (1, 5), (2, 5)]
+class invariants []
+  ***   Warning: increasing stack size to 100663296.
+45-second PARI stage budget exhausted

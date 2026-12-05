@@ -1,0 +1,57 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+85236e7c7c669a3273cd5046c6ab0b78beae6a6f5e5b9498e1897352b39408f2  CubeTransfer.lean
+lean/MagicSquareResearch/CubeTransfer.lean:54:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:56:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CubeTransfer.lean:54:19: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:67:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:68:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:71:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:72:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:73:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CubeTransfer.lean:74:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CubeTransfer.lean:77:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CubeTransfer.lean:78:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/CubeTransfer.lean:67:47: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:68:42: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:71:47: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/CubeTransfer.lean:72:42: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MagicSquareCubeTransfer.progression_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCubeTransfer.line_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCubeTransfer.official_implies_common_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCubeTransfer.sq_eq_two_mul_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCubeTransfer.int_two_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCubeTransfer.gaussian_two_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCubeTransfer.pole_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCubeTransfer.unit_balance' depends on axioms: [propext, Quot.sound]
+'MagicSquareCubeTransfer.cm_coset' depends on axioms: [propext, Quot.sound]

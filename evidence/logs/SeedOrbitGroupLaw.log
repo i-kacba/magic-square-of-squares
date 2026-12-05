@@ -1,0 +1,3 @@
+'MagicSquareCoupledAbscissa.SeedOrbit.double_xRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.sum_difference_xRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.curve_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]

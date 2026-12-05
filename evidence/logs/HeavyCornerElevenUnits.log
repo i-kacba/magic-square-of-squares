@@ -1,0 +1,3 @@
+'HeavyCornerEleven.CubicField.theta_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.CubicField.theta_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.CubicField.norm_one_unit_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

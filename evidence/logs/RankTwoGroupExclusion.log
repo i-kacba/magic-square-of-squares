@@ -1,0 +1,5 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2d251fe5c593766d89414d03294929526bde758667d10143560e423ef9bae45d  RankTwoGroupProduct.lean
+222f3845dc9d4464b00fe3d3150fc79e8033827d60dfa99adc403a65dc5168f5  RankTwoGroup.lean
+ad082fe35fadf2d235bad8348b60e44aa4b0eb78f0863a4c2030f12d8eff0452  RankTwoGroupExclusion.lean
+'RankTwoGroup.excluded_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

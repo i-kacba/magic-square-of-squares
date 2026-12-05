@@ -1,0 +1,6 @@
+'MagicSquareRank5544.square_unit_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.square_unit_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.tangent_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.good_prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.reverse_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.reverse_real_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.physical_hadamard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.square_hadamard_conditions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

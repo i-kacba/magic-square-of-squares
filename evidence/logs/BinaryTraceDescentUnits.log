@@ -1,0 +1,5 @@
+'BinaryTraceDescent.CubicField.theta_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.CubicField.theta_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.CubicField.pi_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.CubicField.five_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.CubicField.norm_one_unit_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

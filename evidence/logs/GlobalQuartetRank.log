@@ -1,0 +1,2 @@
+'GlobalQuartet.mod_three_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.extreme_matrix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

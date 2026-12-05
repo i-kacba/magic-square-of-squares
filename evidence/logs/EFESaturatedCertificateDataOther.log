@@ -1,0 +1,28 @@
+lean/MagicSquareResearch/EFESaturatedCertificateDataOther.lean:39:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EFESaturatedCertificateDataOther.lean:72:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EFESaturatedCertificateDataOther.lean:105:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EFESaturatedCertificateDataOther.lean:138:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EFESaturatedCertificateDataOther.lean:171:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EFESaturatedCertificateDataOther.lean:204:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/EFESaturatedCertificateDataOther.lean:237:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.EFESaturatedCertificate.data41_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFESaturatedCertificate.data73_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFESaturatedCertificate.data89_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFESaturatedCertificate.data97_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFESaturatedCertificate.data113_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFESaturatedCertificate.data137_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFESaturatedCertificate.data193_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

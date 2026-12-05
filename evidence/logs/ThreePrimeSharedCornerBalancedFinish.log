@@ -1,0 +1,9 @@
+'ThreePrimeResidual.SharedCornerBalanced.Finish.grid_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.Finish.square_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.Finish.shared_corner_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

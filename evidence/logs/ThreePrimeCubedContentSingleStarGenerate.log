@@ -1,0 +1,10 @@
+  ⟨(10, 2, 210), [.axis (.content ⟨0, ![false,false,true], ![false,true,false], 0, 2, 1⟩)] ++ List.replicate 6 (.axis (.content ⟨3, ![true,true,true], ![false,false,false], 5, 2, 0⟩)) ++ List.replicate 3 (.pair ⟨true, 2, 0, 1, 6, 2⟩)⟩
+  ⟨(1000, 2, 210), [.axis (.content ⟨0, ![true,true,true], ![false,false,false], 6, 0, 0⟩)] ++ List.replicate 3 (.axis (.content ⟨3, ![true,true,true], ![false,false,false], 5, 2, 0⟩)) ++ List.replicate 2 (.pair ⟨true, 2, 0, 1, 5, 2⟩)⟩
+  ⟨(1000, 2, 212), [.axis (.content ⟨0, ![true,true,true], ![false,false,true], 6, 0, 1⟩)] ++ [.axis (.content ⟨3, ![true,true,true], ![false,false,false], 5, 2, 0⟩)] ++ [.pair ⟨true, 2, 0, 3, 5, 0⟩]⟩
+  ⟨(1000, 12, 200), [.axis (.content ⟨0, ![true,true,true], ![false,false,false], 6, 0, 0⟩)] ++ List.replicate 3 (.axis (.content ⟨1, ![true,true,true], ![false,false,false], 5, 0, 2⟩)) ++ List.replicate 2 (.pair ⟨false, 2, 0, 1, 1, 2⟩)⟩
+  ⟨(1000, 12, 220), [.axis (.content ⟨0, ![false,false,true], ![false,true,false], 0, 1, 2⟩)] ++ List.replicate 4 (.axis (.axis ⟨3, ![true,true,true], 1, 2, 0, 4, ![true,false,false], 1, 1, true, false, false⟩)) ++ [.pair ⟨false, 2, 0, 1, 1, 2⟩]⟩
+  ⟨(1000, 22, 201), [.axis (.content ⟨0, ![false,true,true], ![false,true,false], 0, 2, 1⟩)] ++ List.replicate 4 (.axis (.axis ⟨1, ![true,true,true], 1, 2, 0, 2, ![true,false,false], 1, 1, true, false, true⟩)) ++ [.pair ⟨true, 3, 0, 1, 5, 2⟩]⟩
+  ⟨(2000, 2, 210), List.replicate 2 (.axis (.content ⟨3, ![true,true,true], ![false,false,false], 4, 2, 0⟩)) ++ [.pair ⟨true, 2, 0, 1, 4, 2⟩]⟩
+  ⟨(2000, 12, 200), [.axis (.content ⟨1, ![true,true,true], ![false,false,false], 4, 0, 2⟩)] ++ [.pair ⟨false, 2, 0, 1, 2, 2⟩]⟩
+  ⟨(2000, 12, 220), [.axis (.content ⟨0, ![false,false,true], ![false,true,false], 0, 1, 2⟩)] ++ List.replicate 4 (.axis (.axis ⟨3, ![true,true,true], 1, 2, 0, 4, ![true,false,false], 1, 1, true, false, true⟩)) ++ [.pair ⟨false, 2, 0, 1, 2, 2⟩]⟩
+  ⟨(2000, 22, 201), [.axis (.content ⟨0, ![false,true,true], ![false,true,false], 0, 2, 1⟩)] ++ List.replicate 4 (.axis (.axis ⟨1, ![true,true,true], 1, 2, 0, 2, ![true,false,false], 1, 1, true, false, true⟩)) ++ [.pair ⟨true, 3, 0, 1, 4, 2⟩]⟩

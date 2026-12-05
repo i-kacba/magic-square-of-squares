@@ -1,0 +1,7 @@
+'MagicSquareCenter.MixedAbelBoundary.finite_log_residue_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelBoundary.convolution_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelBoundary.boundary_geometric_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

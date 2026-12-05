@@ -1,0 +1,4 @@
+'MagicSquareCenter.admissible_iff_split_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.primitive_grid_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.nonsplit_factor_divides_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.admissible_iff_remove_nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]

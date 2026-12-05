@@ -1,0 +1,61 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+76be2e3d346278c1925f93a93e4e986a149e65d39d27c3e16213a40849c825b9  Circle3721Audit.lean
+ffcca1007be3d86e8e2b89946e63386bf7bddf1a7c08860fe7c3d32e1ce8e4b5  Circle3721Base.lean
+fc2ff91e5a566aed62226c708f4175611af1f046c982d1cb64189a27c69bfd98  Circle3721Board.lean
+0008f7de0cae37617b275178028e68966813087b1e0789ebf7364f77a871dd34  Circle3721Chart.lean
+49ea4cee2e6a9abaf0a18601b40ea090bfd1562acd3514c6a9dfa4e1a51fe2ab  Circle3721Classes.lean
+722bd234d0cd9cbd88de3e51f106d685d395c48cc803653369030c9f861c1b6f  Circle3721Coordinates.lean
+798ac37867d31665a50e451d7449493cc77908708c9044e2a960eb71e865f159  Circle3721Dyadic.lean
+160e4194be398247440b0650c4f51b667dfe90fb996041ce9f852c8b0f976ae2  Circle3721Endpoint.lean
+e65347b425f9561d338e63c7d3cc34da6ed9baefb1e3de340cb84ff0bb90bea9  Circle3721Grid.lean
+058e23e1304b9fdb2c0b44f124140e3d63ab1efdb46f351f8694b40604ccf5a1  Circle3721Masks.lean
+c38c22a8d8278cd3cc1b29319433109fd09e4ab0a45421bf61f4f05ad1a0388d  Circle3721Ramified.lean
+9d835f8b9e91020f2c81763734e760c1931522734833eb79b74c4eee241cd291  Circle3721Translate.lean
+'Circle3721.points_of_no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.upper_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.chart_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.small_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.ramified_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.upper_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.predecessor_of_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.no_split_of_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.points3721' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.affine_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.full_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.leg_of_hypotenuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.board_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.board_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle3721.official_iff_away_from_3721' depends on axioms: [propext, Classical.choice, Quot.sound]
+Circle3721.points3721 : MagicSquareCircleVariableSplit.Points3721
+Circle3721.affine_points {d x y : ℚ} (hd : d = -1 ∨ d = -71) :
+  y ^ 2 = x * (x - 3600 * d) * (x - 3721 * d) ↔
+    y = 0 ∧ (x = 0 ∨ x = 3600 * d ∨ x = 3721 * d) ∨
+      d = -1 ∧ (x = 3660 ∧ (y = 442860 ∨ y = -442860) ∨ x = -3660 ∧ (y = 3660 ∨ y = -3660))
+Circle3721.full_lifts {z w : ℚ} (circle : z ^ 2 + w ^ 2 = 1) :
+  MagicSquareCoupled.corners (3479 * z / 3721) ∧ MagicSquareCoupled.corners (1320 * w / 3721) ↔ z = 0 ∧ (w = 1 ∨ w = -1)
+Circle3721.board_fiber (T S : MagicSquareCircleHeight.Triangle) {e : ℕ} (h : T.h = 3721 ∨ S.h = 3721)
+  (E : e ^ 2 = T.h * S.h) :
+  (∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) i j)) ↔
+    e = 61 ∧ Circle3721.offsets (T.a * S.a) (T.b * S.b)
+Circle3721.board_collision (T S : MagicSquareCircleHeight.Triangle) {e : ℕ} (h : T.h = 3721 ∨ S.h = 3721)
+  (E : e ^ 2 = T.h * S.h)
+  (sq :
+    ∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) i j)) :
+  ¬Function.Injective2 (MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b))
+Circle3721.official_iff_away_from_3721 :
+  (∃ m t,
+      Function.Injective2 m ∧
+        (∀ (i j : Fin 3), 0 < m i j ∧ IsSquare (m i j)) ∧
+          (∀ (i : Fin 3), ∑ j, m i j = t) ∧
+            (∀ (j : Fin 3), ∑ i, m i j = t) ∧ m 0 0 + m 1 1 + m 2 2 = t ∧ m 0 2 + m 1 1 + m 2 0 = t) ↔
+    ∃ e T S,
+      T.h ≠ 3721 ∧
+        S.h ≠ 3721 ∧
+          e ^ 2 = T.h * S.h ∧
+            T.a * S.a ≠ 0 ∧
+              T.b * S.b ≠ 0 ∧
+                MagicSquareCircleAxis.Pair (↑e ^ 2) (T.a * S.a) ∧ MagicSquareCircleAxis.Pair (↑e ^ 2) (T.b * S.b)

@@ -1,0 +1,4 @@
+'MagicSquareRationalParameters.official_iff_two_triangle_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareRationalParameters.official_iff_two_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+e1f4fe064f2529e10219fc2eb6b067d2e461b9f4d5bc2803b088ebb255c32e7a  MixedMordellWeilGCDHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMordellWeil.PolyHeightControlled.extendedGCD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

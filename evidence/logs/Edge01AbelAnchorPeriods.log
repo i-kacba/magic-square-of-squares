@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/Edge01AbelAnchorPeriods.lean:73:4: warning: Unused tactic linter: `change IsUnit (PowerSeries.constantCoeff D)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.branch_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.normalized_anchor_of_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

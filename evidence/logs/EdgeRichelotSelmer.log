@@ -1,0 +1,58 @@
+prime 2 model 0
+ torsion (66759, 66759) dimension 1
+ torsion (6349959, 1) dimension 2
+ affine 1 vector 8 dimension 3
+ affine -3 vector 36 dimension 4
+ affine -5 vector 30 dimension 5
+ lower local span [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62]
+prime 2 model 1
+ affine 1 vector 32 dimension 1
+ lower local span [0, 32]
+product 64 target 64
+prime 3 model 0
+ torsion (66759, 66759) dimension 1
+ torsion (6349959, 1) dimension 2
+ lower local span [0, 2, 13, 15]
+prime 3 model 1
+ torsion (-267036, -267036) dimension 1
+ affine -3 vector 7 dimension 2
+ lower local span [0, 2, 5, 7]
+product 16 target 16
+prime 5 model 0
+ affine 1 vector 12 dimension 1
+ affine 6 vector 4 dimension 2
+ lower local span [0, 4, 8, 12]
+prime 5 model 1
+ affine 1 vector 12 dimension 1
+ affine 4 vector 4 dimension 2
+ lower local span [0, 4, 8, 12]
+product 16 target 16
+prime 7 model 0
+ torsion (66759, 66759) dimension 1
+ torsion (6349959, 1) dimension 2
+ lower local span [0, 3, 12, 15]
+prime 7 model 1
+ torsion (-267036, -267036) dimension 1
+ torsion (-25399836, 1) dimension 2
+ lower local span [0, 1, 4, 5]
+product 16 target 16
+prime 11 model 0
+ torsion (66759, 66759) dimension 1
+ affine 11 vector 13 dimension 2
+ lower local span [0, 2, 13, 15]
+prime 11 model 1
+ torsion (-267036, -267036) dimension 1
+ torsion (-25399836, 1) dimension 2
+ lower local span [0, 2, 5, 7]
+product 16 target 16
+prime 17 model 0
+ torsion (66759, 66759) dimension 1
+ torsion (6349959, 1) dimension 2
+ lower local span [0, 3, 9, 10]
+prime 17 model 1
+ torsion (-267036, -267036) dimension 1
+ torsion (-25399836, 1) dimension 2
+ lower local span [0, 3, 9, 10]
+product 16 target 16
+Selmer 0 size 16 [(0, 0, 1, 1), (0, 26, 1, 70), (20, 12, 21, 15), (20, 22, 21, 42), (32, 34, 11, 22), (32, 56, 11, 385), (52, 46, 231, 330), (52, 52, 231, 231), (68, 12, 51, 15), (68, 22, 51, 42), (80, 0, 119, 1), (80, 26, 119, 70), (100, 46, 561, 330), (100, 52, 561, 231), (112, 34, 1309, 22), (112, 56, 1309, 385)]
+Selmer 1 size 8 [(0, 0, 1, 1), (0, 25, 1, -35), (53, 44, -231, 165), (53, 53, -231, -231), (81, 0, -119, 1), (81, 25, -119, -35), (100, 44, 561, 165), (100, 53, 561, -231)]

@@ -1,0 +1,9 @@
+'MagicSquareCoupledAbscissa.SeedOrbit.twenty_twentyone_class_count' does not depend on any axioms
+'MagicSquareCoupledAbscissa.SeedOrbit.indices_twenty_twentyone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.surviving_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.group_denominator_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.prime_once_either_leg' depends on axioms: [propext, Classical.choice, Quot.sound]

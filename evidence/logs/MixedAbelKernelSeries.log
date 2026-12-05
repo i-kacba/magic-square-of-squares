@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelKernel.seriesAt_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.pointAt_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.ord_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelKernel.branch_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]

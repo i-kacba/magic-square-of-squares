@@ -1,0 +1,3 @@
+'MagicSquareCirclePair.box_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCirclePair.three_products_iff_circles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCirclePair.circles_iff_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

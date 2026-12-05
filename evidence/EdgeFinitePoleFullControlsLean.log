@@ -1,0 +1,8 @@
+'MagicSquares.Witness.EdgeSieve.finite_pole_full_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_full_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_pole_full_padic_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_full_A_mod_pow_five' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_full_B_mod_pow_five' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.finite_full_C_mod_pow_five' depends on axioms: [propext, Quot.sound]

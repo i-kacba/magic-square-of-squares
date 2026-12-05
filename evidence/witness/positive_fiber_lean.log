@@ -1,0 +1,9 @@
+'MagicSquares.Witness.PositiveFiber.square_abscissa_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.PositiveFiber.double_recovers_leg_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.PositiveFiber.four_shifted_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.PositiveFiber.seed_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.PositiveFiber.orbit_excludes_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.PositiveFiber.orbit_remaining_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.PositiveFiber.noncollision_control' depends on axioms: [propext, Classical.choice, Quot.sound]

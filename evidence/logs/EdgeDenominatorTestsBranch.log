@@ -1,0 +1,5 @@
+'MagicSquares.Witness.EdgeSieve.pole_factor_residue_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.lift_edge_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.old_pole_conditions97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.pole_control_mod_1409_pow_five' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.no_fourth_power_at_1409' depends on axioms: [propext, Classical.choice, Quot.sound]

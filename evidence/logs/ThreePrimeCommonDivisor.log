@@ -1,0 +1,18 @@
+lean/MagicSquareResearch/ThreePrimeCommonDivisor.lean:18:52: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Zsqrtd.re_mul, Zsqrtd.im_mul, Zsqrtd.re_intCast, Zsqrtd.im_intCast, Zsqrtd.re_star, Zsqrtd.im_star,
+    zero_mul, mul_zero, add_zero, zero_add] at x y
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCommonDivisor.lean:18:70: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Zsqrtd.re_mul, Zsqrtd.im_mul, Zsqrtd.re_intCast, Zsqrtd.im_intCast, Zsqrtd.re_star, Zsqrtd.im_star,
+    zero_mul, mul_zero, sub_zero, add_zero] at x y
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.Physical.primitive_norm_dvd_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.triple_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

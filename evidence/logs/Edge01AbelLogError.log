@@ -1,0 +1,7 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.negative_log_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.polar_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.period_limit_of_finite_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

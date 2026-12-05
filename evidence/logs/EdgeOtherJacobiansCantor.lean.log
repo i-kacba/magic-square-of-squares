@@ -1,0 +1,4 @@
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.cantor_trace43' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.logarithm_residue43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

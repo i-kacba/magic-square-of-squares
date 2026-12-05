@@ -1,0 +1,3 @@
+'ThreePrimeResidual.Physical.middle_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.cfe_heights_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.efc_heights_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]

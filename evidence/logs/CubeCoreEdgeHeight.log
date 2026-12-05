@@ -1,0 +1,2 @@
+'MagicSquareCenter.EdgePole.edge_first_two_rows_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.edge_core_entry_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

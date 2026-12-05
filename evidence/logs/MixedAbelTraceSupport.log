@@ -1,0 +1,15 @@
+0ac6808d5e06d56f5b85602dde0f2e49715ad74d2b9671c22f89527dc3744988  MixedAbelTraceSupport.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedAbelTraceSupport.mumford_map_away_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelTraceSupport.function_mul_left_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelTraceSupport.principal_function_power_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelTraceSupport.principal_function_mem_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

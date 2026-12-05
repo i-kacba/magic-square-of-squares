@@ -1,0 +1,1 @@
+'MagicSquareDescent195.dup_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]

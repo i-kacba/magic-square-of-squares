@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.paired_values_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.seventeen_factor_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.collision_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.paired_valuation_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.norm_divisibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.pair_norm_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.etaleEvaluation_first_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

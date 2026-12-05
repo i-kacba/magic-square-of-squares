@@ -1,0 +1,6 @@
+'MagicSquares.Witness.RankThree.quotient_gt_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.RankThree.quotient_lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.RankThree.quotient_seeds_on_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.RankThree.quotient_doubled_abscissae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.RankThree.source_sections_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.RankThree.doubled_abscissa_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

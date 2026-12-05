@@ -1,0 +1,29 @@
+'MagicSquareCenter.Witness.ResidualFourBlock.pattern_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.ResidualFourBlock.excluded_block_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.strip_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.strip_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.determinant_needed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.determinant_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.discriminant_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.fourth_norm_from_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.fixed_modular_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.excluded_pattern_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.fixed_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.ResidualFourBlock.rational_singular_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.ResidualFourBlock.fourth_recovery_control' depends on axioms: [propext]

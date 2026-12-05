@@ -1,0 +1,15 @@
+// E. V. Flynn, The Group Law on the Jacobian of a Curve of Genus 2, Appendices A and C.
+// Coordinates (a,b,c,d) = (1,s,p,k4) on the affine chart.
+ring r=0,(a,b,c,d),dp;
+ideal I=-64*a^4 + 8*a^3*b + 504*a^3*d - 504*a^2*b*c + 128*a^2*c^2 - 8*a^2*c*d + 320*a^2*d^2 - 4*a*b^2*d - 8*a*b*c^2 - 640*a*b*c*d - 504*a*c^2*d + 4*a*d^3 + 4*b^3*c + 320*b^2*c^2 + 504*b*c^3 - 4*b*c*d^2 - 64*c^4 + 8*c^3*d,
+126*a^4 - 95240*a^3*c + 4*a^2*b^2 + 25472*a^2*b*c + 252*a^2*b*d + 13332212*a^2*c^2 - 121216*a^2*c*d + 4*a^2*d^2 - 1008*a*b^2*c - 128*a*b^2*d - 121216*a*b*c^2 - 179224*a*b*c*d + 640*a*b*d^2 - 95240*a*c^3 + 25472*a*c^2*d - 1008*a*c*d^2 + 4*b^3*d + 4*b^2*c^2 + 640*b^2*c*d + 630*b^2*d^2 + 252*b*c^2*d - 128*b*c*d^2 + 4*b*d^3 + 126*c^4 + 4*c^2*d^2,
+320*a^4 + 504*a^3*b + 8*a^3*d - 64*a^2*b^2 - 8*a^2*b*c - 640*a^2*c^2 - 504*a^2*c*d + 4*a*b^3 - 504*a*b*c^2 + 128*a*b*c*d - 4*a*b*d^2 - 8*a*c^2*d - 4*b^2*c*d + 8*b*c^3 + 320*c^4 + 504*c^3*d - 64*c^2*d^2 + 4*c*d^3,
+20994*a^4 - 640*a^3*b - 504*a^3*c + 128*a^3*d - 252*a^2*b^2 - 12*a^2*b*d + 12*a^2*c^2 - 252*a^2*d^2 + 504*a*b*c*d - 504*a*c^3 + b^4 - 252*b^2*c^2 + 128*b*c^3 - 12*b*c^2*d + 20994*c^4 - 640*c^3*d - 252*c^2*d^2 + d^4,
+a^4 - 252*a^3*c + 64*a^2*b*c - 2*a^2*b*d + 20998*a^2*c^2 - 320*a^2*c*d - 4*a*b^2*c - 320*a*b*c^2 - 252*a*b*c*d - 252*a*c^3 + 64*a*c^2*d - 4*a*c*d^2 + b^2*d^2 - 2*b*c^2*d + c^4;
+ideal J=a^8,b^8,c^8,d^8;
+matrix A=lift(I,J);
+if (matrix(I)*A!=matrix(J)) { ERROR("invalid certificate"); }
+int i,j;
+for(i=1;i<=5;i++){for(j=1;j<=4;j++){if(deg(A[i,j])!=4 || homog(A[i,j])!=1){ERROR("nonquartic witness");}}}
+print("Verified I*A = (a^8,b^8,c^8,d^8) with homogeneous quartic entries.");
+quit;

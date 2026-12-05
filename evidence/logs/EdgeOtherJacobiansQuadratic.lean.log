@@ -1,0 +1,11 @@
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.quadratic_square_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.quadratic_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.rational_quadratic_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.dyadic_quadratic_inputs' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeOtherJacobians.quadratic_evaluation' depends on axioms: [propext, Quot.sound]

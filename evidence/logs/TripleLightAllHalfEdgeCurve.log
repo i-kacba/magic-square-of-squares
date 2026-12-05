@@ -1,0 +1,10 @@
+'MagicSquareCenter.TripleLightAllHalfEdge.board_fit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.signed_recovery_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.curve_from_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.real_moment_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.signed_moment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightAllHalfEdge.curve_from_moment' depends on axioms: [propext, Quot.sound]

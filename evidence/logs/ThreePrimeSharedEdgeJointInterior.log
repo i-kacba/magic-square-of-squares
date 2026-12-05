@@ -1,0 +1,4 @@
+'ThreePrimeResidual.SharedEdge.JointInterior.grid_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointInterior.square_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

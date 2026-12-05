@@ -1,0 +1,29 @@
+projective candidates 536
+removed with support 3 16
+removed with support 4 8
+removed 24
+surviving 512
+excluded (0, 1, -1, -1)
+excluded (0, 1, -1, 1)
+excluded (0, 1, 1, -1)
+excluded (0, 1, 1, 1)
+excluded (1, -1, -1, -1)
+excluded (1, -1, -1, 0)
+excluded (1, -1, -1, 1)
+excluded (1, -1, 0, -1)
+excluded (1, -1, 0, 1)
+excluded (1, -1, 1, -1)
+excluded (1, -1, 1, 0)
+excluded (1, -1, 1, 1)
+excluded (1, 0, -1, -1)
+excluded (1, 0, -1, 1)
+excluded (1, 0, 1, -1)
+excluded (1, 0, 1, 1)
+excluded (1, 1, -1, -1)
+excluded (1, 1, -1, 0)
+excluded (1, 1, -1, 1)
+excluded (1, 1, 0, -1)
+excluded (1, 1, 0, 1)
+excluded (1, 1, 1, -1)
+excluded (1, 1, 1, 0)
+excluded (1, 1, 1, 1)

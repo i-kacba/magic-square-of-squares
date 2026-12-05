@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFEExceptional.third_joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.first_fourth_joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

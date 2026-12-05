@@ -1,0 +1,5 @@
+'MagicSquares.Witness.GaussianPair.edge_roots' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.GaussianPair.nonsquare_norm_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.GaussianPair.class73_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

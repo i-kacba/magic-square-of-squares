@@ -1,0 +1,16 @@
+lean/MagicSquareResearch/MixedKummerDuplicationOrdinary.lean:59:69: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/MixedKummerDuplicationOrdinary.lean:81:107: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/MixedKummerDuplicationOrdinary.lean:59:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/MixedKummerDuplicationOrdinary.lean:81:107: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/MixedKummerDuplicationOrdinary.lean:47:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedKummerDuplication.ordinary_double' depends on axioms: [propext, Classical.choice, Quot.sound]

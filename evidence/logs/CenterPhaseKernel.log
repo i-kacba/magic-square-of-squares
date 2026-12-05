@@ -1,0 +1,1 @@
+'MagicSquareCenter.PhaseRelations.character_one_of_mem_ker' depends on axioms: [propext, Classical.choice, Quot.sound]

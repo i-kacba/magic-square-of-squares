@@ -1,0 +1,21 @@
+DESCENT model=plus d=2 obstruction=(5, 2)
+DESCENT model=plus d=3 obstruction=(3, 4)
+DESCENT model=plus d=6 obstruction=(3, 4)
+DESCENT model=isogenous d=5 obstruction=(2, 5)
+TORSION good_prime=11 order=8
+TORSION good_prime=13 order=16
+TORSION good_prime=17 order=16
+TORSION good_prime=19 order=24
+TORSION good_prime=23 order=16
+TORSION good_prime=29 order=32
+TORSION good_prime=31 order=32
+TORSION good_prime=37 order=32
+TORSION good_prime=41 order=48
+POINT n=1 x=0 in_box=False square_minus_x=0 tests=[True, True, True, False, True, True]
+POINT n=2 x=-128639/14400 in_box=True square_minus_x=None tests=[False, False, False, False, False, False]
+POINT n=3 x=136990339200/16547992321 in_box=False square_minus_x=None tests=[False, False, False, False, False, False]
+POINT n=4 x=527597173374497687041/1303218960703545600 in_box=False square_minus_x=None tests=[False, False, False, False, False, False]
+POINT n=5 x=-73870557117203513500420265078400/16821302062094410558313262332161 in_box=True square_minus_x=None tests=[False, False, False, False, False, False]
+POINT n=6 x=-35075582264815732635508197335416933710807788159/4187215942484545582745310807142806866608257600 in_box=True square_minus_x=None tests=[False, False, False, False, False, False]
+POINT n=7 x=1901769994206584345476641976743222066746012660389170667067155200/73139193783829624680890341010868559028874826314205922728849921 in_box=False square_minus_x=None tests=[False, False, False, False, False, False]
+POINT n=8 x=76722503136906419430319927565742848046247172088505012822952483249143360306161653761/863755096594916226159390148079377048198482646895710462636145228776910361231590400 in_box=False square_minus_x=None tests=[False, False, False, False, False, False]

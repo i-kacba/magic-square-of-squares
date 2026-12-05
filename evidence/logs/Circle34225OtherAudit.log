@@ -1,0 +1,87 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+18a401397bd0ebe95675aa459f323097f1c53df4487d64034c02578d2e5f5e55  Circle34225OtherAudit.lean
+69b4243699022dc2958a44b2d271f6aa682ca700b5751997cdbcb600157e6b57  Circle34225OtherAxis.lean
+1e6f42796527b05195430df0a43194c398385438a711e97997d4c915b71aa6a3  Circle34225OtherBlock1.lean
+93ab3eec461bf25317391552f48cf5ea5c9666300a6d17d1f41caae3f166f1e5  Circle34225OtherBlock19.lean
+e60ee683c405afb03f26337a3a42986eb681d25b3f3944a6293c20d24dea1e0d  Circle34225OtherBlock37.lean
+c76f534f4f1cd53da1e7424fb8e69daedcec6d8e8408341ad99781c3fc676114  Circle34225OtherBlock703.lean
+b0b26bead1fa4e8bef1975105ed3e44fbf3c3ff991ca26dc8f29edc8ad47c242  Circle34225OtherBoard.lean
+a1081cbd9236b24a5f0b890697da9ee84761a8ced02094aceb416e809ab5af8d  Circle34225OtherCandidates.lean
+4804c3df5dc2ef5147813c3ad98297aed7ef3275abb3014bd91c9ac8eabb7ce4  Circle34225OtherClassOne.lean
+3d0fd227ba232ee19249ab803ebfa9aac3cf7032ed5d903a83c9f678502c95fc  Circle34225OtherClassRanges.lean
+6609adf289d4d4f91d894e65e35805eb44b8cbac5d8deb208525936867cd131a  Circle34225OtherClassSupport.lean
+29794de3efd946d0b6db05e7907fddb7ab237d9718cffe8cc69846360ff21b67  Circle34225OtherClassTwo.lean
+e522a8fe9fba263d8d02d026f3c1f0070470729abe4b12902f132804c2aeffba  Circle34225OtherCoordinates.lean
+4b2f3533418c71e23494ee265c40f06eefeb74013287ffe9bee41a633a0b98fb  Circle34225OtherCross.lean
+557c8dbf14045e4ac2b9f5af05ed426bab0a015232d25f7fb2d549ff787c6b82  Circle34225OtherDescentClasses.lean
+84ab49c8e387eec50f22bf992768deb76397041d98b65bcb498af3993f274ca5  Circle34225OtherEndpoint.lean
+04d3a1ca8ea0fdb7bf9824e68ab314a14fb2d5a5fbac34d3a176361e34fe450b  Circle34225OtherFactors.lean
+ed2de796fb922a4dbcef94578618b4e2d86ee860038e5eba28e8021ce7901b7c  Circle34225OtherHalving.lean
+25bd4917eca7b86268db90e4faf50d9b8c2acdab4371322fbb35ffa13a50a1a8  Circle34225OtherJoint.lean
+fef27b6fe97f23c867a138a247cf0d3d01e25a46ad64e699f70a7e788668299c  Circle34225OtherLegs.lean
+0c6acb19267dc73c574362f1e8d8db2bb3f078324cc881cbe721bfb11e484784  Circle34225OtherLocalClasses.lean
+8951a8e12c2e22417c4b6f301af1f24cfe96b3f39b82fbcc230adcf226e76463  Circle34225OtherMaps.lean
+69b4e9231259a45df9688a791685e50bc4455857744d0c8ee02bc6898c604ff6  Circle34225OtherMasks.lean
+6400a7c10d42d0ffd2247800e4344d7f2d3958b8c08df97e8766604944e0b88c  Circle34225OtherRow1.lean
+6c6da41f17d0176d493f7058afe9497221c611ae3215a637ada532441ecc57ca  Circle34225OtherRow119.lean
+95055539cc411cb2151d59b9b2b9de3f08fc50d38449c7a1f1427f33fff8ccd4  Circle34225OtherRow1631.lean
+d09b928e87eaa7ecf5d2db8a5c410ce477925ef76aa929427f00bdb31e61d3e7  Circle34225OtherRow17.lean
+98e1fdaaf96bc7b675a5d535dd6ba1d5ba5342b4b4474f47e0710a294a853ebc  Circle34225OtherRow233.lean
+87ca7d6d453b1bf2cba35addc1b41f8ec9da20c089c8f01b6129368c98a09a71  Circle34225OtherRow27727.lean
+e6591a17fd160dc1df7de877c612bf840a9af9095c8d43724c3805e8c11d2116  Circle34225OtherRow3961.lean
+35d6b27d4bd2cee6677bbfb5a7aa590e470ec15d3bb581446d976f891f4808bb  Circle34225OtherRow7.lean
+0425fd09d25ab14c2a19797fe6ff87d6019562f3051a06298237528fc83b202e  Circle34225OtherSmall.lean
+afd4915f21d26aca80092369dc601739121744a684cebd504cf946fa44c8b2f2  Circle34225OtherTwists.lean
+'Circle34225Other.primitive_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.simultaneous_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.bare_swap_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.common_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.positive_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.cross_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.Descent.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.Descent.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.Descent.no_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.full_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.profiles_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.profiles_realized_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.other_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225.grid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.grid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle34225Other.official_iff_away_from_34225' depends on axioms: [propext, Classical.choice, Quot.sound]
+Circle34225Other.primitive_legs (T : MagicSquareCircleHeight.Triangle) (ht : T.h = 34225) :
+  Circle34225Other.Legs T 12593 31824 ∨ Circle34225Other.Legs T 27727 20064
+Circle34225Other.bare_swap_control :
+  Circle34225Other.Physical 27727 20064 0 1 ∧ ¬Circle34225Other.Physical 20064 27727 0 1
+Circle34225Other.full_lifts {z w : ℚ} (circle : z ^ 2 + w ^ 2 = 1) :
+  MagicSquareCoupled.corners (27727 * z / 34225) ∧ MagicSquareCoupled.corners (20064 * w / 34225) ↔
+    z = 0 ∧ (w = 1 ∨ w = -1)
+Circle34225Other.grid_exact (T S : MagicSquareCircleHeight.Triangle) {e : ℕ} (h : T.h = 34225 ∨ S.h = 34225)
+  (E : e ^ 2 = T.h * S.h) :
+  (∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) i j)) ↔
+    e = 185 ∧
+      ((Circle34225.Marked T ∨ Circle34225.Marked S) ∧ Circle34225.offsets (T.a * S.a) (T.b * S.b) ∨
+        (Circle34225Other.Other T ∨ Circle34225Other.Other S) ∧ Circle34225Other.offsets (T.a * S.a) (T.b * S.b))
+Circle34225Other.other_values (T S : MagicSquareCircleHeight.Triangle) {e : ℕ}
+  (h : Circle34225Other.Other T ∨ Circle34225Other.Other S) (E : e ^ 2 = T.h * S.h)
+  (sq :
+    ∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) i j)) :
+  Finset.image (fun p => MagicSquareCenter.grid (↑e ^ 2) (T.a * S.a) (T.b * S.b) p.1 p.2) Finset.univ =
+    {119 ^ 2, 185 ^ 2, 233 ^ 2}
+Circle34225Other.official_iff_away_from_34225 :
+  (∃ m t,
+      Function.Injective2 m ∧
+        (∀ (i j : Fin 3), 0 < m i j ∧ IsSquare (m i j)) ∧
+          (∀ (i : Fin 3), ∑ j, m i j = t) ∧
+            (∀ (j : Fin 3), ∑ i, m i j = t) ∧ m 0 0 + m 1 1 + m 2 2 = t ∧ m 0 2 + m 1 1 + m 2 0 = t) ↔
+    ∃ e T S,
+      T.h ≠ 34225 ∧
+        S.h ≠ 34225 ∧
+          e ^ 2 = T.h * S.h ∧
+            T.a * S.a ≠ 0 ∧
+              T.b * S.b ≠ 0 ∧
+                MagicSquareCircleAxis.Pair (↑e ^ 2) (T.a * S.a) ∧ MagicSquareCircleAxis.Pair (↑e ^ 2) (T.b * S.b)

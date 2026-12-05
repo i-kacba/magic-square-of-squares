@@ -1,0 +1,7 @@
+LOCAL ((((0, 2, -1, -1, 2), Fraction(1, 1)), ((0, 2, 1, 0, 1), Fraction(-1, 1))), (((2, 0, 1, -1, 0), Fraction(-1, 1)), ((2, 0, -1, -2, 1), Fraction(1, 1))), (((-1, 1, 0, 1, 2), Fraction(1, 1)), ((1, -1, 0, 0, 1), Fraction(-1, 1))), (((1, 1, 1, 0, 2), Fraction(1, 1)), ((1, -1, 0, 0, 1), Fraction(-2, 1))), (((-1, -1, 1, 2, 0), Fraction(1, 1)), ((1, -1, 2, 1, 0), Fraction(-2, 1)))) LOG WEIGHTS (15, 15, 12, 20, 20)
+PROFILE ((0, 1, 1, -1), (0, 1, -1, 1), (1, 0, 1, 1), (1, -1, 0, 1), (1, 1, -1, 0)) projection signs (1, 1, 1, -1)
+CONTROL (3, -2) (-9, -46) (-119, -120) (5, 12) (5, 12) S^4 (-239, -28560) roots (23298085122481, 23492229034079, 23102309749441, 23102309749441, 23298085122481, 23492229034079, 23492229034079, 23102309749441, 23298085122481) line sum 1628402311123111538314786083 {'degenerate grid': 1}
+BOUNDED 5 q max 35 {'oriented Q': 6}
+BOUNDED 13 q max 239 {'oriented Q': 44, 'oriented first triples': 408, 'nonaxis T lattice points in disk': 0}
+BOUNDED 17 q max 408 {'oriented Q': 74, 'oriented first triples': 1112, 'nonaxis T lattice points in disk': 0}
+BOUNDED 29 q max 1189 {'oriented Q': 186, 'oriented first triples': 5440, 'nonaxis T lattice points in disk': 0}

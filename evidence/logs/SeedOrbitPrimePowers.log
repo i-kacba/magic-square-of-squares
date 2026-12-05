@@ -1,0 +1,5 @@
+'MagicSquareCoupledAbscissa.SeedOrbit.group_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.index_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.index_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.ladder_scaled' depends on axioms: [propext, Quot.sound]
+'MagicSquareCoupledAbscissa.SeedOrbit.full_lift_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]

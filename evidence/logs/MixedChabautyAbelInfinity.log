@@ -1,0 +1,9 @@
+'MagicSquareCenter.MixedChabautyAbel.reversedCubic_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.infinity_root_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.divisor_degree_and_leading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.infinity_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.quintic_trace_with_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

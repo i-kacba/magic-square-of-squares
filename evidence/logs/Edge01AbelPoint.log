@@ -1,0 +1,4 @@
+lean/MagicSquareResearch/Edge01AbelPoint.lean:77:4: warning: Unused tactic linter: `change ((v ^ 2 : O) : K) = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.integral_point' depends on axioms: [propext, Classical.choice, Quot.sound]

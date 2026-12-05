@@ -1,0 +1,5 @@
+'MagicSquareAxisRankProgression.val_three_of_square_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankProgression.midpoint_residual_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankProgression.endpoint_residual_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

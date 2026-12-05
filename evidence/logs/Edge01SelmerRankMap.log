@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.branchKummer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.etaleEvaluation_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.branchKummer_on_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.etaleEvaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+'MagicSquareCenter.official_iff_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'MagicSquareSmoothOffset.denominator_prime_support_of_grid' depends on axioms: [propext, choice, Quot.sound]
+'MagicSquareSmoothOffset.three_offset_numerators_with_prime_ge_seven' depends on axioms: [propext, choice, Quot.sound]

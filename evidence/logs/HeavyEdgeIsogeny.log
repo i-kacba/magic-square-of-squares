@@ -1,0 +1,8 @@
+36b3631b6c66906644507cb1a12f92b866ea3c9219902652cd37d80d64d75cc6  HeavyEdgeIsogeny.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.HeavyEdgeIsogeny.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.HeavyEdgeIsogeny.dual_y_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.HeavyEdgeIsogeny.original_x_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.HeavyEdgeIsogeny.no_edge_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.HeavyEdgeIsogeny.doubled_edges_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

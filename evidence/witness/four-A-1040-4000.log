@@ -1,0 +1,2 @@
+FIRST family=A center=1104569400928537 sets=((1009, (15, 28), 2), (1013, (23, 22), 1), (1021, (11, 30), 1), (1049, (5, 32), 1)) offsets=67
+Four blocks family=A p_range=[1040,4000) centers=185 first=(1104569400928537, 1049, 67) last=(4200312049860757, 3989, 67) pairs_after_max_offset=100022 hits=0

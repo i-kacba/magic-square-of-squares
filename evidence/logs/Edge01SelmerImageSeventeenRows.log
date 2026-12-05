@@ -1,0 +1,15 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.first_unit_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.reduced_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.repeated_factor_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.fullTwo_basis_17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageSeventeen.fullTwo_reduce_17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

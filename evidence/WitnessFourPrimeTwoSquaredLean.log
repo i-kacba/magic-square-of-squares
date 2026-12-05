@@ -1,0 +1,25 @@
+lean/MagicSquareResearch/WitnessFourPrimeTwoSquared.lean:38:34: warning: This simp argument is unused:
+  Zsqrtd.re_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [strip, Zsqrtd.re_mul, Zsqrtd.im_mul, Zsqrtd.re_add, Zsqrtd.im_add, Zsqrtd.re_neg, Zsqrtd.im_neg,
+    Zsqrtd.im_star]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessFourPrimeTwoSquared.lean:38:49: warning: This simp argument is unused:
+  Zsqrtd.im_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [strip, Zsqrtd.re_mul, Zsqrtd.im_mul, Zsqrtd.re_add, Zsqrtd.im_add, Zsqrtd.re_neg, Zsqrtd.im_neg,
+    Zsqrtd.re_star]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquareCenter.Witness.FourPrimeTwoSquared.projected_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeTwoSquared.determinant_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeTwoSquared.excluded_two_squared_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

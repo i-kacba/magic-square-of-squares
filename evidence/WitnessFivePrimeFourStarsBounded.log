@@ -1,0 +1,12 @@
+FIRST FLIP ((0, 1, 1, 1), (1, 0, 1, 1), (1, -1, 0, 1), (1, 1, 1, 0), (1, 1, 1, 1)) independent corner and edge bound
+SECOND FLIP ((0, 1, 1, -1), (1, 0, 1, 1), (1, -1, 0, 1), (1, 1, 1, 0), (1, 1, 1, 1)) independent corner and two edge bounds
+ORIENTATIONS 2048 cycle 136 open to these bounds 1912
+UNFLIPPED ((0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 0, 1), (1, 1, 1, 0), (1, 1, 1, 1)) closed set (0, 1, 2, 3)
+OPEN ((0, 1, 1, -1), (1, 0, 1, 1), (1, -1, 0, -1), (1, 1, 1, 0), (1, 1, 1, 1)) exponents (((0, 1, 1, 0, 0), (0, 1, 2, 1, 2)), ((1, 0, 1, 0, 0), (1, 0, 2, 1, 0)), ((1, 1, 0, 2, 2),), ((1, 1, 2, 0, 0),)) strict log weights (1, 1, 2, 2, 1)
+CONTROL (3, 2) (-9, 46) (-9, -46) (3, 2) (3, -2) S^4 (-119, 120) T^4 (-119, -120) roots (10604499373, 10515389053, 10692867107, 10692867107, 10604499373, 10515389053, 10515389053, 10692867107, 10604499373) line sum 337366220855872179387 {'rational fibres': 1, 'degenerate grid': 1}
+BOUNDED (2, 1) s <= 53 {'oriented S': 4, 'locally admissible S at q': 4, 'bounded P,S pairs': 12}
+BOUNDED (2, -1) s <= 53 {'oriented S': 4, 'locally admissible S at q': 4, 'bounded P,S pairs': 12}
+BOUNDED (3, 2) s <= 190 {'oriented S': 14, 'locally admissible S at q': 4, 'bounded P,S pairs': 92}
+BOUNDED (3, -2) s <= 190 {'oriented S': 14, 'locally admissible S at q': 4, 'bounded P,S pairs': 92}
+BOUNDED (5, 2) s <= 555 {'oriented S': 42, 'locally admissible S at q': 42, 'bounded P,S pairs': 2720}
+BOUNDED (5, -2) s <= 555 {'oriented S': 42, 'locally admissible S at q': 42, 'bounded P,S pairs': 2720}

@@ -1,0 +1,2 @@
+'MagicSquareRank5544.normalized_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareRank5544.rankInput_iff_noCovers' depends on axioms: [propext, Classical.choice, Quot.sound]

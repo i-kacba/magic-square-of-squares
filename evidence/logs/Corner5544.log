@@ -1,0 +1,4 @@
+'MagicSquareCorner5544.shifted_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.original_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.isogenous_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.rational_shifted_class' depends on axioms: [propext, Classical.choice, Quot.sound]

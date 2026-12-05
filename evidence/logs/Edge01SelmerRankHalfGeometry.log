@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.exists_small_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.chart_degree_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.chart_half_of_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.repeated_chart_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

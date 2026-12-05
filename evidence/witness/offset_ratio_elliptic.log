@@ -1,0 +1,5 @@
+NO_SEED parameter=2/3 z=120/169 0<X<=57122 squareclasses=16
+NO_SEED parameter=1/6 z=840/1369 0<X<=3748322 squareclasses=32
+NO_SEED parameter=1/7 z=336/625 0<X<=781250 squareclasses=16
+NO_SEED parameter=2/5 z=840/841 0<X<=1414562 squareclasses=32
+No nontorsion integer seed in the prescribed ranges

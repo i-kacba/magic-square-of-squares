@@ -1,0 +1,44 @@
+FIRST FLIP ((0, 1, 1, 1), (1, 0, 1, 1), (1, -1, 0, 1), (1, 1, 1, 0), (1, 1, 1, 1)) independent corner and edge bound
+SECOND FLIP ((0, 1, 1, -1), (1, 0, 1, 1), (1, -1, 0, 1), (1, 1, 1, 0), (1, 1, 1, 1)) independent corner and two edge bounds
+ORIENTATIONS 2048 cycle 136 open to these bounds 1912
+UNFLIPPED ((0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 0, 1), (1, 1, 1, 0), (1, 1, 1, 1)) closed set (0, 1, 2, 3)
+OPEN ((0, 1, 1, -1), (1, 0, 1, 1), (1, -1, 0, -1), (1, 1, 1, 0), (1, 1, 1, 1)) exponents (((0, 1, 1, 0, 0), (0, 1, 2, 1, 2)), ((1, 0, 1, 0, 0), (1, 0, 2, 1, 0)), ((1, 1, 0, 2, 2),), ((1, 1, 2, 0, 0),)) strict log weights (1, 1, 2, 2, 1)
+CONTROL (3, 2) (-9, 46) (-9, -46) (3, 2) (3, -2) S^4 (-119, 120) T^4 (-119, -120) roots (10604499373, 10515389053, 10692867107, 10692867107, 10604499373, 10515389053, 10515389053, 10692867107, 10604499373) line sum 337366220855872179387 {'rational fibres': 1, 'degenerate grid': 1}
+REAL NONCOLLIDING ((59, 20), (2, 1), (6041888, -2978385), (4, 1)) norms (3881, 5, 45375187812769, 17) at r False nonsquare mod [19, 23, 31]
+CONSTRUCT (2, 1) (4, 1) (2, 2) {'primitive P directions': 8, 'prime P': 5, 'primitive R directions': 92, 'prime R': 7, 'passes leading r conditions': 0, 'nonnegative discriminant': 7}
+REAL NONCOLLIDING ((95, 14), (2, 1), (33999320, -17028201), (4, -1)) norms (9221, 5, 1445913389758801, 17) at r False nonsquare mod [7, 19]
+CONSTRUCT (2, 1) (4, -1) (2, 2) {'primitive P directions': 9, 'prime P': 3, 'primitive R directions': 55, 'prime R': 6, 'passes leading r conditions': 0, 'nonnegative discriminant': 6}
+REAL NONCOLLIDING ((95, -14), (2, -1), (33999320, 17028201), (4, 1)) norms (9221, 5, 1445913389758801, 17) at r False nonsquare mod [7, 19]
+CONSTRUCT (2, -1) (4, 1) (2, 2) {'primitive P directions': 9, 'prime P': 3, 'primitive R directions': 55, 'prime R': 6, 'passes leading r conditions': 0, 'nonnegative discriminant': 6}
+REAL NONCOLLIDING ((59, -20), (2, -1), (6041888, 2978385), (4, -1)) norms (3881, 5, 45375187812769, 17) at r False nonsquare mod [19, 23, 31]
+CONSTRUCT (2, -1) (4, -1) (2, 2) {'primitive P directions': 8, 'prime P': 5, 'primitive R directions': 92, 'prime R': 7, 'passes leading r conditions': 0, 'nonnegative discriminant': 7}
+REAL NONCOLLIDING ((53, 12), (2, 1), (6925191, -3590036), (5, 4)) norms (2953, 5, 60846628867777, 41) at r False nonsquare mod [19, 31]
+CONSTRUCT (2, 1) (5, 4) (2, 2) {'primitive P directions': 10, 'prime P': 4, 'primitive R directions': 70, 'prime R': 4, 'passes leading r conditions': 0, 'nonnegative discriminant': 4}
+REAL NONCOLLIDING ((293, 42), (2, 1), (3070405268, -1535227233), (5, -4)) norms (87613, 5, 11784311166706988113, 41) at r False nonsquare mod [11]
+CONSTRUCT (2, 1) (5, -4) (2, 2) {'primitive P directions': 6, 'prime P': 2, 'primitive R directions': 36, 'prime R': 3, 'passes leading r conditions': 0, 'nonnegative discriminant': 3}
+REAL NONCOLLIDING ((293, -42), (2, -1), (3070405268, 1535227233), (5, 4)) norms (87613, 5, 11784311166706988113, 41) at r False nonsquare mod [11]
+CONSTRUCT (2, -1) (5, 4) (2, 2) {'primitive P directions': 6, 'prime P': 2, 'primitive R directions': 36, 'prime R': 3, 'passes leading r conditions': 0, 'nonnegative discriminant': 3}
+REAL NONCOLLIDING ((53, -12), (2, -1), (6925191, 3590036), (5, -4)) norms (2953, 5, 60846628867777, 41) at r False nonsquare mod [19, 31]
+CONSTRUCT (2, -1) (5, -4) (2, 2) {'primitive P directions': 10, 'prime P': 4, 'primitive R directions': 70, 'prime R': 4, 'passes leading r conditions': 0, 'nonnegative discriminant': 4}
+CONSTRUCT (3, 2) (4, 1) (2, 2) {'primitive P directions': 0}
+CONSTRUCT (3, 2) (4, -1) (2, 2) {'primitive P directions': 0}
+CONSTRUCT (3, -2) (4, 1) (2, 2) {'primitive P directions': 0}
+CONSTRUCT (3, -2) (4, -1) (2, 2) {'primitive P directions': 0}
+CONSTRUCT (3, 2) (5, 4) (2, 2) {'primitive P directions': 0}
+CONSTRUCT (3, 2) (5, -4) (2, 2) {'primitive P directions': 0}
+CONSTRUCT (3, -2) (5, 4) (2, 2) {'primitive P directions': 0}
+CONSTRUCT (3, -2) (5, -4) (2, 2) {'primitive P directions': 0}
+REAL NONCOLLIDING ((233, 38), (5, 2), (535034173, -215498212), (4, 1)) norms (55733, 29, 332701045652990873, 17) at r False nonsquare mod [31]
+CONSTRUCT (5, 2) (4, 1) (2, 2) {'primitive P directions': 10, 'prime P': 3, 'primitive R directions': 50, 'prime R': 1, 'passes leading r conditions': 0, 'nonnegative discriminant': 1}
+CONSTRUCT (5, 2) (4, -1) (2, 2) {'primitive P directions': 9, 'prime P': 1, 'primitive R directions': 18}
+CONSTRUCT (5, -2) (4, 1) (2, 2) {'primitive P directions': 9, 'prime P': 1, 'primitive R directions': 18}
+REAL NONCOLLIDING ((233, -38), (5, -2), (535034173, 215498212), (4, -1)) norms (55733, 29, 332701045652990873, 17) at r False nonsquare mod [31]
+CONSTRUCT (5, -2) (4, -1) (2, 2) {'primitive P directions': 10, 'prime P': 3, 'primitive R directions': 50, 'prime R': 1, 'passes leading r conditions': 0, 'nonnegative discriminant': 1}
+REAL NONCOLLIDING ((1717, -882), (5, 2), (4787303437876, -1914914281479), (5, 4)) norms (3726013, 29, 26585170911711603433818817, 41) at r False nonsquare mod [7, 19]
+CONSTRUCT (5, 2) (5, 4) (2, 2) {'primitive P directions': 11, 'prime P': 3, 'primitive R directions': 54, 'prime R': 3, 'passes leading r conditions': 0, 'nonnegative discriminant': 3}
+REAL NONCOLLIDING ((2554, 2295), (5, 2), (47931967303864, -19172790523821), (5, -4)) norms (11789941, 29, 2665069386089007868877770537, 41) at r False nonsquare mod [31, 43]
+CONSTRUCT (5, 2) (5, -4) (2, 2) {'primitive P directions': 10, 'prime P': 3, 'primitive R directions': 58, 'prime R': 1, 'passes leading r conditions': 0, 'nonnegative discriminant': 1}
+REAL NONCOLLIDING ((2554, -2295), (5, -2), (47931967303864, 19172790523821), (5, 4)) norms (11789941, 29, 2665069386089007868877770537, 41) at r False nonsquare mod [31, 43]
+CONSTRUCT (5, -2) (5, 4) (2, 2) {'primitive P directions': 10, 'prime P': 3, 'primitive R directions': 58, 'prime R': 1, 'passes leading r conditions': 0, 'nonnegative discriminant': 1}
+REAL NONCOLLIDING ((1717, 882), (5, -2), (4787303437876, 1914914281479), (5, -4)) norms (3726013, 29, 26585170911711603433818817, 41) at r False nonsquare mod [7, 19]
+CONSTRUCT (5, -2) (5, -4) (2, 2) {'primitive P directions': 11, 'prime P': 3, 'primitive R directions': 54, 'prime R': 3, 'passes leading r conditions': 0, 'nonnegative discriminant': 3}

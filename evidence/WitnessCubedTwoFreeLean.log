@@ -1,0 +1,17 @@
+'MagicSquareCenter.Witness.CubedTwoFree.rawWord_eq' depends on axioms: [propext]
+'MagicSquareCenter.Witness.CubedTwoFree.oriented_word' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.orient_projection' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.projected_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.linear_stripped' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.stripped_determinant_quadratic' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.double_identity_areas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.double_identity_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.excluded_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.physical_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CubedTwoFree.recovery_control' depends on axioms: [propext, Classical.choice, Quot.sound]

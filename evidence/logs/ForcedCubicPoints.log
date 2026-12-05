@@ -1,0 +1,5 @@
+'ForcedCubicPoints.six_marked_abscissae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedCubicPoints.four_siblings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedCubicPoints.markedX_injective_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedCubicPoints.four_siblings_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedCubicPoints.markedX_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+F19 ordered classes 25: sum=13, difference=13, both=9
+F19 ordered classes 16: sum=4, difference=4, both=0
+e=65 unsigned buckets from Gaussian factors: {0: 0, 3: 2, 4: 2}
+e=65 distinct complete corner pairs with admissible geometry: observed=0, unstratified mean=22773/7700
+e=65 q=1 geometries=7591 full slots=4
+  expected counts 6..9: 6=895738/175595 7=7537863/19315450 8=15182/877975 9=7591/38630900
+e=65 q=19 geometries=7591 full slots=4
+  expected counts 6..9: 6=4361053/918540 7=92/405 8=0 9=0
+e=425 q=1, expected 6..9: 6=3.8118964 7=0.065379966 8=0.00068875587 9=3.7029886e-06
+e=425 q=19, expected 6..9: 6=4.2766306 7=0.092221338 8=0.0015022973 9=1.2767103e-05
+Euler product sigma=11/8, 2177 factors through 42000, including tail < 6.978E+4
+Euler product sigma=23/16, 2177 factors through 42000, including tail < 9.287E+3
+Euler product sigma=3/2, 2177 factors through 42000, including tail < 2.120E+3
+selected sigma for 5000000000000: 23/16
+model tail e >= 5000000000000, q=1: <= 3.206E-28
+model tail e >= 5000000000000, q=19: <= 1.158E-25
+selected sigma for 1000000000000000: 11/8
+model tail e >= 1000000000000000, q=1: <= 3.532E-34
+model tail e >= 1000000000000000, q=19: <= 1.275E-31

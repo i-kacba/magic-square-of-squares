@@ -1,0 +1,24 @@
+lean/MagicSquareResearch/WitnessCubedSquaredFour.lean:84:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessCubedSquaredFour.lean:89:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessCubedSquaredFour.lean:94:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessCubedSquaredFour.lean:99:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.Witness.CubedSquaredFour.excluded_mod43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CubedSquaredFour.projected_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CubedSquaredFour.deeper_corner_dvd' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.CubedSquaredFour.determinant_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CubedSquaredFour.same_generator_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CubedSquaredFour.secant_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CubedSquaredFour.secant_from_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CubedSquaredFour.no_exceptional_secants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

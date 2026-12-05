@@ -1,0 +1,3 @@
+'MagicSquareCircleAxis.euclid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleAxis.axis_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleAxis.normalized_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

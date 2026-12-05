@@ -1,0 +1,14 @@
+f6dad0cb1a57baf4a229457df3beb6fa4d213017c5e2bb75921ff9798126f0ae  EFECoordinateRankSelmer.py
+PARI class invariants, conditional []
+S-unit generators, including -1 33
+rank of norm constraints 4
+good prime 7 cycle type (1, 9, 9, 9) rank 6 differential character rows ['0x17836440', '0x696dc676', '0x17f439dc6']
+good prime 43 cycle type (1, 9, 9, 9) rank 8 differential character rows ['0xaadea546', '0x1896a6446', '0x2218fef0']
+good prime 53 cycle type (7, 7, 7, 7) rank 10 differential character rows ['0x194a538b2', '0x11f6fe434', '0x8bb5dc86']
+good prime 89 cycle type (7, 7, 7, 7) rank 12 differential character rows ['0x1db95d310', '0x1533e8b82', '0x88d55892']
+good prime 101 cycle type (7, 7, 7, 7) rank 14 differential character rows ['0x17910c292', '0x4a058040', '0xcb6a42d2']
+good prime 127 cycle type (1, 9, 9, 9) rank 16 differential character rows ['0x8cf8ff40', '0x77618140', '0x23441f0']
+good prime 137 cycle type (1, 9, 9, 9) rank 18 differential character rows ['0x1140910b0', '0x163910db4', '0x77e61d04']
+good prime 139 cycle type (1, 9, 9, 9) rank 20 differential character rows ['0xaa739fd6', '0x198fe9bb0', '0x1cb213b96']
+good prime 151 cycle type (1, 9, 9, 9) rank 22 differential character rows ['0x110b18426', '0x109d28dc0', '0x118ce3616']
+candidate upper dimension modulo scalars 6

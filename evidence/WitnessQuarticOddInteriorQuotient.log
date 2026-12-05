@@ -1,0 +1,3 @@
+LAYOUTS 1536 orbits 192 sizes {8: 192}
+QUOTIENT ((7, 8, 0, 8), (1, 1, -1, -1), (1, -1, -1, -1)) H u**7 - 50*u**6 + 4436*u**5 - 103912*u**4 + 1079856*u**3 - 5339488*u**2 + 12325312*u - 10653568
+QUOTIENT RANGE 4096 {'coprime fractions': 2550010, 'residue survivors': 184}

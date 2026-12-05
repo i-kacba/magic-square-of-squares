@@ -1,0 +1,3 @@
+'MagicSquareLiterature.offsets65_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareLiterature.published_hourglass_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareLiterature.single_modulus_control' depends on axioms: [propext, Classical.choice, Quot.sound]

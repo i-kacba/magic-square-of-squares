@@ -1,0 +1,1 @@
+'MagicSquares.Witness.EdgeSieve.two_classes_cover_every_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

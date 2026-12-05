@@ -1,0 +1,10 @@
+lean/MagicSquareResearch/ThreePrimeStageFour.lean:29:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeStageFour.lean:31:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.StageFour.stage_four_count' does not depend on any axioms
+'ThreePrimeResidual.StageFour.stage_four_no_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageFour.stage_four_excludes_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageFour.certified_square_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]

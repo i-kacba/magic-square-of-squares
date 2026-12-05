@@ -1,0 +1,5 @@
+lean/MagicSquareResearch/ThreePrimeResidualAuditStageOneNamedCorner.lean:164:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.AuditStageOne.named_corner_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.AuditStageOne.named_offset_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

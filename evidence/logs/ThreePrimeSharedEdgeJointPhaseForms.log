@@ -1,0 +1,19 @@
+'ThreePrimeResidual.SharedEdge.JointPhase.evaluate_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.canonical_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.corner_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.edge_same_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.edge_opposite_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.edge_matched_same_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.opposite_matched_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.opposite_mismatched_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointPhase.same_mismatched_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,172 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarFreeLine.lean:66:20: warning: This simp argument is unused:
+  t
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [conjugate, offset, ← star_pow, Zsqrtd.im_star]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.CubedContent.SingleStar.primitive_line_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.free_line_of_layout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.free_line_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarLastCorner.lean:64:51: error: unsolved goals
+case false.false
+R : Type u_1
+inst✝ : CommRing R
+f : G →+* R
+D : PrimeWords
+x y : R
+hx : x * f (star D.a) ^ 2 = f D.a ^ 2
+hy : y * f (star D.b) ^ 2 = f D.b ^ 2
+σ : Fin 4 → Bool
+j : Fin 4
+E :
+  f (if false = true then star (stripFree D code.indices true j) else stripFree D code.indices true j) =
+    f (base D) * monomial false x y j
+t : σ j = false
+⊢ f (stripFree D code.indices true j) = f (base D) * monomial false x y j
+
+case false.true
+R : Type u_1
+inst✝ : CommRing R
+f : G →+* R
+D : PrimeWords
+x y : R
+hx : x * f (star D.a) ^ 2 = f D.a ^ 2
+hy : y * f (star D.b) ^ 2 = f D.b ^ 2
+σ : Fin 4 → Bool
+j : Fin 4
+E :
+  f (if false = true then star (stripFree D code.indices true j) else stripFree D code.indices true j) =
+    f (base D) * monomial false x y j
+t : σ j = true
+⊢ f (stripFree D code.indices true j) = f (base D) * monomial false x y j
+
+case true.false
+R : Type u_1
+inst✝ : CommRing R
+f : G →+* R
+D : PrimeWords
+x y : R
+hx : x * f (star D.a) ^ 2 = f D.a ^ 2
+hy : y * f (star D.b) ^ 2 = f D.b ^ 2
+σ : Fin 4 → Bool
+j : Fin 4
+E :
+  f (if true = true then star (stripFree D code.indices true j) else stripFree D code.indices true j) =
+    f (base D) * monomial true x y j
+t : σ j = false
+⊢ f (star (stripFree D code.indices true j)) = f (base D) * monomial true x y j
+
+case true.true
+R : Type u_1
+inst✝ : CommRing R
+f : G →+* R
+D : PrimeWords
+x y : R
+hx : x * f (star D.a) ^ 2 = f D.a ^ 2
+hy : y * f (star D.b) ^ 2 = f D.b ^ 2
+σ : Fin 4 → Bool
+j : Fin 4
+E :
+  f (if true = true then star (stripFree D code.indices true j) else stripFree D code.indices true j) =
+    f (base D) * monomial true x y j
+t : σ j = true
+⊢ f (star (stripFree D code.indices true j)) = f (base D) * monomial true x y j
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarLastCorner.lean:67:46: warning: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [signedFree, signedG, signs, t, star_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarLastCorner.lean:81:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarLastCorner.lean:171:20: error: don't know how to synthesize implicit argument `c`
+  @eliminate_star_phase (ZMod ((D.r ^ 2) ^ 2)) (ZMod.commRing ((D.r ^ 2) ^ 2)) (u ^ 2) (v ^ 2) (signs σ 0) (signs σ 1)
+    ?m.952 (signs σ 3) (IsUnit.pow 2 vp) ?m.959 ?m.960 ?m.961
+context:
+D : PrimeWords
+σ : Fin 4 → Bool
+line : FitsFreeLine D code.indices true σ
+R : Type := ⋯
+f : G →+* R
+E : f (errors (signedFree D code.indices true σ)).1 = 0
+F : f (errors (signedFree D code.indices true σ)).2 = 0
+ca : (D.r ^ 2).Coprime D.p
+cb : (D.r ^ 2).Coprime D.q
+au : IsUnit (f D.a)
+bu : IsUnit (f D.b)
+a : (ZMod ((D.r ^ 2) ^ 2))ˣ
+A : ↑a = f (star D.a)
+b : (ZMod ((D.r ^ 2) ^ 2))ˣ
+B : ↑b = f (star D.b)
+u : R := ⋯
+v : R := ⋯
+up : IsUnit u
+vp : IsUnit v
+hx : u ^ 2 * f (star D.a) ^ 2 = f D.a ^ 2
+hy : v ^ 2 * f (star D.b) ^ 2 = f D.b ^ 2
+H : ∀ (j : Fin 4), f (signedFree D code.indices true σ j) = f (base D) * (signs σ j * monomial false (u ^ 2) (v ^ 2) j)
+W : Fin 4 → G := ⋯
+E' : f (base D) * (signs σ 2 * (u ^ 2) ^ 6 * v ^ 2 - signs σ 0 * (u ^ 2) ^ 5 * (v ^ 2) ^ 2 - signs σ 1) = 0
+F' : f (base D) * (signs σ 3 * (v ^ 2) ^ 2 - signs σ 0 * (u ^ 2) ^ 5 * (v ^ 2) ^ 2 + signs σ 1) = 0
+unit : IsUnit (f (base D))
+⊢ ZMod ((D.r ^ 2) ^ 2)
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarLastCorner.lean:135:55: error: unsolved goals
+D : PrimeWords
+σ : Fin 4 → Bool
+line : FitsFreeLine D code.indices true σ
+R : Type := ZMod ((D.r ^ 2) ^ 2)
+f : G →+* R
+E : f (errors (signedFree D code.indices true σ)).1 = 0
+F : f (errors (signedFree D code.indices true σ)).2 = 0
+ca : (D.r ^ 2).Coprime D.p
+cb : (D.r ^ 2).Coprime D.q
+au : IsUnit (f D.a)
+bu : IsUnit (f D.b)
+a : (ZMod ((D.r ^ 2) ^ 2))ˣ
+A : ↑a = f (star D.a)
+b : (ZMod ((D.r ^ 2) ^ 2))ˣ
+B : ↑b = f (star D.b)
+u : R := f D.a * ↑a⁻¹
+v : R := f D.b * ↑b⁻¹
+up : IsUnit u
+vp : IsUnit v
+hx : u ^ 2 * f (star D.a) ^ 2 = f D.a ^ 2
+hy : v ^ 2 * f (star D.b) ^ 2 = f D.b ^ 2
+H : ∀ (j : Fin 4), f (signedFree D code.indices true σ j) = f (base D) * (signs σ j * monomial false (u ^ 2) (v ^ 2) j)
+W : Fin 4 → G := signedFree D code.indices true σ
+E' : f (base D) * (signs σ 2 * (u ^ 2) ^ 6 * v ^ 2 - signs σ 0 * (u ^ 2) ^ 5 * (v ^ 2) ^ 2 - signs σ 1) = 0
+F' : f (base D) * (signs σ 3 * (v ^ 2) ^ 2 - signs σ 0 * (u ^ 2) ^ 5 * (v ^ 2) ^ 2 + signs σ 1) = 0
+unit : IsUnit (f (base D))
+⊢ let R := ZMod ((D.r ^ 2) ^ 2);
+  ∃ u v,
+    IsUnit u ∧
+      IsUnit v ∧
+        (signs σ 0 * (u ^ 2) ^ 5 - signs σ 3) * (u ^ 2) ^ 12 = signs σ 1 * (2 * signs σ 0 * (u ^ 2) ^ 5 - signs σ 3) ^ 2
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarLastCorner.lean:185:37: warning: Variable name `lines` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lines
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ThreePrimeResidual.CubedContent.SingleStar.LastCorner.determinant_iff_curve' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.LastCorner.eliminate_star_phase' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.LastCorner.free_prime_equation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.SingleStar.LastCorner.square_corner_curve' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

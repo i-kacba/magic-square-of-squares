@@ -1,0 +1,21 @@
+DIRECTIONS (2, 11) (2, -1) (-34012920906076612500000, 4514868573891974218750, 0) ((0, 1), (32125393, 242017776))
+GRID (2, 11) (2, -1) (125, 5, 15625, 625) (32125393, 242017776) (164833, 354144) (14551915228366851806640625, 126531660556793212890625, 28977298796176910400390625, 28977298796176910400390625, 14551915228366851806640625, 126531660556793212890625, 126531660556793212890625, 28977298796176910400390625, 14551915228366851806640625) (3814697265625, 355712890625, 5383056640625, 5383056640625, 3814697265625, 355712890625, 355712890625, 5383056640625, 3814697265625)
+CONTROL ((3, 0, 0, 4), (3, 0, 0, 0), (1, 1, -1, 1), (1, 1, 1, 1)) (1, 1, -1, 1) rank 24 {'rational fibres': 1, 'rational directions': 2, 'Q trivial norm': 1, 'degenerate grids': 1}
+PROFILE ((3, 0, 0, 4), (3, 0, 0, 0), (1, 1, -1, 1), (1, 1, 1, 1)) (1, 1, 1, 1) rank 24
+Q CHART (4, 1) 17 i mod q^3 1985 slopes mod q^2 [15, 37, 77, 125, 164, 212, 252, 274]
+LIVE (715, -422) (4, 1) (689309, 17) p targets (267721096568, 242502275) q^3 (8, 2, 4, (4335, 582, 4, 3753)) fourth directions {256: ((1, 24), (1, 176)), 3: ((1, 0), (1, 0)), 5: ((1, 0), (1, 0)), 7: ((0, 1), (0, 1)), 11: ((1, 0), (1, 5)), 13: ((1, 0), (1, 4)), 19: ((1, 0), (1, 2)), 23: ((0, 1), (0, 1)), 29: ((1, 0), (1, 11)), 31: ((1, 0), (1, 30))} certificate primes (83, 103, 127, 131, 139, 151, 179, 191, 239) quad (-221934163712201447693619978980722631991777973541861962800, 941283840812262939934545503227621775590473549405631092866, 553938525013318089724845710547109205065973689344783762240)
+RESULT (4, 1) 17 x range (2, 1024) {'prime P with q^2 condition': 3074, 'q^3 unit fourth conditions': 730, 'first local rejection 13': 30, 'first local rejection 7': 198, 'first local rejection 11': 132, 'first local rejection 19': 23, 'first local rejection 23': 9}
+Q CHART (4, -1) 17 i mod q^3 2928 slopes mod q^2 [15, 37, 77, 125, 164, 212, 252, 274]
+RESULT (4, -1) 17 x range (2, 1024) {'prime P with q^2 condition': 3074, 'q^3 unit fourth conditions': 730}
+Q CHART (9, 4) 97 i mod q^3 805122 slopes mod q^2 [352, 832, 1684, 2160, 7249, 7725, 8577, 9057]
+RESULT (9, 4) 97 x range (2, 1024) {'prime P with q^2 condition': 90, 'q^3 unit fourth conditions': 28}
+Q CHART (9, -4) 97 i mod q^3 107551 slopes mod q^2 [352, 832, 1684, 2160, 7249, 7725, 8577, 9057]
+RESULT (9, -4) 97 x range (2, 1024) {'prime P with q^2 condition': 90, 'q^3 unit fourth conditions': 28}
+Q CHART (8, 7) 113 i mod q^3 1010461 slopes mod q^2 [1576, 1888, 2171, 5631, 7138, 10598, 10881, 11193]
+RESULT (8, 7) 113 x range (2, 1024) {'prime P with q^2 condition': 66, 'q^3 unit fourth conditions': 18}
+Q CHART (8, -7) 113 i mod q^3 432436 slopes mod q^2 [1576, 1888, 2171, 5631, 7138, 10598, 10881, 11193]
+RESULT (8, -7) 113 x range (2, 1024) {'prime P with q^2 condition': 66, 'q^3 unit fourth conditions': 18}
+Q CHART (12, 7) 193 i mod q^3 3394758 slopes mod q^2 [996, 2689, 5348, 7037, 30212, 31901, 34560, 36253]
+RESULT (12, 7) 193 x range (2, 1024) {'prime P with q^2 condition': 20, 'q^3 unit fourth conditions': 10}
+Q CHART (12, -7) 193 i mod q^3 3794299 slopes mod q^2 [996, 2689, 5348, 7037, 30212, 31901, 34560, 36253]
+RESULT (12, -7) 193 x range (2, 1024) {'prime P with q^2 condition': 20, 'q^3 unit fourth conditions': 10}

@@ -1,0 +1,2 @@
+'MagicSquareCenter.PhaseRelations.columnWords_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.corner_edge_not_in_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

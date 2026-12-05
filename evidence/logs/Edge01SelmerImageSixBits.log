@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.last_coordinate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageRational.first_projection_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

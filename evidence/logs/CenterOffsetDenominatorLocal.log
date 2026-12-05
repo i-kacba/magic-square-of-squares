@@ -1,0 +1,3 @@
+'MagicSquareCenter.OffsetDenominator.offset_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetDenominator.stripped_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetDenominator.coordinates_of_one_side' depends on axioms: [propext, Classical.choice, Quot.sound]

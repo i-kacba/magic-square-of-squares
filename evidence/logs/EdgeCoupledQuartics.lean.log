@@ -1,0 +1,7 @@
+'MagicSquares.Witness.EdgeSieve.coupled_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.coupled_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.coupled_common_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.coupled_denominator_fourth_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.coupled_collision_signs' depends on axioms: [propext, Classical.choice, Quot.sound]

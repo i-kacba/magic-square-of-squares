@@ -1,0 +1,5 @@
+'ThreePrimeResidual.EFEScaled.scaledColumn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.stripped_eq_of_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.candidate_of_scaled_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.depthFiber_subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.finite_centers_at_phases' depends on axioms: [propext, Classical.choice, Quot.sound]

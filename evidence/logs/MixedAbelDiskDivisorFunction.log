@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelDiskDivisor.restrict_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.restrictFunction_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

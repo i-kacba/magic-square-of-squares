@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedKummerRelative.principal_factor_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerRelative.mumford_beta_squareclass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedKummerRelative.polynomial_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerRelative.mumford_beta' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+lean/MagicSquareResearch/EdgeFiniteCollisionLocus.lean:36:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquares.Witness.EdgeSieve.FinitePole.Coordinates.collision_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.FinitePole.Coordinates.collision_iff_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.FinitePole.exists_edge_iff_off_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.FinitePole.Coordinates.automatic_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.FinitePole.exists_edge_iff_noncollision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

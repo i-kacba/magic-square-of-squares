@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.doubles_finiteIndex_of_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.fg_of_power_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

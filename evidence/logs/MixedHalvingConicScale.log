@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedHalvingConic.halving_identity_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedHalvingConic.doubles_of_conic_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

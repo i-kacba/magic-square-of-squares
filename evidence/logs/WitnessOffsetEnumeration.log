@@ -1,0 +1,2 @@
+'MagicSquares.Witness.offset_mem_gaussian_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.no_quartet_of_complete_scan' depends on axioms: [propext, Classical.choice, Quot.sound]

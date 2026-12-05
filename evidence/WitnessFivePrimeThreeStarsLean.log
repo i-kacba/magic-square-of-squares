@@ -1,0 +1,45 @@
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:69:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:78:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:133:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:135:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:157:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:159:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:236:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeThreeStars.lean:306:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.Witness.FivePrimeThreeStars.excluded_small_41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.inverse_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.distinct_row_types' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.reduced_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.control_aligned' depends on axioms: [propext]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.excluded_catalogue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.first_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.second_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.unflipped_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeThreeStars.unflipped_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

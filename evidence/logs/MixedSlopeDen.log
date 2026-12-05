@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/MixedSlopeDen.lean:49:4: warning: Unused tactic linter: `push_cast at F` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MagicSquareCenter.SquarefreeDoublePair.mixed_slope_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.mixed_slope_den_of_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

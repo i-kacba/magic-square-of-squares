@@ -1,0 +1,29 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentNormalize.lean:25:36: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [conjugate, B, star_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentNormalize.lean:25:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentNormalize.lean:32:38: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [conjugate, offset, ← star_pow, Zsqrtd.im_star]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeCubedContentNormalize.lean:114:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentNormalize.lean:116:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.CubedContent.swapColumns_fits' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.exchangeLower_fits' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.flipLower_fits' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.indices_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.flipColumns_fits' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.normalize_first' depends on axioms: [propext, Classical.choice, Quot.sound]

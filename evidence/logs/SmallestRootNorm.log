@@ -1,0 +1,5 @@
+# the verification machine: lake build +MagicSquareResearch.SmallestRootNorm
+# Exit status: 0
+'MagicSquareCenter.SmallestRootNorm.three_progression_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SmallestRootNorm.opposite_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SmallestRootNorm.grid_smallest_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

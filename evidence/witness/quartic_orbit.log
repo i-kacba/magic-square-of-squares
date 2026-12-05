@@ -1,0 +1,17 @@
+FIBER 20/21 integral_seed=(441, 12789) range=2..24
+CHECK index=2 h(q)_bits=21 mask=(False, False, False) local_small=False local_two=False regular=[73]
+EXPLICIT index=2 x=Fraction(41, 1218) q=Fraction(1681, 1412880) h(q)=1412881
+CHECK index=3 h(q)_bits=46 mask=(False, False, False) local_small=False local_two=False regular=[23]
+EXPLICIT index=3 x=Fraction(1343919, 1481843) q=Fraction(37928483849781, 43917173532980) h(q)=58028338062269
+CHECK index=11 h(q)_bits=618 mask=(False, False, False) local_small=True local_two=False regular=[53, 71, 83]
+CHECK index=19 h(q)_bits=1844 mask=(False, False, False) local_small=True local_two=False regular=[]
+small_prime_indices=[11, 19] q2_indices=[7, 9, 15, 17, 23] joint_indices=[] regular_controls=[(2, [73]), (3, [23]), (11, [53, 71, 83])]
+{(False, False, False): 23, 'above_catalogue': 23}
+FIBER 36/77 integral_seed=(5929, 503965) range=2..24
+CHECK index=2 h(q)_bits=27 mask=(False, False, False) local_small=False local_two=False regular=[]
+EXPLICIT index=2 x=Fraction(4633, 13090) q=Fraction(21464689, 80110800) h(q)=82936561
+CHECK index=3 h(q)_bits=60 mask=(False, False, False) local_small=False local_two=False regular=[23, 43, 53, 61, 71]
+EXPLICIT index=3 x=Fraction(15989711, 149883411) q=Fraction(19686656055491117, 808741328147817156) h(q)=808980902296798645
+CHECK index=9 h(q)_bits=536 mask=(False, False, False) local_small=True local_two=True regular=[23, 67, 71]
+small_prime_indices=[9] q2_indices=[7, 9, 15, 17, 23] joint_indices=[9] regular_controls=[(3, [23, 43, 53, 61, 71]), (9, [23, 67, 71])]
+{(False, False, False): 23, 'above_catalogue': 23}

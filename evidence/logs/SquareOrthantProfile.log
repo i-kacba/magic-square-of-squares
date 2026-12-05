@@ -1,0 +1,6 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9661d43c0e7e6ab1d0fe11871f50a9b58f182241755ffd98403d27b43d628b29  SquareOrthant.lean
+0baaa46c12cd28ec98fcec505f2469bb4391fdfd062ab1306b7e021a4c5a0a7a  SquareOrthantProfile.lean
+'SquareOrthant.row_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareOrthant.coherent_of_profile_1112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareOrthant.physical_profile_1112_not_in_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

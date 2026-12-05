@@ -1,0 +1,8 @@
+2ba750e7e80f11b47536e2fcbb5292e7de17c04f4d6e7476c3c05a34823426e7  MixedCantorGeometry.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedCantorGeometry.classOf_branch_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorGeometry.classOf_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorGeometry.classOf_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorGeometry.affine_cantor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedCantorGeometry.eleven_class' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelGlobalResidue.line_residue_sum_of_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.line_residue_sum_splittingField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

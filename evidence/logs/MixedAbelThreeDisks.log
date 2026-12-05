@@ -1,0 +1,5 @@
+'MagicSquareCenter.MixedAbelRelation.disk_uniqueness_of_three_disks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelRelation.primitive_combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelRelation.period_of_three_disks' depends on axioms: [propext, Classical.choice, Quot.sound]

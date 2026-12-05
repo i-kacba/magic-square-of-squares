@@ -1,0 +1,13 @@
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.quadratic_branches_nonsplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.model_constants' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.collision_images' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.maps_to_genus_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeGenusTwo.edge_collision_of_quotient_statement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

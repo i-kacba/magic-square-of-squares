@@ -1,0 +1,10 @@
+'MagicSquareCenter.TripleLightQuinticQuotient.weierstrass_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.to_weierstrass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.from_weierstrass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.endpoint_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.primitive_square_control' depends on axioms: [propext]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.prime_pair_gcd_control' depends on axioms: [propext]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.fourth_powers_only_401' depends on axioms: [propext,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.local_survivor_113' depends on axioms: [propext,
+ Quot.sound]

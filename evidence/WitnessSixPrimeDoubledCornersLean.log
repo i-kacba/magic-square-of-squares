@@ -1,0 +1,58 @@
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:63:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:85:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:87:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:109:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:111:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:266:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:278:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeDoubledCorners.lean:323:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.crt_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.primitive_fourth_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.first_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.second_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.first_corner_cube' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.second_corner_cube' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.no_all_plus_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.edge_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.composite_coordinate_example' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.distinct_row_types' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.full_rank_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.section_needed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.sample_excluded_split_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.control_aligned' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeDoubledCorners.control_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

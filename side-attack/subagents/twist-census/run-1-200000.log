@@ -1,0 +1,18 @@
+assigned center block starting 1
+assigned center block starting 16385
+assigned center block starting 32769
+assigned center block starting 49153
+assigned center block starting 65537
+assigned center block starting 81921
+assigned center block starting 98305
+assigned center block starting 114689
+assigned center block starting 131073
+assigned center block starting 147457
+assigned center block starting 163841
+assigned center block starting 180225
+assigned center block starting 196609
+completed [1,200000] with 2 hits
+
+real	0m0.686s
+user	0m5.327s
+sys	0m0.010s

@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/EFERungeACFibersExclusion.lean:72:56: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/EFERungeACFibersExclusion.lean:72:56: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ThreePrimeResidual.EFERunge.ACFibers.determinant_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

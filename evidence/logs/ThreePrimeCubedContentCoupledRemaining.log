@@ -1,0 +1,5 @@
+'ThreePrimeResidual.CubedContent.Coupled.catalogue_counts' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.Coupled.catalogue_exact' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.Coupled.remaining_one_star' depends on axioms: [propext]
+'ThreePrimeResidual.CubedContent.Coupled.square_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.square_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

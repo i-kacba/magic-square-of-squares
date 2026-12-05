@@ -1,0 +1,4 @@
+'MagicSquareCenter.EdgeBinaryQuartic.split_merged_linear_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.linear_factor_split_witnesses' depends on axioms: [propext, Quot.sound]

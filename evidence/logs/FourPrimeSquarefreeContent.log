@@ -1,0 +1,8 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.four_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.triple_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.four_frustrated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.aligned_full_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

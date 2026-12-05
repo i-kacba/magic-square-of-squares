@@ -1,0 +1,3 @@
+'BinaryTraceDescent.rational_one_points_of_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.rational_one_of_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.rational_minus_five_of_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

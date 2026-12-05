@@ -1,0 +1,10 @@
+'MagicSquares.Witness.QuarticLattice.independent_direction_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.QuarticLattice.even_sum_formal_group_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.QuarticLattice.even_sum_mem' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.QuarticLattice.torsion_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.QuarticLattice.mod_eight_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.QuarticLattice.maximal_example' depends on axioms: [propext, Classical.choice, Quot.sound]

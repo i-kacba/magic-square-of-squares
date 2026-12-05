@@ -1,0 +1,13 @@
+'MagicSquareCenter.Witness.CoreCrossRatio.cross_of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatio.denominator_no_nonsplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatio.ratio_gap_dvd_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatio.numerator_no_three_mod_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatio.no_fixed_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatio.control_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.CoreCrossRatio.control_ratio' depends on axioms: [propext]

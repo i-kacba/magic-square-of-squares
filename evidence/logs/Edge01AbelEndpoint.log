@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.disk_periods_of_principal_abel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.edge_collision_of_principal_abel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

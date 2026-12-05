@@ -1,0 +1,22 @@
+LOCAL ((((0, 2, -1, -1, 2), Fraction(1, 1)), ((0, 2, 1, 0, 1), Fraction(-1, 1))), (((2, 0, 1, -1, 0), Fraction(-1, 1)), ((2, 0, -1, -2, 1), Fraction(1, 1))), (((-1, 1, 0, 1, 2), Fraction(1, 1)), ((1, -1, 0, 0, 1), Fraction(-1, 1))), (((1, 1, 1, 0, 2), Fraction(1, 1)), ((1, -1, 0, 0, 1), Fraction(-2, 1))), (((-1, -1, 1, 2, 0), Fraction(1, 1)), ((1, -1, 2, 1, 0), Fraction(-2, 1)))) LOG WEIGHTS (15, 15, 12, 20, 20)
+PROFILE ((0, 1, 1, -1), (0, 1, -1, 1), (1, 0, 1, 1), (1, -1, 0, 1), (1, 1, -1, 0)) projection signs (1, 1, 1, -1)
+CONTROL (3, -2) (-9, -46) (-119, -120) (5, 12) (5, 12) S^4 (-239, -28560) roots (23298085122481, 23492229034079, 23102309749441, 23102309749441, 23298085122481, 23492229034079, 23492229034079, 23102309749441, 23298085122481) line sum 1628402311123111538314786083 {'degenerate grid': 1}
+SECTION (2, 1) (3, 2) (8, 3) degree 8 degree and multiplicity [(8, 1)] axis False real noncolliding intervals [((-4/3, -5/4), 1), ((-5/4, -1), 1), ((0, 1/6), 1), ((1/6, 1/5), 1), ((1/2, 1), 1), ((1, 2), 1), ((2, 3), 1), ((4, 5), 1)] local obstructing primes [31, 59, 103]
+SECTION (2, 1) (3, 2) (10, 1) degree 8 degree and multiplicity [(8, 1)] axis False real noncolliding intervals [((-9, -8), 1), ((-2, -1), 1), ((-1, 0), 1), ((0, 1/2), 1), ((1/2, 2/3), 1), ((2/3, 1), 1), ((1, 2), 1), ((13, 14), 1)] local obstructing primes [43, 71, 79, 103, 127]
+SECTION (2, 1) (3, 2) (11, 4) degree 8 degree and multiplicity [(8, 1)] axis False real noncolliding intervals [((-5/4, -6/5), 1), ((-6/5, -1), 1), ((0, 1/5), 1), ((1/5, 1/4), 1), ((1/2, 1), 1), ((1, 2), 1), ((2, 3), 1), ((4, 5), 1)] local obstructing primes [23, 31, 59, 71, 79, 103]
+LOCAL ((((0, 2, -1, -1, 2), Fraction(1, 1)), ((0, 2, 1, 0, 1), Fraction(-1, 1))), (((2, 0, 1, -1, 0), Fraction(-1, 1)), ((2, 0, -1, -2, 1), Fraction(1, 1))), (((-1, 1, 0, 1, 2), Fraction(1, 1)), ((1, -1, 0, 0, 1), Fraction(-1, 1))), (((1, 1, 1, 0, 2), Fraction(1, 1)), ((1, -1, 0, 0, 1), Fraction(-2, 1))), (((-1, -1, 1, 2, 0), Fraction(1, 1)), ((1, -1, 2, 1, 0), Fraction(-2, 1)))) LOG WEIGHTS (15, 15, 12, 20, 20)
+PROFILE ((0, 1, 1, -1), (0, 1, -1, 1), (1, 0, 1, 1), (1, -1, 0, 1), (1, 1, -1, 0)) projection signs (1, 1, 1, -1)
+CONTROL (3, -2) (-9, -46) (-119, -120) (5, 12) (5, 12) S^4 (-239, -28560) roots (23298085122481, 23492229034079, 23102309749441, 23102309749441, 23298085122481, 23492229034079, 23492229034079, 23102309749441, 23298085122481) line sum 1628402311123111538314786083 {'degenerate grid': 1}
+INVERSION WORD (-1, 1, 0, 0, -1) target -1
+INVERSE 5 13 T real <= 64 {'oriented T': 2736, 'inverted prime R': 40, 'oriented R': 80}
+INVERSE 5 17 T real <= 64 {'oriented T': 2736, 'inverted prime R': 38, 'oriented R': 76}
+INVERSE 5 29 T real <= 64 {'oriented T': 2736, 'inverted prime R': 56, 'oriented R': 112}
+INVERSE 13 5 T real <= 64 {'oriented T': 2736, 'inverted prime R': 40, 'oriented R': 80}
+INVERSE 13 17 T real <= 64 {'oriented T': 2736, 'inverted prime R': 310, 'oriented R': 620}
+INVERSE 13 29 T real <= 64 {'oriented T': 2736, 'inverted prime R': 292, 'oriented R': 584}
+INVERSE 17 5 T real <= 64 {'oriented T': 2736, 'inverted prime R': 38, 'oriented R': 76}
+INVERSE 17 13 T real <= 64 {'oriented T': 2736, 'inverted prime R': 310, 'oriented R': 620}
+INVERSE 17 29 T real <= 64 {'oriented T': 2736, 'inverted prime R': 308, 'oriented R': 616}
+INVERSE 29 5 T real <= 64 {'oriented T': 2736, 'inverted prime R': 56, 'oriented R': 112}
+INVERSE 29 13 T real <= 64 {'oriented T': 2736, 'inverted prime R': 292, 'oriented R': 584}
+INVERSE 29 17 T real <= 64 {'oriented T': 2736, 'inverted prime R': 308, 'oriented R': 616}

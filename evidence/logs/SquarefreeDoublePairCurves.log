@@ -1,0 +1,5 @@
+'MagicSquareCenter.SquarefreeDoublePair.corner_curve_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.edge_curve_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.mixed_of_curve_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

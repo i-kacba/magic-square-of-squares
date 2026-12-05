@@ -1,0 +1,2 @@
+'ThreePrimeResidual.Physical.physical_row_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.projectively_separated' depends on axioms: [propext]

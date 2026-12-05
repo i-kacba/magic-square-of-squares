@@ -1,0 +1,5 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.scaled_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.monicModel_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.scaled_residue_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

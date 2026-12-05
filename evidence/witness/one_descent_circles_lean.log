@@ -1,0 +1,11 @@
+'MagicSquares.Witness.OneDescent.circle_pair_from_three_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.OneDescent.second_pair_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.edge_square_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.tangent_square_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.forced_first_pair_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.OneDescent.second_pair_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OneDescent.circle_grid_lines' depends on axioms: [propext, Classical.choice, Quot.sound]

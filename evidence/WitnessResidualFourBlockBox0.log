@@ -1,0 +1,2 @@
+BATCH 2 16 16 first ((11, 8), (12, 11), (13, 4), (13, 6), (14, 3), (14, 13), (16, 3), (16, 7), (16, 15)) second count 50
+FINAL 2 16 16 {'excluded norm pair': 140, 'norm pair': 310, 'forms': 238080, 'no rational direction': 119040, 'rational form': 119040, 'rational third direction': 238080, 'unique third norm not fourth': 34720}

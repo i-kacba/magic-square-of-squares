@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageReal.chart_allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageReal.etaleEvaluation_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

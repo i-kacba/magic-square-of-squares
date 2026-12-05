@@ -1,0 +1,7 @@
+'MagicSquareCenter.MixedPairHalf.projected_pair_rational_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedPairHalf.negHighRight_rational_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedPairHalf.physical_mixed_positive_tangent_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

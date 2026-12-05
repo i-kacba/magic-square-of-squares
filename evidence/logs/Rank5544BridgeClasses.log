@@ -1,0 +1,1 @@
+'MagicSquareRank5544.other_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

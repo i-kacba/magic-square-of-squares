@@ -1,0 +1,12 @@
+'MagicSquareCenter.MixedAbelSpecialization.liftedChart_generic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.anchor_same_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.zero_disk_specialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.infinity_disk_specialization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+'MagicSquareEdgeCriterion.official_iff_three_products' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelGlobalResidue.finite_pole_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalResidue.infinity_pole_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

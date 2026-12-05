@@ -1,0 +1,14 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SelmerAudit.generators_are_integral_S_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SelmerAudit.valuation_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SelmerAudit.index_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SelmerAudit.no_norm_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SelmerAudit.unit_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SelmerAudit.local_dimensions' depends on axioms: [propext]

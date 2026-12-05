@@ -1,0 +1,4 @@
+'MagicSquareCenter.AllDepthTripleLight.two_half_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.AllDepthTripleLight.physical_two_even_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

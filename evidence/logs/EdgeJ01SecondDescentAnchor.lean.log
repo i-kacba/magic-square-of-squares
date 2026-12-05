@@ -1,0 +1,16 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.anchor_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.anchor_discriminant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.twist_norm_trace' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.anchor_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.twist_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01SecondDescent.anchor_twist_nonsquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

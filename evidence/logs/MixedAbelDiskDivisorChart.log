@@ -1,0 +1,8 @@
+'MagicSquareCenter.MixedAbelDiskDivisor.map_integral_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.map_lifted_chart_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.ordinary_anchor_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.branch_anchor_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

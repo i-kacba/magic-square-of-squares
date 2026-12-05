@@ -1,0 +1,13 @@
+lean/MagicSquareResearch/ThreePrimeBinaryEdgeAlignment.lean:43:4: warning: Unused tactic linter: `change (X 2).im = -(Y 2).im` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeBinaryEdgeAlignment.lean:66:34: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeBinaryEdgeAlignment.lean:68:34: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeBinaryEdgeAlignment.lean:72:2: warning: Unused tactic linter: `push_cast at F0 F1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ThreePrimeResidual.Physical.Binary.edge_alignment' depends on axioms: [propext, Classical.choice, Quot.sound]

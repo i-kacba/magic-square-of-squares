@@ -1,0 +1,7 @@
+lean/MagicSquareResearch/ThreePrimeBinaryLastPhase.lean:51:93: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeBinaryLastPhase.lean:52:106: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.Physical.Binary.Last.phase_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

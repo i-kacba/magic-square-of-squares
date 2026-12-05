@@ -1,0 +1,2 @@
+'ThreePrimeResidual.edge_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.corner_height' depends on axioms: [propext, Classical.choice, Quot.sound]

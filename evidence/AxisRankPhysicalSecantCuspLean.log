@@ -1,0 +1,15 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+95cc6e7f6acf3856dba5251333824de029da2cd7eaeeef09bd1ee763ea47d236  AxisRankPhysicalSecantCusp.lean
+'MagicSquareAxisRankPhysicalSecant.cusp_chart_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.cusp_chart_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.cuspParameterMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.physical_cuspParameterMod_mul_y' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.cusp_coefficient_sum_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.physical_cusp_coefficient_sum_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.physical_cusp_coefficient_sum_dvd_of_killed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

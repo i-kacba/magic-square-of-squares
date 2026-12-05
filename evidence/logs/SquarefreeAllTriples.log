@@ -1,0 +1,6 @@
+'MagicSquareCenter.GaussianWords.squarefree_triple_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.GaussianWords.squarefree_kernel_full_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

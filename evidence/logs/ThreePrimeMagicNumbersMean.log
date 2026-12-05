@@ -1,0 +1,5 @@
+'ThreePrimeResidual.MagicNumbers.fourth_re_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.fourth_re_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.unit_pair_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.mean_power_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.MagicNumbers.mean_sines' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+ba6bf8b80cc90688ed77e62e69b53d3441562e5096c97131e7723257be069f10  MixedMumfordNormalClass.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMumfordNormal.semiClass_of_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedMumfordNormal.exists_integral_class' depends on axioms: [propext, Classical.choice, Quot.sound]

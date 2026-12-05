@@ -1,0 +1,3 @@
+'MagicSquareCenter.AllDepthTripleLight.row_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.AllDepthTripleLight.half_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.AllDepthTripleLight.physical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

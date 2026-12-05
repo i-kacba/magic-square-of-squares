@@ -1,0 +1,11 @@
+lean/MagicSquareResearch/BinaryTraceDescentField.lean:17:64: warning: This simp argument is unused:
+  eval₂_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [poly, cubic, eval₂_add, eval₂_X_pow, eval₂_mul, eval₂_X, eval₂_one, eval₂_ofNat, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BinaryTraceDescent.CubicField.rational_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.CubicField.root_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.CubicField.norm_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.CubicField.rational_basis_discr' depends on axioms: [propext, Classical.choice, Quot.sound]

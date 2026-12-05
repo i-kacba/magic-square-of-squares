@@ -1,0 +1,3 @@
+'HeavyCornerEleven.small_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.height_le_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.dup_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,247 @@
+% Integration: replace from \begin{proposition}\label{prop:shared-rank}
+% through the sentence ending "satisfies \(G<(3\rho/2)^4\).", inclusive.
+% Keep \begin{corollary}\label{cor:deep-nineteen} immediately after this block.
+% The later Scope and formal evidence summary should refer to thm:axis-support.
+%
+% Proof status: the odd and dyadic coefficient sums, the odd zero-sum
+% congruence and the lattice estimates have Lean endpoints. The dyadic
+% zero-sum congruence, allocation of the moduli and final comparison are
+% proved on paper here.
+
+\paragraph{Full local depth at shared primes.}
+Use the physical model \(E_D:y^2=x^3-D^2x\), on which
+\(P_i=(m+iS,y_i)\), \(m=e^2\), for \(i=-1,0,1\).
+The isomorphism from \(E_n\) scales the abscissa and ordinate by \(k^2\)
+and \(k^3\), respectively, when \(|D|=nk^2\). We may change the sign of
+any \(P_i\) by changing the sign of its half \(R_i\).
+A relation on the halves modulo torsion gives the same relation on
+the physical points after doubling. The rational torsion is \(E_D[2](\Q)\).
+Indeed, at every prime \(p\equiv3\bmod4\) of good reduction the group
+has order \(p+1\), by pairing the terms at \(x\) and \(-x\) in the
+quadratic-character sum. Using Dirichlet's theorem, primes
+\(p\equiv3\bmod8\) bound the \(2\)-primary torsion by four, and for each
+odd prime \(\ell\) primes \(p\equiv3\bmod4\), \(p\equiv1\bmod\ell\)
+exclude \(\ell\)-primary torsion by prime-to-\(p\) reduction.
+The physical doubles are finite and have distinct abscissae
+\(m-S,m,m+S\). Thus the half-classes are nonzero and pairwise distinct up
+to sign, in every orientation.
+
+For \(p\mid D,S\), write \(s=v_p(S)\). All nine cells are congruent
+to \(m\bmod p\), so primitivity gives \(p\nmid m\). All three
+ordinates are units since \(y_i^2\equiv m^3\bmod p\). Fix the sign of
+\(y_0\). For odd \(p\), orient the two endpoint ordinates to agree with
+\(y_0\bmod p\). They then agree modulo \(p^s\), since their squares
+agree modulo \(p^s\) and \(y_i+y_0\) is a unit. At \(p=2\), choose the
+endpoint signs to agree with \(y_0\bmod4\). Each prime specifies a unique
+pair of endpoint signs. On the chosen orientation let \(a,b,c\) be
+the coefficients of a relation in the order \((-1,0,1)\), and put
+\(C=a+b+c\), \(\Delta=c-a\). We have
+\begin{equation}\label{eq:axis-full-depth}
+\begin{array}{c|c|c}
+ &\text{every relation}&\text{if }C=0\\ \hline
+ p\text{ odd} & p^s\mid C & p^s\mid\Delta\\
+ p=2 & 2^{s-1}\mid C & 2^{s-2}\mid\Delta .
+\end{array}
+\end{equation}
+For the dyadic row we use \(s\ge3\), since both steps on a primitive
+board are multiples of eight.
+
+Here are the local calculations. At \(p\mid D\) the equation is the
+cusp modulo \(p^2\), with additive coordinate \(t=-x/y\) on the chart
+\([t:-1:t^3]\) modulo \(p^2\). The center has unit parameter, and
+\([p]P_0\) has exact depth one, where depth at infinity means the
+valuation of the formal parameter \(t\). At positive depth \(d\) the
+addition law is additive in \(t\) modulo \(p^{5d}\) on this model.
+It follows that multiplication by \(p\) raises exact depth from \(d\)
+to \(d+1\), since \(5d\ge d+2\). A multiplier prime to \(p\) preserves
+exact depth, also at depth zero by the cusp parameter. Hence if
+\([C]P_0\) has depth at least \(r\), then \(p^r\mid C\), with the
+zero multiple included.
+
+For odd \(p\), the difference \(P_i-P_0\) has depth \(s\). Its
+secant slope is \(\lambda_i=(y_i+y_0)/(iS)\), and the secant formulas give
+\[
+ t(P_i-P_0)\equiv \lambda_i^{-1}
+       \equiv \frac{iS}{2y_0}\pmod{p^{2s}}\qquad(i=\pm1).
+\]
+Since \([C]P_0=-[a](P_{-1}-P_0)-[c](P_1-P_0)\), it has depth at
+least \(s\). This proves that the full \(q=p^s\) divides \(C\),
+even when \(s>2v_p(D)\). If \(C=0\), adding the first digits gives
+\(\Delta S/(2y_0)\equiv0\bmod p^{2s}\), so \(p^s\mid\Delta\).
+
+At \(2\), the slope has valuation \(1-s\) because
+\(y_i+y_0\equiv2\bmod4\). Thus the differences have depth \(s-1\).
+For a slope of valuation \(-r<0\), the secant formulas give
+\(t(P_i-P_0)=\lambda_i^{-1}+O(2^{3r})\), since
+\[
+ x(P_i-P_0)=\lambda_i^2-x_i-m,\qquad
+ -y(P_i-P_0)=y_i+\lambda_i\bigl(x(P_i-P_0)-x_i\bigr),
+ \quad x_i=m+iS .
+\]
+In particular \([C]P_0\) has depth at least \(s-1\), proving the
+dyadic divisibility of \(C\). Put \(L_i=(y_i+y_0)/2\), which is odd.
+The identity
+\[
+ y_i^2-y_0^2=iS\bigl(3m^2-D^2+3miS+S^2\bigr)
+\]
+has an odd factor in parentheses, so \(v_2(y_i-y_0)=s-1\).
+Thus \(L_i\equiv y_0\bmod 2^{s-2}\), and
+\[
+ t(P_i-P_0)\equiv\frac{iS}{2L_i}
+         \equiv\frac{iS}{2y_0}\pmod{2^{2s-3}} .
+\]
+The formal addition error at depth \(s-1\) vanishes modulo
+\(2^{2s-3}\). For \(C=0\) this gives
+\(\Delta S/(2y_0)\equiv0\bmod 2^{2s-3}\), hence
+\(2^{s-2}\mid\Delta\). The coefficient sum is even in the dyadic
+orientation. It is therefore even in every orientation, since
+changing a coefficient sign changes the sum by an even integer.
+
+The odd coefficient sum and zero-sum difference are checked in
+\code{AxisRankPhysicalSecantFullDepth.lean} and
+\code{AxisRankPhysicalSecantRelation.lean}, respectively.
+\code{AxisRankPhysicalSecantFullDepthDyadic.lean} checks the dyadic
+orientation, secant depth and coefficient sum. The dyadic
+zero-sum difference deduction above is a written calculation.
+
+\begin{proposition}\label{prop:shared-rank}
+Let an odd prime \(p\) divide both \(D\) and \(S\) on a primitive board.
+Put \(s=v_p(S)\) and \(q=p^s\). The three points on the axis of step
+\(D\) are independent whenever
+\[
+  \rho\le\min\{2q/3,\ q^2/16\}.
+\]
+For \(q\ge11\) it suffices that \(\rho\le2q/3\).
+In particular, when \(19\) divides both steps, either axis has
+rank three under its own bound \((2e^2)^3\le T_n^{19}\).
+\end{proposition}
+\begin{proof}
+Use the orientation at \(p\). By \eqref{eq:axis-full-depth} and parity,
+every coefficient sum is divisible by \(2q\), and when the sum is zero,
+the endpoint difference is divisible by \(q\).
+Rank one has already been excluded. If the halves span rank two,
+write \(u,v,w\) for their lattice vectors and \(d\) for the lattice
+covolume. Their squared norms are \(<\rho L\), and \(d\ge\sqrt3 L/2\).
+The signed minors in a lattice basis give a relation with coefficient
+sum of magnitude \(\lvert\det(u-v,w-v)\rvert/d\), where the determinant
+in this numerator is Euclidean. Set \(U=(u-w)/\sqrt2\) and
+\(V=(u+w-2v)/\sqrt6\). Then
+\[
+ |\det(u-v,w-v)|=\sqrt3\,|\det(U,V)|
+ \le\tfrac{\sqrt3}{2}\bigl(\|U\|^2+\|V\|^2\bigr)
+ <\tfrac{3\sqrt3}{2}\rho L .
+\]
+The sum of squared lengths in parentheses equals
+\(\|u\|^2+\|v\|^2+\|w\|^2-\|u+v+w\|^2/3\).
+Thus the coefficient sum has magnitude \(<3\rho\le2q\) and is zero.
+Write \(u=v+iz,\ w=v+jz\) for a primitive lattice direction \(z\) and
+integers \(i,j\). The zero-sum relation \((j,i-j,-i)\) gives \(q\mid i+j\).
+The triangle inequality and \(\|z\|\ge\sqrt L\) give
+\(|i|,|j|<2\sqrt\rho\), hence \(|i+j|<4\sqrt\rho\le q\).
+Therefore \(u+w=2v\). Doubling contradicts the group-progression
+obstruction for the physical points \cite{group-progression}.
+Finally \(q^2/16\ge2q/3\) for \(q\ge11\).
+The lattice argument, including the Hermite bound, is checked in
+\code{AxisRankLatticeTriangle.lean}.
+\end{proof}
+
+\begin{theorem}\label{thm:axis-support}
+On a primitive board define
+\[
+ S_D=\prod_{p\mid D}p^{v_p(S)} .
+\]
+If the three points on the axis of step \(D\) have rank two, then
+\(S_D<9\rho^4/4\) or \(S_D<128\rho^2/(3\sqrt3)\).
+In particular, if every prime divisor of \(S\) divides \(D\), the
+three points on the axis of step \(D\) are independent. If both axes
+have rank two, the prime supports of the two steps are incomparable
+under inclusion.
+\end{theorem}
+\begin{proof}
+Let \(u,v,w\) be the half-classes in their rank-two lattice. Take the
+three signed minors in an integral basis and divide by their common gcd
+to obtain a primitive relation \((a,b,c)\). This row is nonzero
+because the lattice has rank two. Fix the center sign. For the four
+orientations \(\epsilon=(\epsilon_-,\epsilon_+)\in\{\pm1\}^2\) set
+\[
+ (a_\epsilon,b_\epsilon,c_\epsilon)=(\epsilon_-a,b,\epsilon_+c),
+ \qquad C_\epsilon=a_\epsilon+b_\epsilon+c_\epsilon,\qquad
+ \Delta_\epsilon=c_\epsilon-a_\epsilon.
+\]
+To each orientation assign the product \(q_\epsilon\) of the prime
+powers selected by its local signs. For an odd common prime the assigned
+factor is \(p^{v_p(S)}\), and for \(2\) it is \(2^{v_2(S)-2}\).
+An empty product is one. The assignment partitions the common primes,
+so \(\prod_\epsilon q_\epsilon=S_D/4\). By
+\eqref{eq:axis-full-depth} and evenness of every \(C_\epsilon\),
+\[
+ q_\epsilon\mid C_\epsilon/2\quad(C_\epsilon\ne0),
+ \qquad
+ q_\epsilon\mid\Delta_\epsilon\quad(C_\epsilon=0).
+\]
+
+Put \(H=a^2+b^2+c^2\). In Euclidean orthonormal coordinates let
+\(G=uu^\mathsf{T}+vv^\mathsf{T}+ww^\mathsf{T}\).
+Its determinant is the sum of the squares of the three Euclidean
+minors, by expansion. Hence \(d^2H\le\det G\), since the Euclidean
+minors are the lattice minors times \(d\) up to a common sign.
+Also \(\det G\le(\operatorname{tr}G)^2/4\), and
+\(\operatorname{tr}G<3\rho L\), so \(H<3\rho^2\) by the Hermite bound.
+Up to an overall sign, the product of the four sums is
+\(H^2-2(a^4+b^4+c^4)\). Its absolute value is at most \(H^2\)
+because \(0\le a^4+b^4+c^4\le H^2\). If none of the sums vanishes,
+\[
+ \frac{S_D}{4}\le\prod_\epsilon |C_\epsilon/2|
+       \le \frac{H^2}{16}<\frac{9\rho^4}{16}.
+\]
+This covers repeated sums when a coefficient is zero.
+
+If a sum vanishes, all coefficients are nonzero. Two zero coefficients
+would give a zero half-class. With one zero coefficient, a vanishing
+sum makes the other coefficients opposite and, by primitivity, of
+magnitude one. This would give equality up to sign of two half-classes,
+contrary to the distinct abscissae of their doubles. With all coefficients
+nonzero, at most one sum vanishes: subtracting two sums that differ in
+one sign gives that coefficient zero, and adding two sums that differ
+in both signs gives \(2b=0\). Relabel the signs so that the zero
+orientation is the displayed relation \((a,b,c)\). The other three
+absolute half-sums are \(|a|,|b|,|c|\). Also \(\Delta=c-a\ne0\),
+since \(\Delta=0\) gives the excluded group progression
+\(u+w=2v\) after primitivity and doubling. Therefore
+\(S_D/4\le|abc(c-a)|\).
+
+For this last product, the zero sum gives affine collinearity.
+Write \(u=v+iz,\ w=v+jz\) with an integral primitive direction \(z\).
+The row \((a,b,c)\) is, up to sign, \((j,i-j,-i)\) divided by
+\(\gcd(i,j)\). Consequently
+\[
+ |abc(c-a)|\le |ij(i^2-j^2)|
+    \le \frac{2}{3\sqrt3}\max\{|i|,|j|\}^4
+    < \frac{32}{3\sqrt3}\rho^2 .
+\]
+For the middle bound, if \(R=\max\{|i|,|j|\}>0\) and
+\(x=\min\{|i|,|j|\}/R\), then \(x(1-x^2)\le2/(3\sqrt3)\), since
+\((x-1/\sqrt3)^2(x+2/\sqrt3)\ge0\). The strict bound uses
+\(|i|,|j|<2\sqrt\rho\) as in Proposition~\ref{prop:shared-rank}.
+This proves the second bound on \(S_D\). These lattice estimates are
+checked in \code{AxisRankLatticeSupport.lean}.
+
+It remains to compare with the size of \(S\). The square
+\(e^2+|S|\) gives \(|S|\ge2e+1\). Also
+\(b_n=144n/\gcd(6,n)^2\ge24\), so \(K_n\ge\sqrt{1201}>32\).
+For a rank-two triple, Theorem~\ref{thm:axis-rank} gives \(\rho>3\).
+For all \(\rho\ge3\),
+\[
+ 2e+1>2e=\sqrt2 K_n^{\rho/2}>\sqrt2\,32^{\rho/2}
+      >\max\!\left\{9\rho^4/4,\ \frac{128\rho^2}{3\sqrt3}\right\}.
+\]
+For the last inequality, at \(\rho=3\) the exponential is \(256\),
+greater than both \(729/4\) and \(128/\sqrt3\cdot3=128\sqrt3\).
+For \(j=2,4\), the logarithmic derivative of \(32^{\rho/2}/\rho^j\)
+is \(\tfrac52\log2-j/\rho>0\) on \([3,\infty)\), using
+\(\log2>7/12\) by bounding \(1/x\) below on
+\([1,3/2]\) and \([3/2,2]\).
+If every prime divisor of \(S\) divides \(D\), then \(S_D=|S|\),
+contradicting both rank-two bounds. Applying this implication with the
+steps interchanged proves the last assertion.
+\end{proof}

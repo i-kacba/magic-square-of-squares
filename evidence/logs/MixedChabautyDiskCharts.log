@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedChabautyDisk.inverse_coordinate_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.inverse_coordinate_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.zero_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.infinity_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

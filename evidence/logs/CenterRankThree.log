@@ -1,0 +1,2 @@
+'MagicSquareCenter.GaussianWords.rank_of_physical_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.GaussianWords.primitive_grid_rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]

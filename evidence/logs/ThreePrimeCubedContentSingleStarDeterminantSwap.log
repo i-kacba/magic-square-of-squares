@@ -1,0 +1,9 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarDeterminantSwap.lean:98:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentSingleStarDeterminantSwap.lean:108:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.CubedContent.SingleStar.square_excluded_swapped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

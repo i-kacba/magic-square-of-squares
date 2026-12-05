@@ -1,0 +1,29 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+7afae3676b18dc97bfed67b5dc6f6db1acc704c4df227d579f94be5afaeb7401  AxisRankPhysicalSecantFullDepth.lean
+9d1f6386166a7759d5b8584dd41aaf45ca017a4ae1c4d7030969290f9a04ddf0  AxisRankPhysicalSecantFullDepthDyadic.lean
+'MagicSquareAxisRankPhysicalSecant.exact_depth_prime_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.cusp_exact_depth_prime_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.pow_dvd_of_exact_depth_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.pow_dvd_of_cusp_smul_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.full_cusp_coefficient_sum_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.full_cusp_coefficient_sum_dvd_at_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.full_cusp_coefficient_sum_dvd_of_killed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.orient_ordinate_mod_four' depends on axioms: [propext, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.physical_dyadic_difference_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.full_dyadic_coefficient_sum_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

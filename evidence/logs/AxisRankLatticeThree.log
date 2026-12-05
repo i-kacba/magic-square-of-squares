@@ -1,0 +1,6 @@
+'MagicSquareAxisRankLattice.signed_relation_of_three_below_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankLattice.signed_relation_of_three_distinct_below_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

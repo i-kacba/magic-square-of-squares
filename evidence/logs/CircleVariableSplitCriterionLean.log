@@ -1,0 +1,1 @@
+'MagicSquareCircleVariableSplit.individual_of_axis_curves' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,38 @@
+lean/MagicSquareResearch/Edge01AbelBalancedIdeals.lean:23:15: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_pow, derivative_X, derivative_ofNat, zero_mul, zero_add,
+    sub_zero, add_zero, one_mul, mul_one, map_ofNat, map_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelBalancedIdeals.lean:23:33: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_pow, derivative_X, derivative_ofNat, zero_mul, mul_zero,
+    zero_add, add_zero, one_mul, mul_one, map_ofNat, map_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelBalancedIdeals.lean:23:42: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_pow, derivative_X, derivative_ofNat, zero_mul, mul_zero,
+    zero_add, sub_zero, one_mul, mul_one, map_ofNat, map_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/Edge01AbelBalancedIdeals.lean:23:51: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_sub, derivative_mul, derivative_pow, derivative_X, derivative_ofNat, zero_mul, mul_zero,
+    zero_add, sub_zero, add_zero, mul_one, map_ofNat, map_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'_private.Edge01AbelBalancedIdeals.0.MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.good43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.anchor_same_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

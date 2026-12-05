@@ -1,0 +1,15 @@
+lean/MagicSquareResearch/ThreePrimeBinaryFamily.lean:121:21: warning: This simp argument is unused:
+  Fin.isValue
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [ne_eq, not_true_eq_false, or_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeBinaryFamily.lean:121:57: warning: This simp argument is unused:
+  or_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [Fin.isValue, ne_eq, not_true_eq_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.Physical.Binary.nine_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'MagicSquareCenter.GaussianWords.four_projective_row_types' depends on axioms: [propext, Classical.choice, Quot.sound]

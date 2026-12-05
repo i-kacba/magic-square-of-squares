@@ -1,0 +1,10 @@
+'MagicSquareCenter.Witness.OneStarRankFour.strip_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.OneStarRankFour.aligned_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.OneStarRankFour.determinant_quadratic' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.OneStarRankFour.strip_linear' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.OneStarRankFour.recovery_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.OneStarRankFour.excluded_edge_star_mod7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

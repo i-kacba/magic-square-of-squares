@@ -1,0 +1,9 @@
+'MagicSquareCenter.AllDepthDoublePair.signed_double_pair_clears' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.AllDepthDoublePair.not_mem_kernel_of_arithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.AllDepthDoublePair.signed_double_pair_not_mem_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

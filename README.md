@@ -1,6 +1,6 @@
 # Magic square of nine squares
 
-Can nine **distinct positive integer squares** fill a 3 × 3 grid so that every row, column and both diagonals have the same sum? The existence question remains open. This repository collects arithmetic restrictions on any such grid, bounds on how many primitive grids can occur, and Lean 4 proofs of individual results. [Read the paper (PDF)](paper/Manuscript.pdf) · [Research notes and computations](research/README.md) · [Lean sources](lean/)
+Can nine **distinct positive integer squares** fill a 3 × 3 grid so that every row, column and both diagonals have the same sum? The existence question remains open. This repository collects arithmetic restrictions on any such grid, bounds on how many primitive grids can occur, and Lean 4 proofs of individual results. [Read the paper (PDF)](paper/Manuscript.pdf) · [Research supplement](research/README.md) · [Lean sources](lean/)
 
 ## Results
 
@@ -14,6 +14,14 @@ Write `e` for the positive square root of the center and `u` for the smallest of
 | If at least $k$ of the eight additive progressions have root gcd one, the exponent is $3/(8\sqrt{2^{k-1}})$. | For $k=8$ this is about $0.03315$. The proof uses the finite group calculation supplied here and Carlson's classification of rational curves. | §8 |
 
 Section 9 lists formal declarations, including the five-prime lower bound and height and rank lemmas. The table of recorded Lean axiom dependencies covers these 24 declarations and the two intermediate-index declarations used in §2. The six-prime bound, the exponent 16 criterion and the counting theorems have written proofs. [Recorded axiom output](paper/lean-axioms.tsv) · [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/MagicSquares.lean) · [Finite group calculation](paper/orbifold/)
+
+## Research trail
+
+The repository also keeps the raw record of the attack. AI agents wrote these files during the work. They are not refereed, some of their statements were later corrected or superseded, and the paper is the authoritative statement of results. Nothing in the trail settles the existence question.
+
+- [Working notes](notes/README.md): the campaign's topical notes and its index of 3 December 2026.
+- [Computational evidence](evidence/README.md): scripts, outputs, witness searches and Lean kernel logs.
+- [Side attack](side-attack/README.md): a separate search for a direct reason for nonexistence, with its notes, subagent reports and known corrections.
 
 ## Reproduce the results
 

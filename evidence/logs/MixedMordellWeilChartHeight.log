@@ -1,0 +1,5 @@
+fc905256b52aef00d596a9c3cce3e6be45b933b7ac6e56871cfb02949099f43c  MixedMordellWeilChartHeight.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMordellWeil.abscissa_controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedMordellWeil.ordinate_controlled' depends on axioms: [propext, Classical.choice, Quot.sound]

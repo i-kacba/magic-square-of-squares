@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelInactiveCenters.log_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelInactiveCenters.pair_coords_of_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

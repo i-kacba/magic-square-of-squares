@@ -1,0 +1,8 @@
+'MagicSquareMutualHypotenuse.official_iff_mutual_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.nonsquare_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.own_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.partner_jacobi_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.fixed289_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.fixed289_prime_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.fixed289_oriented_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareMutualHypotenuse.fixed289_congruence_control' depends on axioms: [propext]

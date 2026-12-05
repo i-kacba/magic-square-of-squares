@@ -1,0 +1,15 @@
+lean/MagicSquareResearch/ThreePrimeLedgerResidual.lean:82:50: warning: Variable name `pq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _pq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/MagicSquareResearch/ThreePrimeLedgerResidual.lean:82:72: warning: Variable name `qr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _qr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ThreePrimeResidual.Physical.efe_keys_count' does not depend on any axioms
+'ThreePrimeResidual.Physical.CertifiedSquare.residual_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.primitive_square_residual_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

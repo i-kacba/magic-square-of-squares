@@ -1,0 +1,6 @@
+'MagicSquares.Witness.OffsetRatio.Fixed120.split_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.OffsetRatio.Fixed120.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.fixed_square_ordinate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.OffsetRatio.no_fixed_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

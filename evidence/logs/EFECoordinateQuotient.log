@@ -1,0 +1,29 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+2b4c8d41157e9ceb260f257a0201d5d14d82c01caf518d842b615017dd043b07  lean/MagicSquareResearch/EFECoordinateQuotient.lean
+'ThreePrimeResidual.EFECoordinateQuotient.quartic_invariants' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.cayley_identity' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.reciprocal_fixed_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.quotient_coordinate_lines' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.torus_square_iff_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.cayley_torus_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.cayley_torus_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.square_chart_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.projected_seven_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.scanned_values_not_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.chabauty_tangent_section' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFECoordinateQuotient.chabauty_marked_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.ordinary_form_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.branch_form_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

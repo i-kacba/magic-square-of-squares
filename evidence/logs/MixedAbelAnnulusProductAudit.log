@@ -1,0 +1,32 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+c7d28ff8c52206f4719bb9a1b2a2ab9ba160140026fccb11c98d62ac01d3164a  MixedAbelAnnulusProduct.lean
+e2f6e65d4d71c2dd84d0ec331778703b26ae48c218d7a2274cc37a2191aa8c7d  MixedAbelAnnulusProductDerivative.lean
+fc78509f763fc98240108b2edd5cbe6cff661ca7047049ba6ee7d0f1005adf54  MixedAbelAnnulusProductDisk.lean
+a9961601909d7091b267f7859a26be839a775016f7347902fe3ccbe6471accbf  MixedAbelAnnulusProductFubini.lean
+ede5a055ca21d66168bf6f73d0a842edd6f705647c6266817f103ea849649578  MixedAbelAnnulusProductPolar.lean
+eed0bdc270fbf8a3dbd7d2e4f2dd15672faf422e4e9c28412d8da89011635482  MixedAbelAnnulusProductPowerSeries.lean
+3556c0af056aefe22997f19fea3ec3a9f1ff1a444fc5b7f3f28caca10e7203b9  MixedAbelAnnulusProductPrepared.lean
+83462ec29a4402b1f7855110d6071a222a974c48bd40ddc9c83c5309985456a1  MixedAbelAnnulusProductRepresentation.lean
+9d83dbf6bd6991bbc4558525da4df41d7335f2c10659ffc84de1286e863fc179  MixedAbelAnnulusProductRing.lean
+<stdin>:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.conv_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.D_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.prepared_inverse_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.prepared_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.Rep.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.Rep.finiteLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.Rep.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.split_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.log_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.small_prepared_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.actual_finite_log' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'MagicSquareCenter.EdgeBinaryQuartic.original_grid_four_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.four_classes_all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.exists_four_classes_all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

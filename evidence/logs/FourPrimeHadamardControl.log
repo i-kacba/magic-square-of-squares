@@ -1,0 +1,19 @@
+Center-prime residue controls (1 mod 8)
+17 fourth [] Hadamard []
+41 fourth [] Hadamard []
+73 fourth [] Hadamard []
+89 fourth [] Hadamard []
+97 fourth [] Hadamard []
+113 fourth [15, 98] Hadamard [15, 98]
+137 fourth [15, 64, 73, 122] Hadamard [15, 64, 73, 122]
+401 fourth [178, 196, 205, 223] Hadamard []
+433 fourth [198, 199, 234, 235] Hadamard []
+641 fourth [275, 317, 324, 366] Hadamard []
+Odd primitive equal-norm coordinate control
+control 520417 (559, 456) (721, 24) 103103 gcd 721
+Sample of the pair square test with both input norms prime
+sample 300 [(0, 44850)] square control None
+gcd control ((1, 6), (1, 14), [(-134480765430037878206069632319, 31), (2466112820895723650036371577281, 1)])
+pair (5, 2) (1, 6) [(-348112065398340359656319, 1), (-225814879464527338235519, 31)]
+pair (5, 4) (1, 8) [(228140076568154970480600385, 1), (1936772057067562466125487425, 1)]
+pair (5, 4) (5, 8) [(9823095696445219342285497601, 1), (20640215817793744164923424001, 1)]

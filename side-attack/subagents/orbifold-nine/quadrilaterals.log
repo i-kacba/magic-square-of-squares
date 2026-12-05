@@ -1,0 +1,12 @@
+central char 1 b1 mod 3 0
+central char 2 b1 mod 3 0
+central char 3 b1 mod 3 0
+central char 4 b1 mod 3 0
+central char 5 b1 mod 3 0
+central char 6 b1 mod 3 0
+central char 7 b1 mod 3 4
+full quadrilateral class 2 kernel 2 4
+full quadrilateral class 2 kernel 3 4
+full quadrilateral class 2 kernel 5 4
+complete quadrilaterals in 9 0
+complete quadrilaterals in 13 66

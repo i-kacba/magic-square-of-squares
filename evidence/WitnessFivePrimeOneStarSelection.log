@@ -1,0 +1,14 @@
+SELECTED (2, 1) (5, 2) (140, -19) (5, 29, 19961) tested pairs 6 q admissible 2 local triples 1
+SECTION (2, 1) (5, 2) factors ((1, 1), (1, 1), (2, 1)) seeds [Fraction(-4205, 11171), Fraction(2761, 11171), Fraction(1, 1), Fraction(4205, 2761), Fraction(11171, 2761)]
+OSCULATION -4205/11171 degree 1 points [Fraction(-16888506089720385454389819026449, 87002475428909018917163866945471)]
+OSCULATION 2761/11171 degree 1 points [Fraction(60386250925885492758213663245, 226614181247978646713503600783)]
+OSCULATION 4205/2761 degree 1 points [Fraction(84434979871578564939079477249, 56876844188346173491344485069)]
+OSCULATION 11171/2761 degree 1 points [Fraction(80715885098818346501521294522495, 27789932435472267727636971907037)]
+SECANT ((Fraction(-4205, 11171), 1, 1), (Fraction(2761, 11171), 2, -1)) residual degree 1 roots [Fraction(4925698703632234555, 8710218747192575819)]
+SECANT ((Fraction(-4205, 11171), 1, 1), (Fraction(2761, 11171), 2, 1)) residual degree 1 roots [Fraction(647963387424119, 1140844508649799)]
+SECANT ((Fraction(4205, 2761), 1, 1), (Fraction(11171, 2761), 2, -1)) residual degree 1 roots [Fraction(29414083882918887245, 13926257566164921769)]
+SECANT ((Fraction(4205, 2761), 1, 1), (Fraction(11171, 2761), 2, 1)) residual degree 1 roots [Fraction(4266606890232241, 3508871979055421)]
+CONSTRUCTION (2, 1) (5, 2) seed count 5 new point count 8 prime R 0 {'rational circle points': 25, 'B norm not fourth': 22, 'B fails Gaussian fourth root': 2, 'overlapping prime R': 4}
+CANDIDATE (2, 1) (5, 2) (140, -19) (5, 29, 19961) local (5, 0, 66, 1) ((29, 24, 25, 1, 25), (19961, 11269, 6181, 17450, 2686)) certificates [(19, (15, 10, 1)), (31, (20, 9, 27)), (67, (43, 11, 57)), (71, (42, 38, 57)), (79, (29, 46, 51)), (103, (60, 10, 41)), (127, (41, 115, 37)), (151, (59, 81, 134))]
+REAL (2, 1) (5, 2) (140, -19) (5, 29, 19961) quadratic (-312438778004547267284862000, -284550832150687752120744700, 94443677269274217368048400) external residues {256: None, 3: ((1, 0), (1, 0)), 7: ((1, 0), (1, 0)), 11: None, 13: None, 17: ((1, 0), (0, 1)), 19: None, 23: None, 31: None}
+SCAN (2, 1) (5, 2) (2, 192) {'prime R': 4822, 'p cubed fourth directions': 194, 'local at all three fixed primes': 1}

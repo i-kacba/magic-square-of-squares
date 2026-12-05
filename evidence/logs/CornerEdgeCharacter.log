@@ -1,0 +1,2 @@
+'GlobalQuartet.product_cannot_project_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.signed_corner_edge_product' depends on axioms: [propext, Classical.choice, Quot.sound]

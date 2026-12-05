@@ -1,0 +1,4 @@
+'MagicSquareCircleVariableSplit.corners_iff_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.circle_iff_quartic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleVariableSplit.rotation' depends on axioms: [propext, Quot.sound]
+'MagicSquareCircleVariableSplit.twist_map' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.FinitePole.finite_prime_minima' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.FinitePole.finite_prime_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

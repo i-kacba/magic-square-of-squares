@@ -1,0 +1,4 @@
+LATTICE Bremner 024 base scale u v 139129 4 10374 45024 bounds [2, 2, 0, [[-38304, 2681280], [25536, 8043840]]] generators [[-38304, 2681280], [25536, 8043840]] Kummer [(Fraction(-45024, 1), Fraction(-34650, 1), Fraction(1560081600, 1)), (Fraction(467078976, 1), Fraction(10374, 1), Fraction(45024, 1)), (Fraction(-38304, 1), Fraction(-27930, 1), Fraction(6720, 1)), (Fraction(25536, 1), Fraction(35910, 1), Fraction(70560, 1))] box 3
+BEST NONINTEGRAL
+SHIFT 024 (0, 2) T 85777261035164301/25699296100 squares (0, 2, 4) roots ('298919351/160310', '306563401/160310', '300697849/160310') from [[-38304, 2681280], [25536, 8043840]]
+FINAL Bremner 024 3 total 24 {'zero or nonpositive': 14, 3: 10}

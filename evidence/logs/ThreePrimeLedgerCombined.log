@@ -1,0 +1,8 @@
+'ThreePrimeResidual.Audit.remaining_stage_one_count' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.stage_two_overlap' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.remaining_stage_two_count' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.content_census_overlap' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.remaining_census_count' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.stage_three_overlap' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.remaining_count' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.Audit.residual_of_remaining_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

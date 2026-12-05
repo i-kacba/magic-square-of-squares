@@ -1,0 +1,13 @@
+'GlobalQuartet.rationalHalf_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.product_cannot_project_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.signed_edge_edge_corner_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.full_grid_signed_edge_edge_corner_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.grid_rationalHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.grid_signed_edge_edge_corner_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+E7 rank [0, 0, 0, []] torsion [4, [2, 2], [[-7, 0], [0, 0]]]
+dab75f1e5ea7d8d59503fe9ab38d35bbf7fff7a0613d54e2c38bbe04948cacf6  EdgeEdgeCharacter.lean
+e041cd2050f79a7f6b7b0c4e82eb048e3ff6de0c317657771472764682396dd5  EdgeEdgeCharacterGrid.lean
+be5234178cdaae663d1f06bfd9e4782c044f8c26ea459e9d955ec9f4c5a92a6d  EdgeEdgeCharacter.md
+622b3dc036cd7da96b9a6da2b59723365ded48c889a63b04f45ce853a08e1be2  logs/EdgeEdgeCharacter.log
+9252efdc0b9f6b06b70eccd465b307ccbbcea317a40325d8162c9ace31692eb9  logs/EdgeEdgeCharacterGrid.log
+e8dbcbd005d66fb5ecb64ca3127a549dcf2fc0f91a342b1f455496ae88fc9d4f  logs/EdgeEdgeCharacterProgression.log

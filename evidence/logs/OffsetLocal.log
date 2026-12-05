@@ -1,0 +1,1 @@
+'MagicSquareOffsetBound.arbitrary_common_numerator_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

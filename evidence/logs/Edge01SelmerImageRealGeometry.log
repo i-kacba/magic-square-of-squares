@@ -1,0 +1,6 @@
+'_private.Edge01SelmerImageRealGeometry.0.MagicSquares.Witness.EdgeSieve.Edge01SelmerImageReal.linear_allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerImageReal.polynomial_allowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+# the verification machine: lake build +MagicSquareResearch.SmallestRootSupport
+# SmallestRootNorm was rebuilt as a dependency in the same private staging directory.
+# Exit status: 0
+'MagicSquareCenter.SmallestRootSupport.grid_root_product_five_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.primitive_root_product_five_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.official_iff_primitive_five_root_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

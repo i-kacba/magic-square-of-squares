@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.quadratic_negative_not_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.quadratic_branchA_not_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.quadratic_branchB_not_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.halving_of_quadratic_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

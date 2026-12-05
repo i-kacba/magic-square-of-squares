@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedDescentImage.reduction_log_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDescentImage.admissible_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDescentImage.four_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDescentImage.log_line' depends on axioms: [propext, Classical.choice, Quot.sound]

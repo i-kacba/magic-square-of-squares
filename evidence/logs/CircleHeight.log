@@ -1,0 +1,7 @@
+'MagicSquareCircleHeight.full_grid_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleHeight.four_edge_roots' depends on axioms: [propext, Quot.sound]
+'MagicSquareCircleHeight.lift_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleHeight.pair_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleHeight.center_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleHeight.common_iff_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircleHeight.common_prime_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'MagicSquares.Witness.EdgeSieve.diagonal_quartic_to_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.quotient_double_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.collision_quotient_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

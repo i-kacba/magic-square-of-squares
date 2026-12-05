@@ -1,0 +1,6 @@
+'MagicSquareCongruentDescent.doubling_hypotenuse_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCongruentDescent.shared_center_kummer65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCongruentDescent.independent_congruent_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCongruentDescent.triangle_point_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCongruentDescent.euclid_kummer_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCongruentDescent.shared_hypotenuse_family' depends on axioms: [propext, Quot.sound]

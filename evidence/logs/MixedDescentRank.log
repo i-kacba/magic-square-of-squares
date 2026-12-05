@@ -1,0 +1,7 @@
+'MagicSquareCenter.MixedDescentImage.common_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedDescentImage.common_multiples_in_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedCantorLog.disk_uniqueness_of_kummer_and_abel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

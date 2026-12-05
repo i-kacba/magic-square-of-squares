@@ -1,0 +1,9 @@
+lean/MagicSquareResearch/Edge01SelmerRankPoint.lean:41:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/Edge01SelmerRankPoint.lean:41:26: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.chart_kummer_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+25332cde9b9660fc85238f8452153749ebf28eb32424d74ce37eb20f504d67bb  AxisRankPhysicalSecantChart.lean
+ef6bc3354bbf2bace796f7d5232d764ce574c1574f3f92ff2038a1ac12e9cf7c  AxisRankPhysicalSecantAdditive.lean
+ee5cf3b3bb48b813779b0f15b497f213a07c1164257bab82cf74e4192a7127b5  AxisRankPhysicalSecantRelation.lean
+'MagicSquareAxisRankPhysicalSecant.chart_add_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.hasDepth_of_integral_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.depth_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.parameterMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.physical_difference_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.physical_parameterMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.endpoint_coefficient_difference_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankPhysicalSecant.endpoint_coefficient_difference_dvd_of_killed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

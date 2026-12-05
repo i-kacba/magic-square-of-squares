@@ -1,0 +1,12 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.six_squares_of_centered_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.six_squares_of_official_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.centered_edge_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.official_edge_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

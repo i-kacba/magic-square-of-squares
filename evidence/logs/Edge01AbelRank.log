@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.multiple_of_rank_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.principal_multiple_of_rank_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'MagicSquareOffsetBound.center_sq_lcm_any_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareOffsetBound.two_supported_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

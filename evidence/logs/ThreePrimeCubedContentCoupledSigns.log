@@ -1,0 +1,3 @@
+'ThreePrimeResidual.CubedContent.Coupled.signed_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.all_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.pair_projection' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'MagicSquares.Witness.normalized_quartet_of_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.not_admissible_of_no_normalized_quartet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

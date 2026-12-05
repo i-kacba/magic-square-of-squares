@@ -1,0 +1,4 @@
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.no_base_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.bezout_at' depends on axioms: [propext, Classical.choice, Quot.sound]

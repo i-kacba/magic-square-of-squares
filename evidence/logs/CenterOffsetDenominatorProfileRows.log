@@ -1,0 +1,2 @@
+'MagicSquareCenter.OffsetDenominator.Profile.type_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OffsetDenominator.Profile.normal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

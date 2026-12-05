@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedAbelPolar.reversed_inverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelPolar.reversed_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

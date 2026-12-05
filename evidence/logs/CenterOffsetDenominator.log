@@ -1,0 +1,6 @@
+'MagicSquareCenter.OffsetDenominator.physical_offset_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.OffsetDenominator.physical_weight_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

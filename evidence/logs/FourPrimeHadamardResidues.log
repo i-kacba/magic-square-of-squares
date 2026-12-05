@@ -1,0 +1,9 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.center_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.excluded_401_433_641' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.Hadamard.square_excluded_hadamard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

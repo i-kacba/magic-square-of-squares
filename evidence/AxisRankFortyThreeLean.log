@@ -1,0 +1,10 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+492e6d25590b534460ec4d087276b9335e7341100ba51e6e725501f22ca3ede1  AxisRankFortyThree.lean
+the verification machine: /bin/sh -eu -> lake build +MagicSquareResearch.AxisRankFortyThree
+'MagicSquareAxisFortyThree.admissible_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisFortyThree.admissible_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisFortyThree.cusp_nineteen' depends on axioms: [propext, Quot.sound]
+'MagicSquareAxisFortyThree.cusp_parameters' depends on axioms: [propext, Quot.sound]
+'MagicSquareAxisFortyThree.cusp_fortythree' depends on axioms: [propext, Quot.sound]
+'MagicSquareAxisFortyThree.good_fortythree' depends on axioms: [propext, Quot.sound]
+exit 0; olean sha256 72d0555b46714c91c88c533040ff5d22717bdd04f1f6837acb49de2e16839662

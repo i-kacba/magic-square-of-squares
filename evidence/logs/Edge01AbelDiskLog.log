@@ -1,0 +1,3 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.ExactAnchor43.principal_log_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

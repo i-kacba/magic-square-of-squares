@@ -1,0 +1,12 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+e8fbac68e477d77483d4e72e890e37e13fb2b7d268012f00e6dfdc444e2cf7f3  AxisRankResidualCharacter.lean
+the verification machine: nice -n 10 lake build +MagicSquareResearch.AxisRankResidualCharacter, 2026-12-02T15:37Z
+'MagicSquareAxisRankResidualCharacter.three_division_identity' depends on axioms: [propext]
+'MagicSquareAxisRankResidualCharacter.three_division_square' depends on axioms: [propext]
+'MagicSquareAxisRankResidualCharacter.three_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankResidualCharacter.three_isSquare_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankResidualCharacter.signs_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankResidualCharacter.not_dvd_of_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankResidualCharacter.not_dvd_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankResidualCharacter.no_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0, 11s, olean sha256 e16dd4c999c1553b30febcd010e604bb0c8a1d1ea40e83c95cfb2466a4f44739

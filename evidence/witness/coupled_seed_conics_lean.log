@@ -1,0 +1,16 @@
+lean/MagicSquareResearch/WitnessCoupledSeedConics.lean:97:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'MagicSquares.Witness.CoupledSeedConics.circle_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.CoupledSeedConics.swap_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.CoupledSeedConics.two_roots_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.CoupledSeedConics.two_roots_zero_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.CoupledSeedConics.shared_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.CoupledSeedConics.control_no_projective_root_mod31' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.CoupledSeedConics.positive_seven_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

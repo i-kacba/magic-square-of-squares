@@ -1,0 +1,7 @@
+16185c9a3b9e62b3f1534e88dcf385ece39309d68821a86275bd8f62634017bc  MixedMordellWeilCoordinates.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMordellWeil.fourth_polar_identity' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.MixedMordellWeil.reduced_coordinates_eq_or_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

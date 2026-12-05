@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedKummerNorm.localRows_of_unit_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerNorm.four_mumford_masks' depends on axioms: [propext, Classical.choice, Quot.sound]

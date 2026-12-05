@@ -1,0 +1,2 @@
+'MagicSquareCircle289Individual.individual_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Individual.corner_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]

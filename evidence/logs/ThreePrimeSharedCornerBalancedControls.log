@@ -1,0 +1,4 @@
+'ThreePrimeResidual.SharedCornerBalanced.joint_sign_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.balanced_coefficient_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

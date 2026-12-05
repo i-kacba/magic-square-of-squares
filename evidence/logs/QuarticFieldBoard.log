@@ -1,0 +1,1 @@
+'MagicSquareQuarticControl.quartic_board' depends on axioms: [propext, Classical.choice, Quot.sound]

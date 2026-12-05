@@ -1,0 +1,53 @@
+'ThreePrimeResidual.CubedContent.Coupled.PairSpec.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.Row.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.batch0_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:70:27: error: mod_cast has type
+  p < 21
+but is expected to have type
+  D.p < 21
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:71:27: error: mod_cast has type
+  q < 21
+but is expected to have type
+  D.q < 21
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:72:28: error: mod_cast has type
+  r < 250
+but is expected to have type
+  D.r < 250
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:75:8: error: mod_cast has type
+  p ^ 6 < 3 * q ^ 2 * r ^ 2
+but is expected to have type
+  ↑⟨D.p, pm⟩ ^ 6 < 3 * ↑⟨D.q, qm⟩ ^ 2 * ↑⟨D.r, rm⟩ ^ 2
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:75:28: error: mod_cast has type
+  q ^ 4 < 2 * p ^ 2 * r
+but is expected to have type
+  ↑⟨D.q, qm⟩ ^ 4 < 2 * ↑⟨D.p, pm⟩ ^ 2 * ↑⟨D.r, rm⟩
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:75:48: error: mod_cast has type
+  r ^ 4 < 2 * p ^ 6 * q
+but is expected to have type
+  ↑⟨D.r, rm⟩ ^ 4 < 2 * ↑⟨D.p, pm⟩ ^ 6 * ↑⟨D.q, qm⟩
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:90:4: error: Type mismatch
+  PairSpec.height Q D ?m.205 H ?m.207
+has type
+  have N := ↑D.p ^ Q.u * ↑(otherPrime D Q.atR) ^ Q.v;
+  if skew Q.m Q.i Q.j = true then 6 * ↑(activePrime D Q.atR) ^ 2 < N ^ 2 else ↑(activePrime D Q.atR) ^ 4 < 2 * N
+but is expected to have type
+  ↑D.q ^ 4 < 2 * (↑D.p ^ 2 * ↑D.r ^ 1)
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:90:40: error: Expected type must not contain free variables
+  Q.Valid (profile 20 122 201)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:92:4: error: Type mismatch
+  PairSpec.height R D ?m.255 H ?m.257
+has type
+  have N := ↑D.p ^ R.u * ↑(otherPrime D R.atR) ^ R.v;
+  if skew R.m R.i R.j = true then 6 * ↑(activePrime D R.atR) ^ 2 < N ^ 2 else ↑(activePrime D R.atR) ^ 4 < 2 * N
+but is expected to have type
+  ↑D.r ^ 4 < 2 * (↑D.p ^ 6 * ↑D.q ^ 1)
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledBounded.lean:92:40: error: Expected type must not contain free variables
+  R.Valid (profile 20 122 201)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'ThreePrimeResidual.CubedContent.Coupled.square_excluded_bounded_0020_0122_0201' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

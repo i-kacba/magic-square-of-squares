@@ -1,0 +1,15 @@
+'MagicSquares.Witness.GaussianLattice.valuation_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.box_census' depends on axioms: [propext]
+'MagicSquares.Witness.GaussianLattice.least_center_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.least_both_high_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.least_center_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.least_both_high_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.GaussianLattice.ofRoots_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.offset_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.generator_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.generator_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.lattice_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.square_after_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.GaussianLattice.remaining_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

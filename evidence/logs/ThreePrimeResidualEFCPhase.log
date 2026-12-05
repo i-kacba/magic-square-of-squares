@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFC.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFC.skew' depends on axioms: [propext, Classical.choice, Quot.sound]

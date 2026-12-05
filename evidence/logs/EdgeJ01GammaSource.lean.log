@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.GammaFormula.source_covariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.GammaFormula.source_covariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.GammaFormula.fisher_yan_gamma_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

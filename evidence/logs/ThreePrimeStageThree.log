@@ -1,0 +1,59 @@
+a540ec664e9c43e2f3009327c4c8b03e8751ca0f8fb1662964931dc0aca1ec20  ThreePrimeStageThree.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+7b2f64324a1e27624a81b54650ae5e65c7ee6d325e64e13234d8a6ca0513df64  ThreePrimeStageThreeBounds.lean
+lean/MagicSquareResearch/ThreePrimeStageThreeBounds.lean:50:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.StageThree.lower_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageThree.first_middle_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageThree.first_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:42:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:48:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:70:59: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:76:59: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:70:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:76:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:93:61: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:93:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:87:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:114:59: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:120:59: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:114:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:120:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:130:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeStageThree.lean:136:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.StageThree.stage_three_count' does not depend on any axioms
+'ThreePrimeResidual.StageThree.stage_three_no_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageThree.stage_three_excludes_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageThree.certified_square_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]

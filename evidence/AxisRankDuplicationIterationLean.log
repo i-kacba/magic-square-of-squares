@@ -1,0 +1,4 @@
+'AxisRankDuplication.duplicate_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankDuplication.iterate_sum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankDuplication.iterate_numerator_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankDuplication.iterate_kappa_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

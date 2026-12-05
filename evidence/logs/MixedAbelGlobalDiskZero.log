@@ -1,0 +1,18 @@
+'MagicSquareCenter.MixedAbelGlobalDisk.zero_disk_rational_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.zero_disk_rational_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.zero_disk_evaluate_abscissa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.zero_disk_moving_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.zero_disk_moving_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelGlobalDisk.zero_disk_center_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,50 @@
+'ThreePrimeResidual.Physical.Binary.Last.Composite.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.norm_congruence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.exact_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.gaussian_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.excluded_of_rational_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.prime_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.third_norm_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.fourth_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.fourth_root_at_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.prime_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.Last.Composite.trace_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+E_1 rank bounds and witnesses [0, 0, 0, []], torsion [3, [3], [[0, 1]]]
+E_-5 rank bounds and witnesses [0, 0, 0, []], torsion [1, [], []]
+Both rational-point inputs verified by PARI/GP.
+fca1bbadd2e5d24af160fafb523df0396ac2b10e50ea1f336984af71995c4e15  BinaryLastComposite.lean
+b5170b1b137e3877b97f7c36c2b6f2dd2115e3dcd5723dd3a81323fd568b8675  BinaryLastCompositeLift.lean
+d7add9df1bc247cd5d5b1a8d49ab91b41582f247d99e1b110ef263752e84fb76  BinaryLastCompositeCurve.lean
+1d609aa0e0be896437b3838f7a4d82777266407e5c4180302fed933dd982fa21  BinaryLastCompositeSupport.lean
+eb1ce2b8fcdafd3bf76b0222f2ce32e0b3d1b772ebe31eefd6f404c8e1e37a8c  BinaryLastCompositeTrace.lean
+589ffc07b88172f74d070e453012bff7488baa942dcc402a7ff74fe0e6383a2c  BinaryLastComposite.md
+ab8a4f7930c227a664b4e682fa9883aad3861325c35d7e68b5efc87a95ea0702  BinaryLastCompositeRanks.gp
+2dbe02f68b183d0d3a078f87210b816a42ae697a37f95a7a78566b2e90dc4471  logs/BinaryLastComposite.log
+9f0d7dfa8fb56f62dc636f7ba340754b98c5c3dd28660bdb906d50d9e843efb1  logs/BinaryLastCompositeLift.log
+0761029c157fb8c6208e87b9772e1dbd9373bbcc9eb2eeadc23f6da201556750  logs/BinaryLastCompositeCurve.log
+92fb0868d4365885bb8d3cd5cae519c1607e3a2f07c0a98cfc266f97e056c69e  logs/BinaryLastCompositeSupport.log
+9c7589821880e8cbc91f53e0724a8eeb80baf2888ef20f59de28645932b11e79  logs/BinaryLastCompositeTrace.log
+4c3650c2a15829461d1c39a9e07a2219b9adc143d4cf903e9f4cc3a2220d343c  logs/BinaryLastCompositeRanks.log

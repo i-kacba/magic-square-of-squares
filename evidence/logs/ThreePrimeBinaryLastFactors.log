@@ -1,0 +1,4 @@
+lean/MagicSquareResearch/ThreePrimeBinaryLastFactors.lean:127:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ThreePrimeResidual.Physical.Binary.Last.placement' depends on axioms: [propext, Classical.choice, Quot.sound]

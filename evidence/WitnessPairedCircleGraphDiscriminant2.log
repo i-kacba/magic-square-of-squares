@@ -1,0 +1,13 @@
+CATALOGUES pencil=46 tangent=52
+ANCHOR POOL 5 catalogue 19 total
+ANCHOR 0 47/1203 1/7 ('square-quartic tangent', (1,))
+ANCHOR 1 241/3603 1/9 ('square-quartic tangent', (3,))
+ANCHOR 2 193/8643 1/8 ('square-quartic tangent', (3,))
+ANCHOR 3 1/10 2281/22683 ('square-quartic tangent', (3,))
+ANCHOR 4 1/12 7297/49347 ('square-quartic tangent', (3,))
+ANCHOR 5 1/17 11233/53283 ('square-quartic tangent', (3,))
+ANCHOR 6 1/14 16969/94587 ('square-quartic tangent', (3,))
+ANCHOR 7 601/145323 3/23 ('square-quartic tangent', (3,))
+DISCRIMINANT 2 degree 44 factors [(1, 12), (2, 2), (2, 2), (24, 1)] rational ['0'] valid []
+DISCRIMINANT 3 degree 44 factors [(1, 12), (2, 2), (2, 2), (24, 1)] rational ['0'] valid []
+FINAL BITANGENCY 2 4

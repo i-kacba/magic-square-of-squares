@@ -1,0 +1,8 @@
+(3, 7, 10) ('O', 'O', 'O') deg 156 digits 1 maxcoeff_digits 36 roots [] planted True s 0.004
+(3, 7, 10) ('T1', 'T0', 'Tm1') deg 157 digits 1 maxcoeff_digits 36 roots [] planted True s 0.002
+(10, 9, 8) ('O', 'O', 'O') deg 240 digits 1 maxcoeff_digits 55 roots [] planted True s 0.003
+(10, 9, 8) ('T1', 'T0', 'Tm1') deg 244 digits 1 maxcoeff_digits 56 roots [] planted True s 0.003
+(1, 10, 1) ('O', 'O', 'O') deg 100 digits 1 maxcoeff_digits 23 roots [] planted True s 0.001
+(1, 10, 1) ('T1', 'T0', 'Tm1') deg 101 digits 1 maxcoeff_digits 24 roots [0] planted True s 0.001
+(9, 10, 7) ('O', 'O', 'O') deg 228 digits 1 maxcoeff_digits 52 roots [] planted True s 0.003
+(9, 10, 7) ('T1', 'T0', 'Tm1') deg 229 digits 1 maxcoeff_digits 53 roots [0] planted True s 0.003

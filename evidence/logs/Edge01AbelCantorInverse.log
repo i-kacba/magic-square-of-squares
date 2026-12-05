@@ -1,0 +1,12 @@
+lean/MagicSquareResearch/Edge01AbelCantorInverse.lean:105:29: warning: Try `simp at E` instead of `simpa using E`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.lift_division' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.invert_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.invert_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

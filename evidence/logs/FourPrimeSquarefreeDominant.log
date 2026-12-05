@@ -1,0 +1,10 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.large_forces_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.star_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.very_large_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.five_mod_eight_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

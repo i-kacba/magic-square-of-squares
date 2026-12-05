@@ -1,0 +1,14 @@
+'MagicSquares.Witness.Rectangle.cover_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rectangle.projected_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rectangle.grid_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rectangle.grid_positive_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rectangle.completion_iff_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rectangle.seed_has_five_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rectangle.tangent_and_secant_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Rectangle.exact_remainder_for_both_secants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.Rectangle.integer_rectangle_from_secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.Rectangle.second_secant_is_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

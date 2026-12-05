@@ -1,0 +1,56 @@
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:58:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:81:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:83:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:297:38: warning: This simp argument is unused:
+  Zsqrtd.re_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Zsqrtd.im_mul, Zsqrtd.im_neg, Zsqrtd.re_star, Zsqrtd.im_star]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:297:83: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:300:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:312:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessFivePrimeFiveStars.lean:355:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'MagicSquareCenter.Witness.FivePrimeFiveStars.sample_excluded_split_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.inverse_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.first_corner_targets' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.second_corner_targets' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.distinct_row_types' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.full_rank_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.no_corner_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.no_matched_corner_arithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.inverse_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.excluded_five_by_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.section_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.control_aligned' depends on axioms: [propext]
+'MagicSquareCenter.Witness.FivePrimeFiveStars.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

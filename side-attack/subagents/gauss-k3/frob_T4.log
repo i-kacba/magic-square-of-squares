@@ -1,0 +1,37 @@
+T4: magic plane
+   p=7 (p mod 4 = 3): 0 points of the magic plane with D a nonzero square
+   p=11 (p mod 4 = 3): 0 points of the magic plane with D a nonzero square
+   p=13 (p mod 4 = 1): 8 points of the magic plane with D a nonzero square
+      (m,a,b)=(11, 3, 9) N1..N3=[-6, -42, -9654] eps=1 charpoly=[1, 6, 39, 3380, 6591, 171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(12, 11, 5) N1..N3=[-6, -42, -9654] eps=1 charpoly=[1, 6, 39, 3380, 6591, 171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(12, 11, 8) N1..N3=[6, -42, 9654] eps=1 charpoly=[1, -6, 39, -3380, 6591, -171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(12, 8, 11) N1..N3=[6, -42, 9654] eps=1 charpoly=[1, -6, 39, -3380, 6591, -171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(7, 12, 4) N1..N3=[6, -42, 9654] eps=1 charpoly=[1, -6, 39, -3380, 6591, -171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(5, 10, 1) N1..N3=[6, -42, 9654] eps=1 charpoly=[1, -6, 39, -3380, 6591, -171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(3, 6, 2) N1..N3=[6, -42, 9654] eps=1 charpoly=[1, -6, 39, -3380, 6591, -171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(8, 12, 10) N1..N3=[6, -42, 9654] eps=1 charpoly=[1, -6, 39, -3380, 6591, -171366, 4826809] integral=True cyclotomic degree=2 irreducible=False even=False
+   p=17 (p mod 4 = 1): 8 points of the magic plane with D a nonzero square
+      (m,a,b)=(15, 1, 11) N1..N3=[8, -378, -4792] eps=-1 charpoly=[1, -8, 221, 0, -63869, 668168, -24137569] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(1, 8, 14) N1..N3=[8, -378, -4792] eps=-1 charpoly=[1, -8, 221, 0, -63869, 668168, -24137569] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(10, 16, 13) N1..N3=[-10, 678, 7670] eps=1 charpoly=[1, 10, -289, -5780, -83521, 835210, 24137569] integral=True cyclotomic degree=4 irreducible=False even=False
+      (m,a,b)=(11, 14, 1) N1..N3=[8, -378, -4792] eps=-1 charpoly=[1, -8, 221, 0, -63869, 668168, -24137569] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(3, 16, 7) N1..N3=[-20, -314, 13420] eps=-1 charpoly=[1, 20, 357, 0, -103173, -1670420, -24137569] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(13, 3, 12) N1..N3=[-10, 678, 7670] eps=1 charpoly=[1, 10, -289, -5780, -83521, 835210, 24137569] integral=True cyclotomic degree=4 irreducible=False even=False
+      (m,a,b)=(7, 12, 13) N1..N3=[8, -378, -4792] eps=-1 charpoly=[1, -8, 221, 0, -63869, 668168, -24137569] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(16, 8, 14) N1..N3=[-8, -378, 4792] eps=-1 charpoly=[1, 8, 221, 0, -63869, -668168, -24137569] integral=True cyclotomic degree=2 irreducible=False even=False
+   p=19 (p mod 4 = 3): 8 points of the magic plane with D a nonzero square
+      (m,a,b)=(15, 7, 9) N1..N3=[2, -490, -5806] eps=1 charpoly=[1, -2, 247, 1444, 89167, -260642, 47045881] integral=True cyclotomic degree=0 irreducible=True even=False
+      (m,a,b)=(11, 18, 14) N1..N3=[2, -490, -5806] eps=1 charpoly=[1, -2, 247, 1444, 89167, -260642, 47045881] integral=True cyclotomic degree=0 irreducible=True even=False
+      (m,a,b)=(10, 7, 11) N1..N3=[16, -10, -2288] eps=-1 charpoly=[1, -16, 133, 0, -48013, 2085136, -47045881] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(4, 2, 3) N1..N3=[-10, 214, -15706] eps=1 charpoly=[1, 10, -57, 4332, -20577, 1303210, 47045881] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(6, 7, 2) N1..N3=[-12, 182, -2412] eps=-1 charpoly=[1, 12, -19, 0, 6859, -1563852, -47045881] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(10, 6, 11) N1..N3=[2, -490, -5806] eps=1 charpoly=[1, -2, 247, 1444, 89167, -260642, 47045881] integral=True cyclotomic degree=0 irreducible=True even=False
+      (m,a,b)=(15, 7, 1) N1..N3=[16, -10, -2288] eps=-1 charpoly=[1, -16, 133, 0, -48013, 2085136, -47045881] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(3, 4, 9) N1..N3=[16, -10, -2288] eps=-1 charpoly=[1, -16, 133, 0, -48013, 2085136, -47045881] integral=True cyclotomic degree=2 irreducible=False even=False
+   p=23 (p mod 4 = 3): 6 points of the magic plane with D a nonzero square
+      (m,a,b)=(1, 2, 10) N1..N3=[20, 262, 3860] eps=-1 charpoly=[1, -20, 69, 0, -36501, 5596820, -148035889] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(6, 4, 5) N1..N3=[26, -1946, -14854] eps=1 charpoly=[1, -26, 1311, -23276, 693519, -7275866, 148035889] integral=True cyclotomic degree=0 irreducible=True even=False
+      (m,a,b)=(12, 6, 13) N1..N3=[-4, -122, 764] eps=-1 charpoly=[1, 4, 69, 0, -36501, -1119364, -148035889] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(2, 19, 3) N1..N3=[-20, 262, -3860] eps=-1 charpoly=[1, 20, 69, 0, -36501, -5596820, -148035889] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(16, 4, 10) N1..N3=[18, 646, 8178] eps=1 charpoly=[1, -18, -161, 2116, -85169, -5037138, 148035889] integral=True cyclotomic degree=2 irreducible=False even=False
+      (m,a,b)=(14, 3, 5) N1..N3=[-2, 1062, 3166] eps=1 charpoly=[1, 2, -529, -2116, -279841, 559682, 148035889] integral=True cyclotomic degree=4 irreducible=False even=False

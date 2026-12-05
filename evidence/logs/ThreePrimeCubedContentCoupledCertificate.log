@@ -1,0 +1,2 @@
+'ThreePrimeResidual.CubedContent.Coupled.PairSpec.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.Row.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

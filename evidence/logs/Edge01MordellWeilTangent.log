@@ -1,0 +1,9 @@
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.tangent_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.tangent_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.rawFourth_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

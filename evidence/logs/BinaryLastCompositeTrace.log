@@ -1,0 +1,3 @@
+'ThreePrimeResidual.Physical.Binary.Last.Composite.trace_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

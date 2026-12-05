@@ -1,0 +1,2 @@
+'BinaryTraceDescent.primitive_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.half_of_plain' depends on axioms: [propext, Classical.choice, Quot.sound]

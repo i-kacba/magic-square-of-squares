@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.abscissa_controlled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01MordellWeil.ordinate_controlled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

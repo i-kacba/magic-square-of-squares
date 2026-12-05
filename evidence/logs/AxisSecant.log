@@ -1,0 +1,4 @@
+'MagicSquareAxisSecant.not_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisSecant.not_signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisSecant.both_axes_of_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisSecant.official_has_both_axes' depends on axioms: [propext, Classical.choice, Quot.sound]

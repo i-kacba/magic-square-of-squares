@@ -1,0 +1,11 @@
+lean/MagicSquareResearch/ThreePrimeLayoutContent.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+lean/MagicSquareResearch/ThreePrimeLayoutContent.lean:79:30: warning: This simp argument is unused:
+  D
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [target]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.Physical.layout_common_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

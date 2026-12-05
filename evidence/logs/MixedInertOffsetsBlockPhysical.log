@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedInertOffsets.cell_eq_block_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedInertOffsets.physical_block_axes' depends on axioms: [propext, Classical.choice, Quot.sound]

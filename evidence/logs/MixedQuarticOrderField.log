@@ -1,0 +1,2 @@
+'MixedQuarticOrder.poly_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.leftMul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]

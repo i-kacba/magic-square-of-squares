@@ -1,0 +1,9 @@
+'MagicSquareCenter.EdgePole.four_large_primes_of_missing_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgePole.edge_prime_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.primitive_edge_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.edge_five_prime_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.four_large_primes_of_small_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

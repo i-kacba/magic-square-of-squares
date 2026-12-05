@@ -1,0 +1,3 @@
+'MagicSquareSupportTorus.four_corner_quotient_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSupportTorus.rank_three_taylor_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSupportTorus.three_corner_blocks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ThreePrimeResidual.EFEScaled.deepPhase_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.direction_of_equal_deepPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.prime_depth_of_equal_deepPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEScaled.deepPhase_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

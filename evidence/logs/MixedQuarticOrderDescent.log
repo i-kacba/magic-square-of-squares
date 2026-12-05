@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/MixedQuarticOrderDescent.lean:96:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MixedQuarticOrder.ideal_of_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.norm_square_of_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.global_masks_of_parities' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+bound=1048576 primitive=166870 slopes=333740 class_sizes_in_triangles=[(1, 163043), (2, 1316), (3, 303), (4, 41), (5, 8), (6, 8), (7, 2), (9, 1), (11, 1)]
+reciprocal_degeneracies=166870 canonical_pairs=5608
+BEST tests=2 class=3 p=1200/49 q=4/3 x=40/7 y=37/23 M=3129802 A=2639802 B=470400 mask=(False, False, False)
+(False, (False, False, False)): 2308
+(True, (False, False, False)): 3290
+reserved: 10
+best=2 M_square=0

@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.full_infinity_local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.full_infinity_at_1409' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.full_infinity_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.full_infinity_minimum_of_pole_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

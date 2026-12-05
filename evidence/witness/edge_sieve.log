@@ -1,0 +1,18 @@
+CONTROLS {(935, 238, 22, 35): 1309, (15, 42, 2, 35): 189}
+SIEVE prime=2 modulus=512 counts=(432, 432, 432) signatures=(32, 32, 32)
+SIEVE prime=3 modulus=81 counts=(108, 108, 108) signatures=(8, 8, 8)
+SIEVE prime=5 modulus=3125 counts=(60, 60, 40) signatures=(12, 12, 8)
+SIEVE prime=7 modulus=343 counts=(60, 60, 40) signatures=(8, 8, 8)
+SIEVE prime=11 modulus=121 counts=(60, 60, 30) signatures=(8, 8, 6)
+SIEVE prime=13 modulus=169 counts=(24, 24, 9) signatures=(12, 12, 8)
+SIEVE prime=17 modulus=289 counts=(24, 24, 9) signatures=(8, 8, 8)
+SIEVE prime=37 modulus=1369 counts=(24, 24, 6) signatures=(12, 12, 8)
+SIEVE prime=23 modulus=23 counts=(24, 24, 4) signatures=(8, 8, 4)
+COMPLETE primes=191 quadric=24 cubic=24 individual=4
+RETAIN (2, 13, 37, 962)
+RETAIN (15, 42, 2, 35)
+RETAIN (935, 238, 22, 35)
+RETAIN (539682, 1887, 143, 2)
+RATIONAL tuple=(15, 42, 2, 35) T=189 status=('collision', Fraction(24, 1), (Fraction(7, 1), Fraction(1, 1), Fraction(10, 1), Fraction(2, 1), Fraction(14, 1), Fraction(10, 1)))
+RATIONAL tuple=(935, 238, 22, 35) T=1309 status=('collision', Fraction(24, 1), (Fraction(7, 1), Fraction(1, 1), Fraction(10, 1), Fraction(2, 1), Fraction(14, 1), Fraction(10, 1)))
+SEARCH k0,k3<=96 known_classes=2 known_points=2

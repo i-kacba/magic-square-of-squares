@@ -1,0 +1,9 @@
+1fbc14998eff1227cf26ccea65cccf1a408b1e9e66ac670bc61cd302e941f31c  OneInteriorPhaseExclude.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.OneInteriorPhase.oriented_profile_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.OneInteriorPhase.extra_oriented_profile_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

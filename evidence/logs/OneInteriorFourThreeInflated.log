@@ -1,0 +1,5 @@
+e970de78e36c0b755daf6ad12f77a131234d42b4ba1c0d23aa72efa548e79b01  OneInteriorFourThreeInflated.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.OneInteriorFourThree.inflated_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.OneInteriorFourThree.inflated_has_shared_prime' depends on axioms: [propext, Quot.sound]

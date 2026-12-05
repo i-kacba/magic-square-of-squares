@@ -1,0 +1,4 @@
+'MagicSquareCenter.Witness.FourPrimeTwoOdd.offset_dvd_of_odd_interior' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.FourPrimeTwoOdd.no_two_odd_interiors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

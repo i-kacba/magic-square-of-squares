@@ -1,0 +1,2 @@
+EXAMPLE rank-drop ('rect', 64, 3) ((31, 17, 25, 17, 25, 31, 25, 31, 17), (-31, -17, 25, 17, 25, 31, 25, 31, 17), (65, 47, 79, 79, 65, 47, 47, -79, 65), (-65, -47, 79, 79, 65, 47, 47, -79, 65)) polar rank 3
+FINAL rectangles 64 128 [('configurations', 9856), ('rank-drop collision by complement', 9856)]

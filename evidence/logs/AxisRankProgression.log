@@ -1,0 +1,8 @@
+'MagicSquareAxisRankProgression.finite_double_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankProgression.no_group_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankProgression.double_of_positive_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankProgression.axis_not_signed_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankProgression.both_axes_of_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankProgression.official_has_no_signed_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+'MagicSquares.Witness.GenusTwoInterpolation.interpolation_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.WitnessGenusTwoInterpolation.0.MagicSquares.Witness.GenusTwoInterpolation.exact_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.GenusTwoInterpolation.residual_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.GenusTwoInterpolation.residual_no_rational_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.GenusTwoInterpolation.hermite_intersections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

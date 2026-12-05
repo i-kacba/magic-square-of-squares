@@ -1,0 +1,3 @@
+'GlobalQuartet.layout_product_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.signed_character_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.three_block_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

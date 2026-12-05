@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelDiskDivisor.infinity_center_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.infinity_relation' depends on axioms: [propext, Classical.choice, Quot.sound]

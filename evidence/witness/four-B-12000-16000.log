@@ -1,0 +1,2 @@
+FIRST family=B center=1034147085666769 sets=((37, (1, 6), 3), (41, (5, 4), 2), (1009, (15, 28), 1), (12037, (81, 74), 1)) offsets=157
+Four blocks family=B p_range=[12000,16000) centers=213 first=(1034147085666769, 12037, 157) last=(1372304677191601, 15973, 157) pairs_after_max_offset=669192 hits=0

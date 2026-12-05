@@ -1,0 +1,12 @@
+'MagicSquareCenter.EdgeBinaryQuartic.one_prime_blocks_of_card_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.ScaleClassFactorization.minimal_quartic_block_bijection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.one_prime_blocks_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgeBinaryQuartic.physical_sign_block_balanced_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedChabautyDisk.tail_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.tail_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.primitive_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyDisk.primitive_eq_zero_iff_seven_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

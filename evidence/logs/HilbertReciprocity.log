@@ -1,0 +1,6 @@
+'MagicSquareCorner5544.hilbert_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.hilbertFormula_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.hilbertFormula_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.hilbertFormula_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.hilbertFormula_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCorner5544.hilbertFormula_eq_one_or' depends on axioms: [propext, Classical.choice, Quot.sound]

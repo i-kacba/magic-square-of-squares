@@ -1,0 +1,5 @@
+'AxisRankHeightOrbit.nonsingular_of_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankHeightOrbit.double_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankHeightOrbit.double_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankHeightOrbit.lowerLog_eq_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisRankHeightOrbit.orbit_height_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

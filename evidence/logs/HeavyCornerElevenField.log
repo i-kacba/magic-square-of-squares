@@ -1,0 +1,4 @@
+'HeavyCornerEleven.CubicField.rational_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.CubicField.root_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.CubicField.norm_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.CubicField.rational_basis_discr' depends on axioms: [propext, Classical.choice, Quot.sound]

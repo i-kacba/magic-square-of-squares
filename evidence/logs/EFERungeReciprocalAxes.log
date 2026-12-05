@@ -1,0 +1,8 @@
+lean/MagicSquareResearch/EFERungeReciprocalAxes.lean:11:31: warning: This simp argument is unused:
+  toC
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [phase, map_div₀, map_pow, GaussianInt.toComplex_star, inv_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.EFERunge.reciprocal_axes' depends on axioms: [propext, Classical.choice, Quot.sound]

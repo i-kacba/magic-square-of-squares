@@ -1,0 +1,5 @@
+'MagicSquares.Witness.EdgeSieve.finite_sieve_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.four_classes_cover_every_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.two_controls' depends on axioms: [propext, Classical.choice, Quot.sound]

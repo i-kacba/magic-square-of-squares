@@ -1,0 +1,65 @@
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:78:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledPair.lean:254:51: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [B, star_mul, star_pow, map_mul, map_pow, F.kill, zero_pow (by decide : (2 : ℕ) ≠ 0), mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThreePrimeResidual.CubedContent.Coupled.simple_star_dvd' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.PairSpec.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledCertificate.lean:22:67: error: unsolved goals
+case false.true
+P : PairSpec
+D : PrimeWords
+h : P.atR = false
+k : skew P.m P.i P.j = true
+⊢ (↑D.p)⁻¹ ^ (P.u * 2) * ↑D.q ^ 2 * (↑D.r)⁻¹ ^ (P.v * 2) =
+    (↑D.p)⁻¹ ^ (P.u * Int.toNat 2) * ↑D.q ^ 2 * (↑D.r)⁻¹ ^ (P.v * Int.toNat 2)
+
+case true.true
+P : PairSpec
+D : PrimeWords
+h : P.atR = true
+k : skew P.m P.i P.j = true
+⊢ (↑D.p)⁻¹ ^ (P.u * 2) * (↑D.q)⁻¹ ^ (P.v * 2) * ↑D.r ^ 2 =
+    (↑D.p)⁻¹ ^ (P.u * Int.toNat 2) * (↑D.q)⁻¹ ^ (P.v * Int.toNat 2) * ↑D.r ^ 2
+lean/MagicSquareResearch/ThreePrimeCubedContentCoupledCertificate.lean:52:4: error: linarith failed to find a contradiction
+case true
+P : PairSpec
+D : PrimeWords
+I : Indices
+range : InRange I
+σ : Fin 4 → Bool
+L : Both (signedOffsets (words D I) σ)
+valid : P.Valid I
+p : 0 < ↑D.p
+t : 0 < ↑(otherPrime D P.atR)
+k : skew P.m P.i P.j = true
+E : 6 * ↑(activePrime D P.atR) ^ 2 < (↑D.p ^ P.u * ↑(otherPrime D P.atR) ^ P.v) ^ 2
+H : 6 * ↑(activePrime D P.atR) ^ 2 < (↑D.p ^ P.u * ↑(otherPrime D P.atR) ^ P.v) ^ 2
+a✝ : 1 / 6 * (↑D.p ^ P.u * ↑(otherPrime D P.atR) ^ P.v) ^ Int.toNat 2 ≤ ↑(activePrime D P.atR) ^ 2
+⊢ False
+failed
+'ThreePrimeResidual.CubedContent.Coupled.PairSpec.meets' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.CubedContent.Coupled.Row.excluded' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

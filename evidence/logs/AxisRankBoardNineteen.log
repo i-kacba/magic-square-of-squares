@@ -1,0 +1,2 @@
+'MagicSquareModNineteen.one_step_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareModNineteen.nineteen_dvd_step' depends on axioms: [propext, Classical.choice, Quot.sound]

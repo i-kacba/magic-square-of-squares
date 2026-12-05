@@ -1,0 +1,3 @@
+'MagicSquareCenter.OffsetProductOverlap.five_factor_triple_light_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

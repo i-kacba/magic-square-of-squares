@@ -1,0 +1,2 @@
+'HeavyCornerEleven.cubic_no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeavyCornerEleven.theta_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]

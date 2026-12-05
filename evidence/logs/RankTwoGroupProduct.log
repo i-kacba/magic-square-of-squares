@@ -1,0 +1,4 @@
+'RankTwoGroup.Rows.primitive_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoGroup.Rows.coprime_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoGroup.Rows.word_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankTwoGroup.Rows.exceptional_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

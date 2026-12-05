@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelAnnulusProduct.small_prepared_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelAnnulusProduct.actual_finite_log' depends on axioms: [propext, Classical.choice, Quot.sound]

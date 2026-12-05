@@ -1,0 +1,7 @@
+'MagicSquareCenter.DoubleDepthCorners.primitive_denominators_and_phases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.edge_drop_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.DoubleDepthCorners.shared_denominator_all_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+lean/MagicSquareResearch/ThreePrimeSharedEdgeJointProjections.lean:136:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ThreePrimeResidual.SharedEdge.JointInterior.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointInterior.pure_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.SharedEdge.JointInterior.skew_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

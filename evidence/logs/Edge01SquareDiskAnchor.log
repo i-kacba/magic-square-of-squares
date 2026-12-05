@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.normalized_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SquareDisk.anchor_period_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

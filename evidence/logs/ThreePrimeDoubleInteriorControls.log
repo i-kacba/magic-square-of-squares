@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/ThreePrimeDoubleInteriorControls.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'ThreePrimeResidual.DoubleInterior.one_direction_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.DoubleInterior.coarse_bounds_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.DoubleInterior.prime_not_prime_square_control' depends on axioms: [propext]

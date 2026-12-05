@@ -1,0 +1,11 @@
+'MagicSquareCenter.PhaseRelations.one_repeated_prime_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.binary_row_iff_overlap_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.PhaseRelations.overlap_dvd_center_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.binary_iff_denominator_overlap_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.PhaseRelations.overlap_exponent_of_depth_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

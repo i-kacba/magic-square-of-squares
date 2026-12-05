@@ -1,0 +1,1 @@
+'MagicSquareCenter.official_implies_hourglass' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedKummerHalving.choose_quadratic_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerHalving.shift_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

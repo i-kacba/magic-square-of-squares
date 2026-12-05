@@ -1,0 +1,9 @@
+'MagicSquares.Witness.Elliptic.horizontal_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.horizontal_seeds_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.tangent_point_on_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.Elliptic.horizontal_double_secant_realizes_abscissae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.Elliptic.horizontal_double_secant_excludes_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+lean/MagicSquareResearch/MixedAbelAnnulusProductDisk.lean:61:74: warning: This simp argument is unused:
+  nsmul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, map_pow, D.leibniz, D.leibniz_pow, C, smul_zero, mul_zero, zero_add, D_disk_integral,
+    smul_eq_mul] at J
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/MixedAbelAnnulusProductDisk.lean:64:23: warning: This simp argument is unused:
+  nsmul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MixedAbelPolar.diskDerivative.leibniz, MixedAbelPolar.diskDerivative.leibniz_pow, dc, smul_zero,
+    mul_zero, zero_add, MixedAbelPolar.diskDerivative_series, smul_eq_mul, map_mul, map_pow] at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquareCenter.MixedAbelAnnulusProduct.D_disk' depends on axioms: [propext, Classical.choice, Quot.sound]

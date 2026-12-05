@@ -1,0 +1,2 @@
+BATCH 2 4 A ((10000, 29), (10001, 16)) B ((11000, 7), (11000, 19), (11001, 14), (11001, 20), (11002, 15), (11002, 23), (11002, 25), (11002, 27))
+FINAL 2 4 {'norm pairs': 16, 'cases': 159744, 'no rational direction': 159744, 'positive nonsquare discriminant': 159744}

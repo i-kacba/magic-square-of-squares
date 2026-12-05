@@ -1,0 +1,5 @@
+3305d2daf9c01ec8527661c8a7f85d176b83fe99ad74fc99ef802dae8f26c890  BinaryDepthPhaseCensus.py
+canonical ternary rows: 24, primitive rank-three normals up to sign: 552
+profile=(0, 1, 1, 1), types=6, normals=16, example=((1, 1, 1, 0), [(0, 1, -1, -1), (0, 1, -1, 1), (1, -1, 0, -1), (1, -1, 0, 1), (1, 0, -1, -1), (1, 0, -1, 1)])
+profile=(0, 1, 1, 2), types=5, normals=48, example=((2, 1, 1, 0), [(0, 1, -1, -1), (0, 1, -1, 1), (1, -1, -1, -1), (1, -1, -1, 0), (1, -1, -1, 1)])
+profile=(1, 1, 2, 2), types=4, normals=48, example=((2, 2, 1, 1), [(0, 1, -1, -1), (1, -1, -1, 1), (1, -1, 1, -1), (1, 0, -1, -1)])

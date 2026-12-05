@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedAbelDiskDivisor.scalar_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.ordinary_point_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.branch_point_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelDiskDivisor.point_ideal_away_x' depends on axioms: [propext, Classical.choice, Quot.sound]

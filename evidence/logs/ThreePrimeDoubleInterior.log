@@ -1,0 +1,5 @@
+'_private.ThreePrimeDoubleInterior.0.ThreePrimeResidual.DoubleInterior.corner_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.DoubleInterior.grid_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.DoubleInterior.square_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

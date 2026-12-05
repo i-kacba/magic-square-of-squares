@@ -1,0 +1,4 @@
+'MagicSquareCenter.MixedChabautyAbel.curve_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.abel_velocity_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.quintic_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.sextic_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

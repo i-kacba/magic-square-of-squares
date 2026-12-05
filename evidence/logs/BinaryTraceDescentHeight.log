@@ -1,0 +1,2 @@
+'BinaryTraceDescent.height_le_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.dup_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

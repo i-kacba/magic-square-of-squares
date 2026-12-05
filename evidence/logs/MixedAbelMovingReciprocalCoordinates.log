@@ -1,0 +1,9 @@
+'MagicSquareCenter.MixedAbelMovingReciprocal.centered_reciprocal_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.affine_differential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelMovingReciprocal.affine_parameter_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

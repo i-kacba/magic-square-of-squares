@@ -1,0 +1,8 @@
+Q2 formula and quadratic/cyclotomic projection identities OK
+type 0 and type 1 line identities OK
+Cross d=[2, 1]: product formula OK in all coordinates, primes [2, 3, 5, 7, 11, 13, 17, 23, 47, 79, 89]
+  untargeted rank=164, actual rows outside span=[]
+  strata sampled independently: rank=164, actual rows outside span=[]
+Bremner d=[5, 1, 2, 34]: product formula OK in all coordinates, primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 31, 41, 61, 67, 113, 271, 331, 373]
+  untargeted rank=547, actual rows outside span=[5, 41, 67, 113, 373]
+  strata sampled independently: rank=562, actual rows outside span=[]

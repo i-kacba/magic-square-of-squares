@@ -1,0 +1,4 @@
+'MagicSquares.Witness.SmoothEdge.mask_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.integral_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.clear_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.SmoothEdge.lift_to_squareclass_covers' depends on axioms: [propext, Classical.choice, Quot.sound]

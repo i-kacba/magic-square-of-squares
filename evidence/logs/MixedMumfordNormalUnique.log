@@ -1,0 +1,7 @@
+49d50a6222d18cce7c6c250853bebf07f6848da92d100e0b48be6765b1ba0fca  MixedMumfordNormalUnique.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'MagicSquareCenter.MixedMumfordNormal.exists_unique_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedMumfordNormal.reduced_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedMumfordNormal.valid_class_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedMumfordNormal.valid_class_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

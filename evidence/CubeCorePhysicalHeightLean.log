@@ -1,0 +1,1 @@
+'MagicSquareCenter.CubeCore.board_core_cubic_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

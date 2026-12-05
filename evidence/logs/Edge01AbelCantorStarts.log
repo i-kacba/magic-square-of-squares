@@ -1,0 +1,16 @@
+lean/MagicSquareResearch/Edge01AbelCantorStarts.lean:54:10: warning: This simp argument is unused:
+  mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sub_mul, mul_comm X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.translated_seed_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.double_seed_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Cantor.twice_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

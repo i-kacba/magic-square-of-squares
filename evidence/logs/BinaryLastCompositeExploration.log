@@ -1,0 +1,116 @@
+.lake/packages/mathlib/Mathlib/Algebra/Divisibility/Basic.lean:101:theorem exists_dvd_and_dvd_of_dvd_mul [DecompositionMonoid α] {b c a : α} (H : a ∣ b * c) :
+[[0, -29, 0, 275, 625], [0, -61, 0, 1075, 625], [0, 11, 0, -29, 25], [0, 43, 0, -61, 25], [0, 46, 0, 111, -64], [0, 14, 0, 240, -128]]
+[0, -29, 0, 275, 625] [1, 1, 0, [[15, 40]]] 1
+[0, -61, 0, 1075, 625] [2, 2, 0, [[15, 80], [35, 80]]] 1
+[0, 11, 0, -29, 25] [1, 1, 0, [[-13, 8]]] 1
+[0, 43, 0, -61, 25] [1, 1, 0, [[3, 16]]] 1
+[0, 46, 0, 111, -64] [1, 1, 0, [[169/196, 22385/2744]]] 1
+[0, 14, 0, 240, -128] [0, 0, 0, []] 1
+/-- A monoid is a decomposition monoid if every element is primal. An integral domain whose
+multiplicative monoid is a decomposition monoid, is called a pre-Schreier domain; it is a
+Schreier domain if it is moreover integrally closed. -/
+@[mk_iff] class DecompositionMonoid : Prop where
+  primal (a : α) : IsPrimal a
+
+theorem exists_dvd_and_dvd_of_dvd_mul [DecompositionMonoid α] {b c a : α} (H : a ∣ b * c) :
+    ∃ a₁ a₂, a₁ ∣ b ∧ a₂ ∣ c ∧ a = a₁ * a₂ := DecompositionMonoid.primal a H
+
+@[gcongr]
+theorem mul_dvd_mul_left (a : α) (h : b ∣ c) : a * b ∣ a * c := by
+  obtain ⟨d, rfl⟩ := h
+  use d
+  rw [mul_assoc]
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Basic.lean:136:theorem IsCoprime.of_mul_left_right (H : IsCoprime (x * y) z) : IsCoprime y z := by
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Basic.lean:149:  ⟨fun H => ⟨H.of_mul_left_left, H.of_mul_left_right⟩, fun ⟨H1, H2⟩ => H1.mul_left H2⟩
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Basic.lean:154:theorem IsCoprime.of_isCoprime_of_dvd_left (h : IsCoprime y z) (hdvd : x ∣ y) : IsCoprime x z := by
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Basic.lean:158:theorem IsCoprime.of_isCoprime_of_dvd_right (h : IsCoprime z y) (hdvd : x ∣ y) : IsCoprime z x :=
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Basic.lean:159:  (h.symm.of_isCoprime_of_dvd_left hdvd).symm
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Basic.lean:163:  h.of_isCoprime_of_dvd_left h₁ |>.of_isCoprime_of_dvd_right h₂
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Basic.lean:175:  (h.of_isCoprime_of_dvd_left ha).isUnit_of_dvd hb
+.lake/packages/mathlib/Mathlib/RingTheory/Coprime/Lemmas.lean:61:  x.reduced.cast.of_isCoprime_of_dvd_left Int.dvd_natAbs_self
+[[0, 144, 0, 6656, 102400], [0, 240, 0, 17408, 409600], [0, -104, 0, 3600, -40000], [0, -136, 0, 6000, -80000]]
+[0, 144, 0, 6656, 102400] [1, 1, 0, [[-48, 64]]] 1
+[0, 240, 0, 17408, 409600] [2, 2, 0, [[-128, 128], [64, 1664]]] 1
+[0, -104, 0, 3600, -40000] [1, 1, 0, [[40, 40]]] 1
+[0, -136, 0, 6000, -80000] [2, 2, 0, [[40, 80], [60, 80]]] 1
+.lake/packages/mathlib/Mathlib/NumberTheory/Fermat.lean:184:  obtain ⟨a, ha⟩ := (exists_sq_eq_two_iff hp2).mpr (Or.inl hp8)
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:123:lemma legendreSym_mersenne_two {p : ℕ} [Fact (mersenne p).Prime] (hp : 3 ≤ p) :
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:124:    legendreSym (mersenne p) 2 = 1 := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:126:  rw [legendreSym.at_two (by lia), ZMod.χ₈_nat_eq_if_mod_eight]
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:411:    simpa [leg3, mul_add_div, eq_comm] using legendreSym.eq_pow (2 * k + 1) 3
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:423:lemma two_mul_ω_pow [Fact q.Prime] (odd : Odd q) (leg3 : legendreSym q 3 = -1) :
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:435:    (leg2 : legendreSym q 2 = 1) :
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:440:    have leg := legendreSym.eq_pow q 2
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:456:    (leg2 : legendreSym q 2 = 1)
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:604:    (legendreSym_mersenne_three w <| hp.of_mersenne.odd_of_ne_two (by lia))
+.lake/packages/mathlib/Mathlib/NumberTheory/LucasLehmer.lean:605:    (legendreSym_mersenne_two w) (by simp [pow_add])
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean:96:    legendreSym p a = (-1) ^ #{x ∈ Ico 1 (p / 2).succ | p / 2 < (a * x.cast : ZMod p).val} := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean:206:    (ha0 : (a : ZMod p) ≠ 0) : legendreSym p a = (-1) ^ ∑ x ∈ Ico 1 (p / 2).succ, x * a / p := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:24:`legendreSym.at_two` and `ZMod.exists_sq_eq_two_iff` for `2` and
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:25:`legendreSym.at_neg_two` and `ZMod.exists_sq_eq_neg_two_iff` for `-2`.
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:59:/-- `legendreSym p 2` is given by `χ₈ p`. -/
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:60:theorem at_two (hp : p ≠ 2) : legendreSym p 2 = χ₈ p := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:62:  rw [legendreSym, ← this, quadraticChar_two ((ringChar_zmod_n p).substr hp), card p]
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:64:/-- `legendreSym p (-2)` is given by `χ₈' p`. -/
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:65:theorem at_neg_two (hp : p ≠ 2) : legendreSym p (-2) = χ₈' p := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:67:  rw [legendreSym, ← this, quadraticChar_neg_two ((ringChar_zmod_n p).substr hp), card p]
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:74:theorem exists_sq_eq_two_iff (hp : p ≠ 2) : IsSquare (2 : ZMod p) ↔ p % 8 = 1 ∨ p % 8 = 7 := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:75:  rw [FiniteField.isSquare_two_iff, card p]
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:108:    legendreSym q p * legendreSym p q = (-1) ^ (p / 2 * (q / 2)) := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:117:  rw [legendreSym, legendreSym, nc, nc, h, map_mul, mul_rotate', mul_comm (p / 2), ← pow_two,
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:124:    legendreSym q p = (-1) ^ (p / 2 * (q / 2)) * legendreSym p q := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean:157:    (f := fun x ↦ @legendreSym x { out := prime_of_mem_primeFactorsList x.2 } a₁)
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean:158:    (g := fun x ↦ @legendreSym x { out := prime_of_mem_primeFactorsList x.2 } a₂)
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean:221:          rw [legendreSym.mod, Int.emod_emod_of_dvd _ (Int.natCast_dvd_natCast.2 <|
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean:324:  value_at 2 χ₈.toMonoidHom (fun p pp => @legendreSym.at_two p ⟨pp⟩) hb
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean:328:  value_at (-2) χ₈'.toMonoidHom (fun p pp => @legendreSym.at_neg_two p ⟨pp⟩) hb
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:30:`legendreSym.at_two` and `ZMod.exists_sq_eq_two_iff` for `2`,
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:31:`legendreSym.at_neg_two` and `ZMod.exists_sq_eq_neg_two_iff` for `-2`.
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:115:/-- We have the congruence `legendreSym p a ≡ a ^ (p / 2) mod p`. -/
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:116:theorem eq_pow (a : ℤ) : (legendreSym p a : ZMod p) = (a : ZMod p) ^ (p / 2) := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:125:      rw [legendreSym, quadraticChar_eq_one_of_char_two hc ha]
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:166:theorem sq_one {a : ℤ} (ha : (a : ZMod p) ≠ 0) : legendreSym p a ^ 2 = 1 :=
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:170:theorem sq_one' {a : ℤ} (ha : (a : ZMod p) ≠ 0) : legendreSym p (a ^ 2) = 1 := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:234:/-- If `legendreSym p a = -1`, then the only solution of `x^2 - a*y^2 = 0` in `ℤ/pℤ`
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:249:/-- If `legendreSym p a = -1` and `p` divides `x^2 - a*y^2`, then `p` must divide `x` and `y`. -/
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:274:theorem legendreSym.at_neg_one (hp : p ≠ 2) : legendreSym p (-1) = χ₄ p := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/Basic.lean:279:theorem legendreSym.at_neg (hp : p ≠ 2) (a : ℤ) : legendreSym p (-a) = χ₄ p * legendreSym p a := by
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean:37:theorem quadraticChar_two [DecidableEq F] (hF : ringChar F ≠ 2) :
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean:43:theorem FiniteField.isSquare_two_iff :
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean:51:    rw [← quadraticChar_one_iff_isSquare (Ring.two_ne_zero hF), quadraticChar_two hF,
+.lake/packages/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean:59:    quadraticChar_two hF, @cast_natCast _ (ZMod 4) _ _ _ (by decide : 4 ∣ 8)]
+.lake/packages/mathlib/Mathlib/Algebra/Divisibility/Basic.lean:101:theorem exists_dvd_and_dvd_of_dvd_mul [DecompositionMonoid α] {b c a : α} (H : a ∣ b * c) :
+.lake/packages/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:219:theorem dvd_prime_pow {p : ℕ} (pp : Prime p) {m i : ℕ} : i ∣ p ^ m ↔ ∃ k ≤ m, i = p ^ k := by
+[[1, -1, 2, -1], [2, -1, 1, -1], [1, 1, 2, 1], [2, 1, 1, 1]]
+1 0 1 rank [1, 1] tors 1
+1 0 -1 rank [0, 0] tors 3
+1 0 5 rank [0, 0] tors 1
+1 0 -5 rank [1, 1] tors 1
+1 1 1 rank [1, 1] tors 1
+1 1 -1 rank [1, 1] tors 1
+1 1 5 rank [1, 1] tors 1
+1 1 -5 rank [0, 0] tors 1
+2 0 1 rank [1, 1] tors 1
+2 0 -1 rank [1, 1] tors 1
+2 0 5 rank [1, 1] tors 1
+2 0 -5 rank [1, 1] tors 1
+2 1 1 rank [1, 1] tors 1
+2 1 -1 rank [1, 1] tors 1
+2 1 5 rank [1, 1] tors 1
+2 1 -5 rank [0, 0] tors 1
+3 0 1 rank [0, 0] tors 3
+3 0 -1 rank [1, 1] tors 1
+3 0 5 rank [1, 1] tors 1
+3 0 -5 rank [0, 0] tors 1
+3 1 1 rank [1, 1] tors 1
+3 1 -1 rank [1, 1] tors 1
+3 1 5 rank [1, 1] tors 1
+3 1 -5 rank [0, 0] tors 1
+4 0 1 rank [1, 1] tors 1
+4 0 -1 rank [1, 1] tors 1
+4 0 5 rank [1, 1] tors 1
+4 0 -5 rank [1, 1] tors 1
+4 1 1 rank [1, 1] tors 1
+4 1 -1 rank [1, 1] tors 1
+4 1 5 rank [1, 1] tors 1
+4 1 -5 rank [0, 0] tors 1

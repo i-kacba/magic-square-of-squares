@@ -1,0 +1,28 @@
+f=x*(77*x^2+3)*(17*x^2+63);
+jadd(D,E,F)={
+ my(u=D[1],v=D[2],w=E[1],z=E[2],a,b,d,U,V);
+ a=gcdext(u,w); b=gcdext(a[3],v+z); d=b[3];
+ U=u*w/d^2;
+ V=((b[1]*a[1]*u*z+b[1]*a[2]*w*v+b[2]*(v*z+F))/d)%U;
+ while(poldegree(U)>2, U=(F-V^2)/U; U=U/pollead(U); V=(-V)%U);
+ [U/pollead(U),V]
+};
+jmul(n,P,F)={my(D=[1,0]);while(n>0,if(n%2,D=jadd(D,P,F));n=floor(n/2);if(n>0,P=jadd(P,P,F)));D};
+p=19; fp=Mod(1,p)*f; pp=[Mod(1,p)*(x-1),Mod(80,p)];
+N=328;forprime(q=2,N,while(N%q==0 && poldegree(jmul(N/q,pp,fp)[1])==0,N=N/q));
+print("reduction order of [P-infinity]=",N);
+print("order multiple verified=",jmul(N,pp,fp));
+P=[x-1,80];W=[x,0];
+D=jadd(jmul(N+1,P,f),W,f);
+print("u degree=",poldegree(D[1])," v degree=",poldegree(D[2]));
+print("u mod p^2=",lift(Mod(1,p^2)*D[1]));
+print("v mod p^2=",lift(Mod(1,p^2)*D[2]));
+print("v(0)/p mod p=",lift(Mod(polcoef(D[2],0)/p,p)));
+quit()
+
+reduction order of [P-infinity]=41
+order multiple verified=[Mod(1, 19), Mod(0, 19)]
+u degree=2 v degree=1
+u mod p^2=x^2 + 132*x
+v mod p^2=327*x + 152
+v(0)/p mod p=8

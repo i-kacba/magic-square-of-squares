@@ -1,0 +1,1 @@
+'MagicSquares.Witness.EdgeSieve.fourth_power_valuations' depends on axioms: [propext, Classical.choice, Quot.sound]

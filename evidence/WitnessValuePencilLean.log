@@ -1,0 +1,18 @@
+'MagicSquares.Witness.ValuePencil.integer_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.flip_scale_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.turn_homogeneous_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.ValuePencil.mixed_homogeneous_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.ValuePencil.flip_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.flip_mixed_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.pencil_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.corner_edge_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.ratio_from_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.conic_second_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.cubic_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.base_and_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.turn_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.ValuePencil.flip_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]

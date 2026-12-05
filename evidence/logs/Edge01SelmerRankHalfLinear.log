@@ -1,0 +1,3 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.linear_half_of_paired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'MagicSquareCenter.MixedAbelPolar.meromorphic_residue_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

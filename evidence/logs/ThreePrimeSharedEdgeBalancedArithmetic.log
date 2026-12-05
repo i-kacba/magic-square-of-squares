@@ -1,0 +1,5 @@
+'ThreePrimeResidual.SharedEdge.Balanced.balanced_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.Balanced.one_change_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.Balanced.depth_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.Balanced.depth_pure_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.SharedEdge.Balanced.depth_skew_height' depends on axioms: [propext, Classical.choice, Quot.sound]

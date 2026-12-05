@@ -1,0 +1,3 @@
+'MagicSquares.Witness.DoubleSeed.equal_normalized_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.DoubleSeed.proportional_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.DoubleSeed.control_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

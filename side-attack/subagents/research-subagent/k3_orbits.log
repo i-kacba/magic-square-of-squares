@@ -1,0 +1,12 @@
+primitive, strict height minima (all nondegenerate edge moves), also unable to reach diagonal by generic fibre translations: 918 572 569
+first examples, witnessing primes by fixed edge: [((89, 191, 329), [29, 29, 29]), ((23, 289, 527), [29, 29, 29]), ((97, 553, 833), [29, 29, 29]), ((17, 697, 1127), [29, 59, 29]), ((287, 2263, 4991), [47, 37, 47]), ((1871, 4991, 5609), [29, 29, 29])]
+bound, triangles, minima, exclusion certified: 10000 12 9 8
+bound, triangles, minima, exclusion certified: 100000 48 29 28
+bound, triangles, minima, exclusion certified: 1000000 170 105 102
+bound, triangles, minima, exclusion certified: 10000000 472 289 286
+bound, triangles, minima, exclusion certified: 50000000 918 572 569
+directed nontrivial moves (including outside bound): 11916
+Jacobi product change masks: [(0, 2208), (1, 748), (2, 960), (3, 2176), (60, 1312), (61, 766), (62, 1028), (63, 2718)]
+invariant monomials products of six characters: [0, 12, 20, 24, 36, 40, 48, 60]
+signature multiplicities: Counter({(-1, 1, 1, 1, 1, 1): 152, (1, -1, -1, -1, -1, -1): 143, (1, -1, 1, 1, 1, 1): 129, (1, 1, 1, 1, 1, 1): 109, (-1, 1, -1, -1, -1, -1): 102, (1, 1, -1, -1, -1, -1): 101, (-1, -1, -1, -1, -1, -1): 94, (-1, -1, 1, 1, 1, 1): 88})
+first changed example 1 ((23, 289, 527), (4199087, 6646609, 52762441), (-1, 1, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1))

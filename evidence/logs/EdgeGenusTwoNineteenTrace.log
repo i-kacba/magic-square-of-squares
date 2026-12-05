@@ -1,0 +1,75 @@
+f=x*(77*x^2+3)*(17*x^2+63);
+jadd(D,E,F)={
+ my(u=D[1],v=D[2],w=E[1],z=E[2],a,b,d,U,V);
+ a=gcdext(u,w); b=gcdext(a[3],v+z); d=b[3];
+ U=u*w/d^2;
+ V=((b[1]*a[1]*u*z+b[1]*a[2]*w*v+b[2]*(v*z+F))/d)%U;
+ while(poldegree(U)>2, U=(F-V^2)/U; U=U/pollead(U); V=(-V)%U);
+ [U/pollead(U),V]
+};
+jmul(n,P,F)={my(D=[1,0]);while(n>0,if(n%2,D=jadd(D,P,F));n=floor(n/2);if(n>0,P=jadd(P,P,F)));D};
+
+p=19;P=[x-1,80];W=[x,0];
+row(d)={lift(Mod(1,361)*d)};
+coefrow(v,n)={vector(n+1,i,lift(Mod(polcoef(v,i-1),361)))};
+audit(name,D,E,F,kind)={
+ my(u=D[1],v=D[2],w=E[1],z=E[2],a,b,d,U,V,Q,L,T,out);
+ a=gcdext(u,w); b=gcdext(a[3],v+z); d=b[3];
+ U=u*w/d^2;
+ V=((b[1]*a[1]*u*z+b[1]*a[2]*w*v+b[2]*(v*z+F))/d)%U;
+ if(poldegree(d)!=0,error("nontrivial cancellation ",name));
+ if(kind==1,print(name," inverse of 2v mod u: ",coefrow(b[2],1)),
+    print(name," Bezout for u,w: ",coefrow(a[1],1)," ",coefrow(a[2],1)));
+ print("V=",coefrow(V,3));
+ if(poldegree(U)>2,
+  Q=(F-V^2)/U; L=pollead(Q); T=Q/L;
+  print("reduction constant=",lift(Mod(L,361)));
+  print("new u=",coefrow(T,2)," new v=",coefrow((-V)%T,1));
+  out=[T,(-V)%T],
+  print("none");
+  print("new u=",coefrow(U,2)," new v=",coefrow(V,1));out=[U,V]);
+ if((F-out[2]^2)%out[1]!=0,error("invalid divisor ",name));
+ out
+};
+d2=audit("2P",P,P,f,1);
+d4=audit("4P",d2,d2,f,1);
+d8=audit("8P",d4,d4,f,1);
+d16=audit("16P",d8,d8,f,1);
+d32=audit("32P",d16,d16,f,1);
+d34=audit("34P",d32,d2,f,0);
+dW=audit("8P+W",d8,W,f,0);
+dFinal=audit("42P+W",d34,dW,f,0);
+quit()
+
+2P inverse of 2v mod u: [88, 0]
+V=[307, 134, 0, 0]
+none
+new u=[1, 359, 1] new v=[307, 134]
+4P inverse of 2v mod u: [91, 358]
+V=[156, 107, 146, 32]
+reduction constant=59
+new u=[334, 290, 1] new v=[260, 270]
+8P inverse of 2v mod u: [330, 61]
+V=[172, 206, 235, 231]
+reduction constant=67
+new u=[301, 206, 1] new v=[179, 288]
+16P inverse of 2v mod u: [270, 63]
+V=[176, 288, 175, 227]
+reduction constant=94
+new u=[311, 266, 1] new v=[156, 256]
+32P inverse of 2v mod u: [329, 167]
+V=[171, 90, 298, 188]
+reduction constant=34
+new u=[0, 320, 1] new v=[190, 174]
+34P Bezout for u,w: [99, 271] [1, 90]
+V=[190, 298, 23, 291]
+reduction constant=154
+new u=[35, 56, 1] new v=[274, 16]
+8P+W Bezout for u,w: [6, 0] [208, 355]
+V=[0, 337, 9, 0]
+reduction constant=226
+new u=[136, 300, 1] new v=[141, 197]
+42P+W Bezout for u,w: [259, 355] [82, 6]
+V=[209, 158, 72, 203]
+reduction constant=306
+new u=[0, 132, 1] new v=[152, 327]

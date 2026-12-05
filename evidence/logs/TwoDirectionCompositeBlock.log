@@ -1,0 +1,5 @@
+2e97151846f160af35129aa2f8ddc79f5f7f5e83f9f6f866d6c098f54e5b318e  TwoDirectionCompositeBlock.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'TwoDirectionComposite.Block.extreme_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDirectionComposite.align' depends on axioms: [propext, Quot.sound]

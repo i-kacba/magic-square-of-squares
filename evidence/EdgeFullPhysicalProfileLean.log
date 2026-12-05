@@ -1,0 +1,11 @@
+'MagicSquareCenter.EdgePole.full_physical_blocks_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.full_physical_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.full_physical_blocks_of_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.full_physical_profile_of_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.full_physical_center_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.EdgePole.four_large_primes_of_missing_full_physical_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.EdgePole.four_large_primes_below_full_physical_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

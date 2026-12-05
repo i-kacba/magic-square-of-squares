@@ -1,0 +1,2 @@
+'MagicSquares.Witness.EdgeSieve.single_cover_fourth_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.edge_coupled_quartics' depends on axioms: [propext, Classical.choice, Quot.sound]

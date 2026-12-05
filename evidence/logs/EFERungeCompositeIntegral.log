@@ -1,0 +1,2 @@
+'ThreePrimeResidual.EFERunge.primitive_conjugates_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERunge.four_composite_charts' depends on axioms: [propext, Classical.choice, Quot.sound]

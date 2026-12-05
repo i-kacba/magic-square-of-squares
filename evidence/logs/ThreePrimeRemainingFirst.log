@@ -1,0 +1,7 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+941b016ebd96ec4fdd5f0600914ba39f6cd4ec1fa37106b9ccd887c16069f09c  ThreePrimeRemainingFirst.lean
+1e0286c159570d7d88af074289a28bb439cf44d05b0be13e4dfc5f7267d32584  ThreePrimeRemainingFirstBounds.lean
+7552a63fe0e66c5110b2bd06373906118ad57c177e46366d19802f55a9a7c0a8  ThreePrimeRemainingFirstArithmetic.lean
+'ThreePrimeResidual.RemainingFirst.remaining_first_count' does not depend on any axioms
+'ThreePrimeResidual.RemainingFirst.no_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.RemainingFirst.excluded_of_key' depends on axioms: [propext, Classical.choice, Quot.sound]

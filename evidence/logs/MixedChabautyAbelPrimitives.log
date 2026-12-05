@@ -1,0 +1,7 @@
+'MagicSquareCenter.MixedChabautyAbel.sum_normalized_primitives_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.derivative_integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedChabautyAbel.partition_primitives_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

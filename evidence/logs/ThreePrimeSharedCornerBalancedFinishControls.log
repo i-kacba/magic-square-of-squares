@@ -1,0 +1,2 @@
+'ThreePrimeResidual.SharedCornerBalanced.Finish.physical_sign_control' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.SharedCornerBalanced.Finish.coupled_residue_control' depends on axioms: [propext, Quot.sound]

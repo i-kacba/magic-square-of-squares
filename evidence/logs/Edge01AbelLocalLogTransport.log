@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.pairLocalLog_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01Abel.Fibre.Annular.localLog_disk_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

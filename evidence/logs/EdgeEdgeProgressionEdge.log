@@ -1,0 +1,3 @@
+'GlobalQuartet.EdgeEdgeProgression.positive_edge_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.EdgeEdgeProgression.negative_edge_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.EdgeEdgeProgression.edge_squared' depends on axioms: [propext, Classical.choice, Quot.sound]

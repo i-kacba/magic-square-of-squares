@@ -1,0 +1,28 @@
+Split D projection: degree-23 squarefree quartic discriminant modulo 7; four reciprocal fixed points.
+Quotient discriminant: (3*k - 1)**2*(9*k**10 + 174*k**9 + 2005*k**8 + 11384*k**7 + 35330*k**6 - 9980*k**5 - 19358*k**4 - 3368*k**3 + 949*k**2 + 254*k + 9)
+Quotient has good reduction at 5 and 7, with the triple fiber smooth.
+At 7, middle direction 1 allows (x,y) = [(1, 1), (1, -1), (-1, 1), (-1, -1)]
+At 7, middle direction I allows (x,y) = [(I, I), (I, -I), (-I, I), (-I, -I)]
+Projected phases at 7 are (w,u) = (±1,±1).
+F_5^n points: [13, 33, 124, 653]
+Frobenius characteristic polynomial: T**8 + 7*T**7 + 28*T**6 + 81*T**5 + 194*T**4 + 405*T**3 + 700*T**2 + 875*T + 625
+Q factorization: [(T**2 + 3*T + 5, 1), (T**6 + 4*T**5 + 11*T**4 + 28*T**3 + 55*T**2 + 100*T + 125, 1)]
+F_7^n points: [13, 57, 400, 2437]
+Frobenius characteristic polynomial: T**8 + 5*T**7 + 16*T**6 + 57*T**5 + 178*T**4 + 399*T**3 + 784*T**2 + 1715*T + 2401
+Q factorization: [(T**8 + 5*T**7 + 16*T**6 + 57*T**5 + 178*T**4 + 399*T**3 + 784*T**2 + 1715*T + 2401, 1)]
+Nonidentity root-ratio factors (degree, leading coefficient, multiplicity): [(8, 2401, 1), (24, 117649, 2)]
+Projective k height bounded by 20
+(0, 0) [((0, 1), (0, 1))]
+(0, 3) [((0, 1), (3, 1))]
+(0, None) [((0, 1), (1, 0))]
+(1, 6) [((1, 1), (-1, 1))]
+(2, 0) [((-1, 3), (0, 1))]
+(2, 5) [((-1, 3), (1, 3))]
+(2, 6) [((-1, 3), (-1, 1))]
+(4, None) [((5, 3), (-9, 7)), ((1, 9), (1, 0))]
+(5, 1) [((1, 3), (1, 1))]
+(6, 1) [((-1, 1), (1, 1))]
+(None, 0) [((1, 0), (0, 1))]
+(None, 6) [((1, 0), (-1, 1))]
+(None, None) [((1, 0), (1, 0))]
+Off-boundary values of l/k: [Fraction(-1, 1), Fraction(-27, 35), Fraction(3, 1)] (all nonsquares).

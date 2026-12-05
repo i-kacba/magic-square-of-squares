@@ -1,0 +1,2 @@
+'MagicSquareAxisRankSupersingular.transverse_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankSupersingular.no_transverse_relation' depends on axioms: [propext, Classical.choice, Quot.sound]

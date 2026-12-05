@@ -1,0 +1,8 @@
+lean/MagicSquareResearch/CenterPrimeSupportExclusion.lean:57:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.not_admissible_p2qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.not_admissible_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.not_admissible_pow_mul_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.not_admissible_three_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.split_length_ge_four' depends on axioms: [propext, Classical.choice, Quot.sound]

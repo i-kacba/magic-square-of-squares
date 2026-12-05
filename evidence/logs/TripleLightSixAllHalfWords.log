@@ -1,0 +1,4 @@
+'MagicSquareCenter.TripleLightSixAllHalf.physical_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.TripleLightSixAllHalf.physical_corner_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

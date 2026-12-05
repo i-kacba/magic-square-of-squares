@@ -1,0 +1,19 @@
+lean/MagicSquareResearch/MixedAbelAnchorFibresPoints.lean:64:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedAbelAnchorFibresPoints.lean:70:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedAbelAnchorFibresPoints.lean:89:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedAbelAnchorFibresPoints.lean:94:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/MixedAbelAnchorFibresPoints.lean:99:83: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.MixedAbelAnchorFibres.anchor_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelAnchorFibres.anchor_trace_with_opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

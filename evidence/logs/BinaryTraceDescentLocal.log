@@ -1,0 +1,2 @@
+'BinaryTraceDescent.one_plain_of_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryTraceDescent.minus_five_plain_of_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

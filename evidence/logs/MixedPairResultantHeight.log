@@ -1,0 +1,6 @@
+'MagicSquareCenter.SquarefreeDoublePair.mixed_resultant_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.mixed_full_divisor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

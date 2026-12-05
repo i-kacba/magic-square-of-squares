@@ -1,0 +1,10 @@
+MagicSquareCorner.grid_corner_numerators
+  cremona195 : 0 < ?m.1 →
+  Function.Injective2 (MagicSquareCenter.grid (↑?m.1 ^ 2) ?m.2 ?m.3) →
+    (∀ (i j : Fin 3), MagicSquareCenter.PositiveSquare (MagicSquareCenter.grid (↑?m.1 ^ 2) ?m.2 ?m.3 i j)) →
+      ¬MagicSquareSmoothOffset.Smooth23 |↑?m.2 / ↑?m.1 ^ 2|.num.natAbs ∧
+        ¬MagicSquareSmoothOffset.Smooth23 |↑?m.3 / ↑?m.1 ^ 2|.num.natAbs
+'MagicSquareDescent195.original_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareDescent195.split_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareDescent195.split_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareDescent195.cremona195' depends on axioms: [propext, Classical.choice, Quot.sound]

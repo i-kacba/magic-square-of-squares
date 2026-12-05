@@ -1,0 +1,6 @@
+lean/MagicSquareResearch/FourCellPairSums.lean:58:4: warning: Try `simp at rel` instead of `simpa using rel`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'MagicSquareCenter.FourCell.eight_lines_midpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.FourCell.eight_lines_three_term_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.FourCell.eight_lines_pair_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

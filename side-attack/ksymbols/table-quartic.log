@@ -1,0 +1,16 @@
+quartic 00000000 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (232, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((8, 6, 0), (False, True, False, True, True, False, True, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+quartic 00010111 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (239, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((6, 6, 5), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+quartic 00100110 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (232, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((8, 6, 69), (True, True, False, True, True, False, True, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+quartic 00110001 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (232, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((6, 6, 64), (True, True, True, False, True, True, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+quartic 10000101 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (234, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((6, 6, 4), (False, True, False, False, True, False, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+quartic 10010010 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (237, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((8, 6, 1), (False, True, False, True, True, True, False, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+quartic 10100011 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (234, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((6, 6, 65), (True, True, True, True, True, False, False, False)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))
+quartic 10110100 76 primes, max 397 mod48 [1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47] W type (130, 1002) local sets (227, 4, 1) zero-sum triples 2 COMPATIBLE
+  (2,3,real) example (((6, 6, 68), (True, True, False, True, True, False, True, True)), ((2, 4, 0), (False, False, False, True, False, True, True, True)), (-3, -2))

@@ -1,0 +1,2 @@
+'MagicSquareCenter.MixedAbelFibreSum.moving_fibre_ordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedAbelFibreSum.moving_sheet_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

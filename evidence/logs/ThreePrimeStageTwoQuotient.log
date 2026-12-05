@@ -1,0 +1,154 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+e355d9301ad689568b0a5ebca856ecd62c9388f450b19364b3436876110eb912  ThreePrimeStageTwoQuotient.lean
+814bd8f1dce0eee74ae08104d96735b1d6d69261273ac35914460e7c2aded471  ThreePrimeStageTwoEdge.lean
+8045d1a84470967033d0c6e3dd0f106828d68b2cc555e08355ae429383f9c564  ThreePrimeStageTwoDivisor.lean
+'ThreePrimeResidual.StageTwo.aligned_lower_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.StageTwo.aligned_first_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean/MagicSquareResearch/ThreePrimeStageTwoEdge.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+lean/MagicSquareResearch/ThreePrimeStageTwoEdge.lean:51:17: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat (Matroid ?m.512) 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  Matroid ?m.512
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+lean/MagicSquareResearch/ThreePrimeStageTwoEdge.lean:52:4: error: invalid occurrence of `·` notation, it must be surrounded by parentheses (e.g. `(· + 1)`)
+lean/MagicSquareResearch/ThreePrimeStageTwoEdge.lean:27:71: error: unsolved goals
+name : String
+p q r : ℕ
+a b c : G
+hp : Nat.Prime p
+hq : Nat.Prime q
+hr : Nat.Prime r
+pq : p ≠ q
+pr : p ≠ r
+qr : q ≠ r
+po : p % 2 = 1
+qo : q % 2 = 1
+ro : r % 2 = 1
+na : normZ a = ↑p
+nb : normZ b = ↑q
+nc : normZ c = ↑r
+u v l k m n : ℕ
+sa sb : Bool
+different : 0 < m + n
+exception : namedWeights name 2 2 = 0 ∨ namedWeights name 2 3 = 0
+corners :
+  let A := star c ^ 2 * (a ^ u * star a ^ v) * (b ^ l * star b ^ k);
+  let X := side a sa ^ m * side b sb ^ n;
+  let w := namedWord name a b c;
+  (w 0 = A * X ∨ star (w 0) = A * X) ∧ (w 1 = A * star X ∨ star (w 1) = A * star X)
+layout : NamedLayout name a b c
+A : G := star c ^ 2 * (a ^ u * star a ^ v) * (b ^ l * star b ^ k)
+a' : G := side a sa
+b' : G := side b sb
+X : G := a' ^ m * b' ^ n
+na' : normZ a' = ↑p
+nb' : normZ b' = ↑q
+N : normZ X = ↑p ^ m * ↑q ^ n
+R : Component r c
+ua : IsUnit (R.f a) ∧ IsUnit (R.f (star a))
+ub : IsUnit (R.f b) ∧ IsUnit (R.f (star b))
+Aunit : IsUnit (R.f A)
+Akill : R.f (star A) ^ 2 = 0
+zero : ∀ {j : Fin 4}, namedWeights name 2 j = 0 → diff R.f (namedWord name a b c j) = 0
+Z : diff R.f (namedWord name a b c 2) = 0 ∨ diff R.f (namedWord name a b c 3) = 0
+axes : (X ^ 2).re ≠ 0 ∧ (X ^ 2).im ≠ 0
+⊢ ↑r ^ 4 < 2 * ↑p ^ m * ↑q ^ n
+lean/MagicSquareResearch/ThreePrimeStageTwoEdge.lean:42:46: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, star_mul, star_pow, map_mul, map_pow, R.kill]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/ThreePrimeStageTwoEdge.lean:52:17: error: unexpected token ':='; expected command
+'ThreePrimeResidual.StageTwo.r_edge_quotient' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+lean/MagicSquareResearch/ThreePrimeStageTwoDivisor.lean:96:73: error: No goals to be solved
+lean/MagicSquareResearch/ThreePrimeStageTwoDivisor.lean:102:6: error: ring failed, ring expressions not equal
+name : String
+p q r : ℕ
+a b c : G
+hp : Nat.Prime p
+hq : Nat.Prime q
+hr : Nat.Prime r
+pq : p ≠ q
+qr : q ≠ r
+po : p % 2 = 1
+qo : q % 2 = 1
+ro : r % 2 = 1
+na : normZ a = ↑p
+nb : normZ b = ↑q
+nc : normZ c = ↑r
+columns :
+  namedWord name a b c 0 = star a ^ 4 * (b * star b) * star c ^ 2 ∧
+    namedWord name a b c 1 = star a ^ 4 * star b ^ 2 * c ^ 2 ∧
+      namedWord name a b c 3 = star a ^ 4 * star b ^ 2 * (c * star c)
+layout : NamedLayout name a b c
+A : G := ⋯
+e : ℤ
+left✝ : e = 1 ∨ e = -1
+na' : normZ (star a) = ↑p
+nb' : normZ (star b) = ↑q
+prim : EFEComposite.Primitive A
+hA : A ≠ 0
+k : G
+Q : Component q b
+U : IsUnit (Q.f c) ∧ IsUnit (Q.f (star c))
+unit : IsUnit (Q.f (star b) ^ 2 * Q.f c ^ 2)
+eq : 0 = 0
+rel : e * offset (namedWord name a b c 0) + 1 * offset (namedWord name a b c 1) + offset (namedWord name a b c 3) = 0
+L : G := ⋯
+mul_eq : A * L = ↑e * namedWord name a b c 0 ^ 2 + ↑1 * namedWord name a b c 1 ^ 2 + namedWord name a b c 3 ^ 2
+real : (A * L).im = 0
+hk : L = star A * k
+zero : Q.f L = 0
+Z : Q.f (star b) ^ 2 * Q.f c ^ 2 * (↑1 * Q.f c ^ 2 + Q.f (star c) ^ 2) = 0
+⊢ Q.f c ^ 2 + Q.f (star c) ^ 2 = 0
+lean/MagicSquareResearch/ThreePrimeStageTwoDivisor.lean:106:6: error: ring failed, ring expressions not equal
+name : String
+p q r : ℕ
+a b c : G
+hp : Nat.Prime p
+hq : Nat.Prime q
+hr : Nat.Prime r
+pq : p ≠ q
+qr : q ≠ r
+po : p % 2 = 1
+qo : q % 2 = 1
+ro : r % 2 = 1
+na : normZ a = ↑p
+nb : normZ b = ↑q
+nc : normZ c = ↑r
+columns :
+  namedWord name a b c 0 = star a ^ 4 * (b * star b) * star c ^ 2 ∧
+    namedWord name a b c 1 = star a ^ 4 * star b ^ 2 * c ^ 2 ∧
+      namedWord name a b c 3 = star a ^ 4 * star b ^ 2 * (c * star c)
+layout : NamedLayout name a b c
+A : G := ⋯
+e : ℤ
+left✝ : e = 1 ∨ e = -1
+na' : normZ (star a) = ↑p
+nb' : normZ (star b) = ↑q
+prim : EFEComposite.Primitive A
+hA : A ≠ 0
+k : G
+Q : Component q b
+U : IsUnit (Q.f c) ∧ IsUnit (Q.f (star c))
+unit : IsUnit (Q.f (star b) ^ 2 * Q.f c ^ 2)
+eq : 0 = 0
+rel : e * offset (namedWord name a b c 0) + -1 * offset (namedWord name a b c 1) + offset (namedWord name a b c 3) = 0
+L : G := ⋯
+mul_eq : A * L = ↑e * namedWord name a b c 0 ^ 2 + ↑(-1) * namedWord name a b c 1 ^ 2 + namedWord name a b c 3 ^ 2
+real : (A * L).im = 0
+hk : L = star A * k
+zero : Q.f L = 0
+Z : Q.f (star b) ^ 2 * Q.f c ^ 2 * (↑(-1) * Q.f c ^ 2 + Q.f (star c) ^ 2) = 0
+⊢ Q.f c ^ 2 - Q.f (star c) ^ 2 = 0
+'ThreePrimeResidual.StageTwo.balanced_divisor_height' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

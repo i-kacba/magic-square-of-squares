@@ -1,0 +1,10 @@
+'MagicSquareAxisRankSupersingular.card_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankSupersingular.card_two_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankSupersingular.card_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankSupersingular.doubles_coprime_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareAxisRankSupersingular.nonzero_double_not_killed_by_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareAxisRankSupersingular.affine_double_ordinate_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

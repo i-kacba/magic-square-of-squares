@@ -1,0 +1,7 @@
+NECESSARY p=2 exponent=6 modulus=64 signature_count=32 remaining=432
+NECESSARY p=3 exponent=2 modulus=9 signature_count=12 remaining=162
+NECESSARY p=5 exponent=1 modulus=5 signature_count=8 remaining=56
+NECESSARY p=13 exponent=2 modulus=169 signature_count=8 remaining=18
+NECESSARY p=37 exponent=2 modulus=1369 signature_count=8 remaining=8
+NECESSARY p=23 exponent=1 modulus=23 signature_count=4 remaining=4
+RETAIN [(2, 13, 37, 962), (15, 42, 2, 35), (935, 238, 22, 35), (539682, 1887, 143, 2)]

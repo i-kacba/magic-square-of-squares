@@ -1,0 +1,7 @@
+Schwarz revision d35c18fd28ed6606e3d0c26c833c2fc2f8c73491
+5e3797254a17d8e315c290cda31702081c880a13d6f4bdafa82c672c073990a4 prime-support/three-block-p2qr.md
+20fde7dccf1125e345519369a4d10888a7b6c3b54b8a2bc158009c69847cf190 prime-support/p2qr_monomial_filter.py
+cb711c9bf8074115195091e71b7ce78c04013e42e9a54108f250c13bced6b956 logs/ThreePrimeResidualAudit.log
+225 I0:0000/0101/00*1 [[-1, -2, -2, -2], [-1, 1, -1, 1], [-1, -1, 0, 1]] delete 1 retain [0, 2, 3] signs (1, 1, -1) minima of word exponents [(0, 0), (0, 2), (0, 1)]
+229 I0:0000/0110/00*1 [[-1, -2, -2, -2], [-1, 1, 1, -1], [-1, -1, 0, 1]] delete 0 retain [1, 2, 3] signs (1, 1, -1) minima of word exponents [(0, 0), (2, 0), (0, 1)]
+Pinned stage-four keys [61, 225, 229, 351, 475, 717, 849, 1988, 2316]

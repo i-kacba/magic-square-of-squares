@@ -1,0 +1,49 @@
+lean/MagicSquareResearch/WitnessSixPrimeTripleEdge.lean:185:27: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, v, raw, star_one, mul_one, mul_pow, ← pow_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeTripleEdge.lean:187:27: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, v, raw, star_one, mul_one, mul_pow, ← pow_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeTripleEdge.lean:189:27: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, v, raw, star_one, mul_one, mul_pow, ← pow_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MagicSquareResearch/WitnessSixPrimeTripleEdge.lean:185:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeTripleEdge.lean:187:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MagicSquareResearch/WitnessSixPrimeTripleEdge.lean:189:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.inverse_at_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.inverse_at_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.combined_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.localized_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.linear_needed' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.zero_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.distinct_row_types' depends on axioms: [propext, Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.full_rank_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.crt_control' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.control_aligned' depends on axioms: [propext]
+'MagicSquareCenter.Witness.SixPrimeTripleEdge.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

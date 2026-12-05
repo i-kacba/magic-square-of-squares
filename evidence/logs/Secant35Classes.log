@@ -1,0 +1,2 @@
+'MagicSquareSecant35.original_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareSecant35.dual_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

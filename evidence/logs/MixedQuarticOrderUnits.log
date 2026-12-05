@@ -1,0 +1,2 @@
+'MixedQuarticOrder.unit_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedQuarticOrder.named_unit_mask_square' depends on axioms: [propext, Classical.choice, Quot.sound]

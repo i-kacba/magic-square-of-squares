@@ -1,0 +1,18 @@
+'GlobalQuartet.EdgeEdgeProgression.corner_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.EdgeEdgeProgression.positive_edge_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.EdgeEdgeProgression.negative_edge_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.EdgeEdgeProgression.edge_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.projected_edge_edge_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.projected_signed_edge_edge_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.word_rationalHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.grid_word_edge_edge_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.PhaseRelations.edge_edge_progression_not_in_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d671ce061615c11bebcaa567cc5d7c21186ddb24ec7dba031b8a77e87621fc7d  EdgeEdgeProgressionCorner.lean
+ba361eb564c6278537f913d3c74eb8c875c398a4cef2042f0d6c1263e14b1a97  EdgeEdgeProgressionEdge.lean
+029c81d9167fbf10cfe1b68cc81dce9ee6034ecabc0a6de74d99766f98d662e0  EdgeEdgeProgressionPhysical.lean
+c0a4263c727298945a5437e4b4db2a7e075287c92cf085332a1b08ecf95a10c5  EdgeEdgeProgression.md
+d6a97fe7ef59b0dad607c5c45df2333ecd2a317473c564062a97cf5bd94c06d5  logs/EdgeEdgeProgressionCorner.log
+5a1adf002aef085bdfe923c7c6157c4c6f9ceab1dabba744a47eac8152ea5299  logs/EdgeEdgeProgressionEdge.log
+02547946ae5864eb960cd686bd4a47b99058d0ab6fbd60dc75e6c6565cd6ab89  logs/EdgeEdgeProgressionPhysical.log

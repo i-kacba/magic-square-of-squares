@@ -1,0 +1,35 @@
+PROFILE ((0, 1, 1, 1), (1, 1, 0, 1), (1, 1, 1, -1), (1, -1, 1, 1), (1, 1, 1, 1)) (1, 1, 1, -1) minor on remaining four rows -4
+CONTROL (2, 1) (5, 12) (3, 2) S^4 (-119, 120) T^4 (-815616479, -13651680) roots (4078653605, 4628909831, 3441514817, 3441514817, 4078653605, 4628909831, 4628909831, 3441514817, 4078653605) line sum 49906245688738488075 {'rational fibres': 1, 'rational directions': 2, 'degenerate grid': 1}
+FIXED (2, 1) (8, 5) (5, 89, 68, 344464, 121, 584474)
+SECTION (2, 1) (8, 5) factor degrees ((1, 1), (1, 1), (2, 1)) seeds [Fraction(-613, 277), Fraction(-445, 277), Fraction(-445, 613), Fraction(-277, 613), Fraction(1, 1)]
+OSCULATION -613/277 degree 1 points [Fraction(-1297661324694962331455, 1112530013952704643269)]
+OSCULATION -445/277 degree 1 points [Fraction(-3033091958337782248861, 1780910771372171923549)]
+OSCULATION -445/613 degree 1 points [Fraction(2695944003116397970739, 2702035559166761020429)]
+OSCULATION -277/613 degree 1 points [Fraction(-301091538017693930795, 571121330066904114149)]
+SECANT ((Fraction(-613, 277), 1, 1), (Fraction(-445, 277), 2, -1)) residual degree 1 roots [Fraction(-7009984608131, 5320786254449)]
+SECANT ((Fraction(-613, 277), 1, 1), (Fraction(-445, 277), 2, 1)) residual degree 1 roots [Fraction(-68969801065, 50650364377)]
+SECANT ((Fraction(-445, 613), 1, 1), (Fraction(-277, 613), 2, -1)) residual degree 1 roots [Fraction(1162125910055, 24654252162073)]
+SECANT ((Fraction(-445, 613), 1, 1), (Fraction(-277, 613), 2, 1)) residual degree 1 roots [Fraction(-2702712961, 33422067529)]
+CONSTRUCTION (2, 1) (8, 5) seed count 5 new point count 8 prime R 0 {'rational circle points': 25, 'B norm not fourth': 25}
+FIXED (2, 1) (8, -5) (5, 89, 68, 360505, 31, 289687)
+SECTION (2, 1) (8, -5) factor degrees ((1, 1), (1, 1), (2, 1)) seeds [Fraction(-445, 1237), Fraction(347, 1237), Fraction(1, 1), Fraction(445, 347), Fraction(1237, 347)]
+OSCULATION -445/1237 degree 1 points [Fraction(-110612028565930052924701, 454364469997705131961309)]
+OSCULATION 347/1237 degree 1 points [Fraction(-23750470621554215255, 86326800223374394829)]
+OSCULATION 445/347 degree 1 points [Fraction(332505274608141809101, 109666597837533345011)]
+OSCULATION 1237/347 degree 1 points [Fraction(53901611559403059576995, 18826088569574803097491)]
+SECANT ((Fraction(-445, 1237), 1, 1), (Fraction(347, 1237), 2, -1)) residual degree 1 roots [Fraction(10613885219255, 24393234784777)]
+SECANT ((Fraction(-445, 1237), 1, 1), (Fraction(347, 1237), 2, 1)) residual degree 1 roots [Fraction(52196713439, 142321645849)]
+SECANT ((Fraction(445, 347), 1, 1), (Fraction(1237, 347), 2, -1)) residual degree 1 roots [Fraction(101947482112345, 64376954842727)]
+SECANT ((Fraction(445, 347), 1, 1), (Fraction(1237, 347), 2, 1)) residual degree 1 roots [Fraction(669116858881, 602386188791)]
+CONSTRUCTION (2, 1) (8, -5) seed count 5 new point count 8 prime R 0 {'rational circle points': 25, 'B norm not fourth': 25}
+FIXED (6, 1) (8, 3) (37, 73, 9466, 235252, 4598, 85811)
+SECTION (6, 1) (8, 3) factor degrees ((1, 1), (1, 1), (2, 1)) seeds [Fraction(-4741, 661), Fraction(-2701, 661), Fraction(-2701, 4741), Fraction(-661, 4741), Fraction(1, 1)]
+OSCULATION -4741/661 degree 1 points [Fraction(-5514088462026232799403576743, 1923957231033521130087035033)]
+OSCULATION -2701/661 degree 1 points [Fraction(-4406449804831731482474825101, 1447903255255232923455745741)]
+OSCULATION -2701/4741 degree 1 points [Fraction(14128100571095524451735523299, 33374141502228325537705341661)]
+OSCULATION -661/4741 degree 1 points [Fraction(257676670683435479865095317, 859465023991555126734647993)]
+SECANT ((Fraction(-4741, 661), 1, 1), (Fraction(-2701, 661), 2, -1)) residual degree 1 roots [Fraction(-44020564843717403, 15871620515193893)]
+SECANT ((Fraction(-4741, 661), 1, 1), (Fraction(-2701, 661), 2, 1)) residual degree 1 roots [Fraction(-105665689788121, 43766284678441)]
+SECANT ((Fraction(-2701, 4741), 1, 1), (Fraction(-661, 4741), 2, -1)) residual degree 1 roots [Fraction(130193355244254119, 261674794238294041)]
+SECANT ((Fraction(-2701, 4741), 1, 1), (Fraction(-661, 4741), 2, 1)) residual degree 1 roots [Fraction(63145235606879, 71927715594361)]
+CONSTRUCTION (6, 1) (8, 3) seed count 5 new point count 8 prime R 0 {'rational circle points': 25, 'B norm not fourth': 25}

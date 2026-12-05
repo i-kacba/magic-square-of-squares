@@ -1,0 +1,12 @@
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.square_catalogue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.center_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.edge_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThreePrimeResidual.Physical.Binary.FourPrime.AllUnit.five_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

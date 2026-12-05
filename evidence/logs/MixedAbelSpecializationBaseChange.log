@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelSpecialization.rational_mumford_generic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.normalize_abel_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

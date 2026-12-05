@@ -1,0 +1,5 @@
+'MagicSquareCenter.SquarefreeDoublePair.profile_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.certificate_signature' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.SquarefreeDoublePair.four_rows_required' depends on axioms: [propext, Classical.choice, Quot.sound]

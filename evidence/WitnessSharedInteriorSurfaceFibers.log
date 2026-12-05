@@ -1,0 +1,4 @@
+POINT SEARCH fibers components 192 unique univariate forms 3176 charts (Fraction(0, 1), Fraction(1, 1), Fraction(1, 2), Fraction(2, 1), Fraction(1, 3), Fraction(3, 1), Fraction(2, 3), Fraction(3, 2), Fraction(3, 4), Fraction(4, 3), Fraction(4, 5), Fraction(5, 4), Fraction(8, 15), Fraction(15, 8), Fraction(5, 12), Fraction(12, 5), Fraction(12, 35), Fraction(35, 12)) rational pairs 8
+PAIRS [(Fraction(0, 1), Fraction(-1, 1)), (Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1)), (Fraction(0, 1), None), (Fraction(1, 1), Fraction(-1, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(1, 1)), (Fraction(1, 1), None)]
+NON-AXIAL OFF-LINE PAIRS []
+POINT COUNTS fibers {'infinite t': 2, 'on six lines': 6}

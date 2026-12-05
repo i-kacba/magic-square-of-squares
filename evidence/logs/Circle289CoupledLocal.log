@@ -1,0 +1,6 @@
+'MagicSquareCircle289Coupled.leg_square_residues17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Coupled.leg_divisibility17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Coupled.leg_divisibility79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Coupled.leg_divisibility97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Coupled.individually_possible17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCircle289Coupled.individually_possible97' depends on axioms: [propext, Classical.choice, Quot.sound]

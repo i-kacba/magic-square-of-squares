@@ -1,0 +1,34 @@
+evidence/Edge01AbelCantorProbe.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+evidence/Edge01AbelCantorProbe.lean:4:2: error: Tactic `decide` failed for proposition
+  (X ^ 2 + 43 * X - 1849) * (X - 1) = X ^ 3 + 42 * X ^ 2 - 43 * X
+because its `Decidable` instance
+  instDecidableEq (ZMod 1849) ((X ^ 2 + 43 * X - 1849) * (X - 1)) (X ^ 3 + 42 * X ^ 2 - 43 * X)
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  ⋯ ▸
+    (Quot.lift
+        (Quot.indep fun a =>
+          (fun a =>
+              Quot.recOnSubsingleton
+                (AddMonoidAlgebra.coeffEquiv
+                      ((toFinsuppIso (ZMod 1849)).toEquiv (X ^ 3 + 42 * X ^ 2 - 43 * X))).support.val
+                fun a_1 => (fun x x_1 => decidable_of_iff' (x ≈ x_1) ⋯) a a_1)
+            a)
+        ⋯
+        (AddMonoidAlgebra.coeffEquiv
+              ((toFinsuppIso (ZMod 1849)).toEquiv ((X ^ 2 + 43 * X - 1849) * (X - 1)))).support.val).snd
+
+Hint: Reduction got stuck on `▸` (Eq.rec), which suggests that one of the `Decidable` instances is defined using tactics such as `rw` or `simp`. To avoid tactics, make use of functions such as `«inferInstanceAs»` or `decidable_of_decidable_of_iff` to alter a proposition.
+evidence/Edge01AbelCantorProbe.lean:5:60: error: Tactic `decide` failed for proposition
+  (X ^ 2 + 43 * X - 1849).coeff 1 = 43
+because its `Decidable` instance
+  ZMod.decidableEq 1849 ((X ^ 2 + 43 * X - 1849).coeff 1) 43
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match h : (↑((X ^ 2 + 43 * X - 1849).coeff 1)).beq ↑43 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯

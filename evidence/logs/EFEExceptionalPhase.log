@@ -1,0 +1,5 @@
+'ThreePrimeResidual.EFEExceptional.signed_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.at_p' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.at_r' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.sum_edge_zero' depends on axioms: [propext, Quot.sound]
+'ThreePrimeResidual.EFEExceptional.diff_edge_zero' depends on axioms: [propext, Quot.sound]

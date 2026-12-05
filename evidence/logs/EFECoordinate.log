@@ -1,0 +1,14 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+da62fc6f1ee65a726131265441e4a8ed53a564da947d3b3382b36a233504a4cb  lean/MagicSquareResearch/EFECoordinate.lean
+'ThreePrimeResidual.EFECoordinate.columns_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.determinant_left_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.determinant_right_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.r_coefficient_bounds' depends on axioms: [propext]
+'ThreePrimeResidual.EFECoordinate.left_constant_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.right_constant_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.left_coordinate_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.right_coordinate_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.fixed_r_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.fixed_p_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFECoordinate.bounds_of_layout' depends on axioms: [propext, Classical.choice, Quot.sound]

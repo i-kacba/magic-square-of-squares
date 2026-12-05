@@ -1,0 +1,14 @@
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.map_and_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.finite_local_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.minor_unit_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.finite_symbol_sum' depends on axioms: [propext]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.rank_one_from_obstruction' depends on axioms: [propext, Quot.sound]
+'MagicSquares.Witness.EdgeSieve.EdgeJ01FisherYan.full_edge_from_classical_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

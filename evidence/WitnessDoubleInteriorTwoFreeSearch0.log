@@ -1,0 +1,4 @@
+FIXED (13, 12) p 313 p^2 97969 mode both
+REJECTED Q SQUARE (3, 0, 0, 4) (3, 4, 0, 4) (1, 1, 1, 1) (25, -312) (12, 13) 313
+PROJECTIVE ROOTS 313 {'same': [(25, -312), (25, 312), (287, -337), (312, -25), (312, 25), (337, 287)], 'different': [(0, 1), (1, 0)]}
+FINAL 313 both unique forms 1344 {'Q norm equals p': 72, 'different forms': 4608, 'different mod obstruction': 4416, 'different rational directions': 192, 'different rational forms': 192, 'no odd nonunit Q square': 312, 'same forms': 768, 'same mod obstruction': 624, 'same rational directions': 192, 'same rational forms': 144}

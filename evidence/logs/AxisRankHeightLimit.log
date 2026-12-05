@@ -1,0 +1,1 @@
+'AxisRankDuplication.height_limit_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]

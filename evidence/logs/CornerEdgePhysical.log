@@ -1,0 +1,2 @@
+'GlobalQuartet.projected_corner_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalQuartet.grid_word_corner_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

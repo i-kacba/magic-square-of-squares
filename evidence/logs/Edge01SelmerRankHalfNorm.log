@@ -1,0 +1,3 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.raw_quadratic_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

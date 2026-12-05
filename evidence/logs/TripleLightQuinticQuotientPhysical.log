@@ -1,0 +1,9 @@
+'MagicSquareCenter.TripleLightQuinticQuotient.PhysicalChart.translated_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.physical_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.TripleLightQuinticQuotient.PhysicalChart.weierstrass_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

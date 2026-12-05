@@ -1,0 +1,4 @@
+'CubeCoreMinors.joint_factors_le_core_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeCoreMinors.scaled_joint_factors_le_core_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeCoreMinors.scaled_last_row_factors_le_core_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeCoreMinors.root_le_core_cube' depends on axioms: [propext, Classical.choice, Quot.sound]

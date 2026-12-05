@@ -1,0 +1,6 @@
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.quadratic_ordinate_nonzero_mod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquares.Witness.EdgeSieve.Edge01SelmerRank.normalize_quadratic_chart_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

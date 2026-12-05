@@ -1,0 +1,4 @@
+lean/MagicSquareResearch/EdgePolePrimitiveEquivalence.lean:31:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MagicSquareCenter.EdgePole.primitive_edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

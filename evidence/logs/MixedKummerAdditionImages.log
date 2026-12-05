@@ -1,0 +1,8 @@
+'MagicSquareCenter.MixedKummerAddition.branch_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerAddition.seed_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagicSquareCenter.MixedKummerAddition.named_unit_mask_square_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedKummerAddition.seed_and_branch_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'ThreePrimeResidual.EFERungeBD.evaluate_xFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERungeBD.evaluate_yFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERungeBD.evaluate_xEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePrimeResidual.EFERungeBD.evaluate_yEdge' depends on axioms: [propext, Classical.choice, Quot.sound]

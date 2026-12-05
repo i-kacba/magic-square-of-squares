@@ -1,0 +1,4 @@
+'MagicSquareCenter.CubeCore.normalized_offsets_eq_of_first_two_core_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.CubeCore.board_eq_of_first_two_core_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

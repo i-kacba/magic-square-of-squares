@@ -1,0 +1,6 @@
+'MagicSquareCenter.MixedAbelSpecialization.ordinary_anchor_denominator_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MagicSquareCenter.MixedAbelSpecialization.branch_anchor_denominator_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
