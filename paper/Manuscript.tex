@@ -26,13 +26,19 @@ We study necessary conditions for a three-by-three magic square of
 nine distinct positive integral squares. Up to symmetry, the number
 of primitive boards with center root at most \(E\) is
 \(O(E^{3/8}(\log(2E))^{12})\).
-In particular the possible primitive center roots have density zero.
-With at least \(k\) primitive progressions, \(1\le k\le8\), the
-exponent is \(3/(8\sqrt{2^{k-1}})\).
+The center roots of primitive boards already lie in the density-zero
+set of integers whose prime factors are all \(1\bmod4\), and the
+elementary bound for the number of boards is \(O(E(\log E)^3)\);
+the point of the estimate is the power saving.
+With at least \(k\ge2\) primitive progressions the count is
+\(O(E^{1/3})\); assuming a recent classification of the rational
+curves on the surface \cite{carlson}, it is
+\(O(E^{3/(8\sqrt{2^{k-1}})}(\log(2E))^{12})\).
 Across all heights, the number of primitive boards having an axis
 whose squarefree step class is at most \(Y\) is \(o(Y)\).
-With center root at most \(E\), the count is \(o(E^{2/7})\) when at
-least one axis triple has rank two, and \(O(E^{1/14}/\log(2E))\)
+With center root at most \(E\), the count is \(o(E^{2/7})\) when
+exactly one axis triple has rank two (the other then has rank three
+\cite{marked-ranks}), and \(O(E^{1/14}/\log(2E))\)
 when some step class has exactly one odd prime divisor.
 Two roots on any one of the eight progressions give another height
 criterion, valid at every axis rank. A fixed finite prime support for
@@ -80,10 +86,7 @@ generally for endpoint and midpoint factorization indices. A normalized
 edge of absolute value \(24/25\) requires \(e\ge10^{22}\) and six
 distinct split prime divisors. We also exclude the primitive Pythagorean
 hypotenuse \(34225\) in either position of a two-triangle
-parametrization. If both axis triples have rank two, each step has
-a squared prime factor absent from the other. The square part of
-either step supported outside the other gives an explicit height
-cutoff. With eight primitive progressions, the three points on
+parametrization. With eight primitive progressions, the three points on
 either axis are independent whenever \(2e^2\le K_n^{16}\).
 We express the actual count as a
 count of consecutive edges in arithmetic progressions of offsets and
@@ -2177,9 +2180,7 @@ On a primitive board define
 If the three points on the axis of step \(D\) have rank two, then
 \(S_D<9\rho^4/4\) or \(S_D<128\rho^2/(3\sqrt3)\).
 In particular, if every prime divisor of \(S\) divides \(D\), the
-three points on the axis of step \(D\) are independent. If both axes
-have rank two, the prime supports of the two steps are incomparable
-under inclusion.
+three points on the axis of step \(D\) are independent.
 \end{theorem}
 \begin{proof}
 Let \(u,v,w\) be the half-classes in their rank-two lattice. Take the
@@ -2266,8 +2267,7 @@ is \(\tfrac52\log2-j/\rho>0\) on \([3,\infty)\), using
 \(\log2>7/12\) by bounding \(1/x\) below on
 \([1,3/2]\) and \([3/2,2]\).
 If every prime divisor of \(S\) divides \(D\), then \(S_D=|S|\),
-contradicting both rank-two bounds. Applying this implication with the
-steps interchanged proves the last assertion.
+contradicting both rank-two bounds.
 \end{proof}
 
 \begin{corollary}\label{cor:compatible-axis}
@@ -2348,84 +2348,6 @@ Then \(U=Z-4W,\ V=4Z+W\), and their squared norms sum to
 \(17(\|W\|^2+\|Z\|^2)\ge34L\), since \(W,Z\) are independent lattice
 vectors. But \(\|U\|^2+\|V\|^2<2\rho L\le32L\). This excludes rank two
 throughout \(\rho\le16\).
-\end{proof}
-
-\begin{corollary}\label{cor:two-central-denominators}
-Suppose both axis triples have rank two. Write
-\(|D_i|=n_i k_i^2\), \(c_i=6/\gcd(6,n_i)\), \(g_i=\gcd(e,k_i)\),
-and \(q_i=k_i/g_i\). Thus \(q_i^2\) is the reduced denominator
-of the central abscissa on the squarefree model \(E_{n_i}\). Then
-\[
- q_1q_2>\kappa c_1c_2\,\frac{e}{g_1g_2}\,e^{13/28},
- \qquad \kappa=2^{33/14}/11^{1/4}.
-\]
-In particular \(q_1q_2\le U\) implies \(e<(U/\kappa)^{28/13}\).
-If all eight progressions are primitive, the stronger inequality is
-\[
- q_1q_2>\frac{\sqrt{32}\,c_1c_2}{11^{1/4}2^{1/16}}e^{13/8}.
-\]
-In this case \(q_1q_2\le U\) implies
-\(e<(11^{1/4}2^{1/16}U/(\sqrt{32}\,c_1c_2))^{8/13}\).
-\end{corollary}
-\begin{proof}
-Both axes admit exponent \(r=7\). On a rank-two axis \(4\sqrt2\,n_i c_i^2<K_{n_i}<
-(2e^2)^{1/r}\). Multiplying these inequalities gives
-\(n_1n_2<(2e^2)^{2/r}/(32 c_1^2 c_2^2)\).
-Now \(q_1q_2=\sqrt{|ab|/(n_1n_2)}/(g_1g_2)\); substituting
-\eqref{eq:center-step-product} with \(r=7\) gives the stated constant.
-A prime dividing both \(g_i\) would have its square dividing
-\(e^2,a,b\), hence divide all nine roots. Thus \(g_1g_2\mid e\).
-With eight primitive progressions even one prime in \(g_i\) would
-divide the three roots on the corresponding central line. Both
-\(g_i=1\), and Corollary~\ref{cor:compatible-axis} permits \(r=16\)
-on each axis. Substitution gives the second inequality.
-\end{proof}
-
-\begin{corollary}\label{cor:one-step-square}
-Suppose both axis triples have rank two. For either parallel step
-\(D_i\), let \(u_i^2\) be the largest square dividing \(|D_i|\)
-and coprime to the other step \(D_j\). With \(c_i\) as in
-Corollary~\ref{cor:two-central-denominators}, one has
-\[
- e<2^{8/5}(u_i/c_i)^{14/5} .
-\]
-
-In particular there is a prime \(p\ge5\) with \(p^2\mid D_i\)
-and \(p\nmid D_j\) on each axis.
-Together the two factors satisfy
-\[
- u_1u_2>\frac{4\kappa c_1c_2}{9R^4}e^{41/28},
- \qquad R=\frac{\log(2e^2)}{\log\sqrt{1201}},
-\]
-with \(\kappa\) from Corollary~\ref{cor:two-central-denominators}.
-\end{corollary}
-\begin{proof}
-Put \(K_*=\sqrt{1201}\) and \(R=\log(2e^2)/\log K_*\).
-Either axis requires \(2e^2>K_*^7\), hence \(R>7\).
-Apply Theorem~\ref{thm:axis-support} on the opposite axis: the
-part of \(D_i\) supported on the primes of \(D_j\) is less than
-\(9R^4/4\), the larger of the two bounds at \(R\ge7\).
-Since \(|D_i|=n_i k_i^2\), this part contains \((k_i/u_i)^2\).
-Moreover
-\[
- 9R^4/4<16\sqrt e=16\,2^{-1/4}K_*^{R/4}.
-\]
-At \(R=7\) this follows from \(9\cdot7^4/4<2^{25/2}\) and
-\(K_*>32\); the logarithmic derivative \(4/R\) is smaller than
-\(\log(32)/4\) thereafter.
-The offset bound \(|D_i|>\sqrt2\,e^{3/2}\) and the rank-two bound
-\(n_i<(2e^2)^{1/r}/(4\sqrt2\,c_i^2)\), with \(r=7\) on both axes, therefore give
-\[
- u_i^2>\frac{|D_i|}{16n_i\sqrt e}>
-         2^{-1-1/r}c_i^2 e^{1-2/r}.
-\]
-Solving for \(e\) gives the cutoff. Finally
-\(e>K_*^{7/2}/\sqrt2>2^{17}\), so the cutoff gives
-\(u_i/c_i>2^{11/2}>4\). The prime divisors of \(u_i\) are prime to \(D_j\), a multiple of 24.
-For the product bound, the estimates on the two shared parts give
-\((k_1/u_1)(k_2/u_2)<9R^4/4\). Multiplying the first inequality
-of Corollary~\ref{cor:two-central-denominators} by \(g_1g_2\)
-gives \(k_1k_2>\kappa c_1c_2 e^{41/28}\).
 \end{proof}
 
 \begin{theorem}\label{thm:transverse-denominator}
@@ -3266,10 +3188,14 @@ distinct positive squares, up to symmetry. For \(E\ge2\),
 \[
                     N(E)\ll E^{3/8}(\log(2E))^{12}.
 \]
-In particular the set of primitive center roots admitting such a board
-has natural density zero. The same estimate holds with a bound on the largest root.
+The same estimate holds with a bound on the largest root.
 In particular \(N(E)\ll_\epsilon E^{3/8+\epsilon}\) for each \(\epsilon>0\).
 \end{theorem}
+The center roots of primitive boards already lie in the density-zero
+set of integers whose prime factors are all \(1\bmod4\), and the
+elementary bound for the number of boards is \(O(E(\log E)^3)\), by
+the corner-pair count below; the point of the theorem is the power
+saving.
 
 \begin{proof}
 Let \(V\subset\mathbb P^8\) be the surface in the nine root coordinates.
@@ -3278,7 +3204,12 @@ The coordinate squares lie in the plane parametrized by
 intersection of six quadrics. It has degree \(64\) and spans \(\mathbb P^8\).
 Its minimal resolution has canonical class \(3H\), with \(H\) the
 pullback of a hyperplane, since its 256 singularities are ordinary double
-points \cite[\S1.1]{auel-singer}. For a primitive integral vector its
+points, as also noted in \cite[\S1.1]{auel-singer}. Over each of the
+eight triple points of the arrangement, the three roots of the
+corresponding line vanish and satisfy \(x^2+y^2=2w^2\). The other six
+roots are units with \'etale square roots, so the surface is locally
+the quadric cone, and \(2^6/2=32\) points lie over each triple point.
+Elsewhere \(V\) is smooth. For a primitive integral vector its
 projective height \(B\) is the largest absolute root. Choosing the positive roots and a representative of each symmetry orbit
 embeds these boards into the rational points of \(V\). It suffices to
 bound rational points in the distinct locus up to height \(B\), since a
@@ -3406,9 +3337,11 @@ Among the finitely many remaining curves with \(d_i\le31\), an
 odd-degree curve has no real points. The genus-zero conics and quartics
 have at most their singular points on the distinct real locus.
 On each fixed curve of positive genus, apart from singular points,
-the rational points lift to the normalization. In genus one their
-count is at most a power of \(\log(2B)\) by the Mordell--Weil lattice
-and the height of a positive-degree divisor. In higher genus it is
+the rational points lift to the normalization. A genus-one
+normalization with a rational point is an elliptic curve; the
+coordinates are sections of a fixed divisor of positive degree on it,
+so \(h\ge c\hat h-c'\), and there are \(O((\log(2B))^{r/2})\) points
+of height at most \(B\), where \(r\) is its rank. In higher genus the count is
 finite by Faltings. The remaining even degrees start at six, and
 \cite[Theorem~2]{ccdn} bounds the contribution of the finitely many
 curves of these degrees by \(O(B^{1/3})\).
@@ -3428,12 +3361,17 @@ all preceding terms. Substituting \(B=\sqrt2 E\) proves the theorem.
 \begin{theorem}[Counting by primitive progressions]\label{thm:cover-count}
 Write \(N_k(E)\) for the number of primitive boards up to symmetry with
 \(e\le E\) for which at least \(k\) of the eight progressions in the
-additive array have root gcd one. For \(1\le k\le8\) and \(E\ge2\),
+additive array have root gcd one. For \(2\le k\le8\) and \(E\ge2\)
+one has \(N_k(E)\ll E^{1/3}\). Assume that the curves of geometric
+genus zero on \(V\) are exactly the 128 conics whose squares take at
+most three distinct values, as stated in the preprint
+\cite[Theorem~1.1]{carlson}. Then for \(1\le k\le8\) and \(E\ge2\),
 \[
  N_k(E)\ll E^{3/\sqrt{64\cdot2^{k-1}}}(\log(2E))^{12}.
 \]
-In particular the exponent for eight primitive progressions is
-\(3/(64\sqrt2)\). The same estimate holds for \(k\) specified
+For \(k=1\) this is Theorem~\ref{thm:actual-count} and needs no
+assumption. For \(k\le4\) the finite group calculation below is not
+needed. The same estimate holds for \(k\) specified
 progressions if the square classes of their root gcds relative to the
 first belong to a fixed finite set. The implied constant may depend on
 that set.
@@ -3551,9 +3489,10 @@ Consequently \(d\ge32n/\min(n,4)>4\sqrt{64n}/3\) for all the
 indicated powers of two. This contradiction proves finiteness of
 curves meeting the distinct locus below the cutoff.
 
-\emph{Counting.} Carlson's classification in characteristic zero
-\cite[Theorem~1.1]{carlson} gives precisely 128 rational conics on \(V\);
-all have repeated entries. A rational curve on \(X\) has rational
+\emph{Counting.} By Carlson's classification in characteristic zero
+\cite[Theorem~1.1]{carlson}, the only curves of geometric genus zero
+on \(V\) are 128 conics, and on each of them the nine entries take at
+most three distinct values. A rational curve on \(X\) has rational
 image under the finite projection, so none meets the distinct locus.
 Fixed curves there contribute at most a fixed power of \(\log(2E)\)
 by normalization, Mordell--Weil and Faltings as above.
@@ -3581,6 +3520,12 @@ proof bounds their total contribution by \(O(E^{1/3})\).
 Above degree 31 the two degree ranges in the determinant argument
 give exponents \(\delta+1/16\) and \(2\delta\), both strictly
 less than \(1/3\) for \(D=128\), even after absorbing the logarithms.
+Since \(N_k\le N_2\) for \(k\ge2\), this proves the first assertion of
+Theorem~\ref{thm:cover-count}. For \(k\le4\) one has
+\(4\sqrt D/3<31\), so every curve below the cutoff in the proof above
+likewise lies over one of the finitely many base curves of degree
+below 32; the irregularity, and with it the group calculation, is
+then not used.
 
 \paragraph{What can be counted from the two corner steps alone?}
 In \(E\le e<2E\), retain the corner pairs and the primitive gcd condition
@@ -3636,13 +3581,6 @@ partner offsets by Gaussian factorization. The geometric mean of these
 two bounds is \(W=E^{3/4}P^{1/8}T^{-1/4}\), up to \(E^\epsilon\).
 Since \(\min(W,U+V)\le U+\sqrt{VW}\), summing the boxes gives
 \(O_\epsilon(E^{1/2+\epsilon}P^{1/4})\) for \(1\le N_i\le4E^2\).
-For a board with both triples of rank two, Theorem~\ref{thm:axis-rank}
-gives \(N_1,N_2\ll E^{2/7}\). Thus at most \(O_\epsilon(E^{9/14+\epsilon})\)
-primitive corner pairs pass these two height restrictions before the
-remaining offsets are tested. If each \(n_i\) has at most three odd
-prime factors, Corollary~\ref{cor:second-minimum} bounds each factor
-by \(O(E^{1/14})\). Then \(N_1,N_2\ll E^{3/14}\) suffice, giving
-\(O_\epsilon(E^{17/28+\epsilon})\) in this restricted count.
 
 \begin{theorem}\label{thm:step-class-count}
 Let \(N(Y)\) count primitive boards up to symmetry with at least one
@@ -3651,8 +3589,9 @@ absolute \(c>0\) and sufficiently large \(Y\),
 \[
  N(Y)\ll Y\exp\!\bigl(-c\sqrt{\log\log\log Y}\bigr).
 \]
-In particular the number with \(e\le E\) and at least one axis triple
-of rank two is \(o(E^{2/7})\). If a step class has exactly one odd
+In particular the number with \(e\le E\) and exactly one axis triple
+of rank two, the other then having rank three
+\cite[Corollary~1.1]{marked-ranks}, is \(o(E^{2/7})\). If a step class has exactly one odd
 prime factor, the count for \(e\le E\) is \(O(E^{1/14}/\log(2E))\).
 \end{theorem}
 \begin{proof}
@@ -3680,6 +3619,10 @@ The normalized array consists of the nine numbers \(X_i+j\),
 roots, and hence the unique primitive integer scale. Thus the same
 bound, up to a fixed symmetry factor, counts boards of class \(n\).
 
+The argument uses three inputs: the rank bound \(r_n\ge2\) of
+Section~\ref{sec:axis}, which rests on \cite{heard}; uniform
+Mordell--Lang; and the results of \cite{smith-twists}, which are
+preprints.
 Two unconditional estimates of Smith control the sum over \(n\).
 The curve \(E_1\) has full rational two-torsion. The products of
 differences at its three roots are \(2,-1,2\), all nonsquares, so
@@ -3691,11 +3634,16 @@ the \(2^\infty\)-Selmer corank. Also, for each fixed \(t>0\),
 \[
  \sum_{\substack{n\le Y\\ n\ \mathrm{squarefree}}}\exp(t r_n)\ll_t Y.
 \]
-Indeed \cite[II, Theorem~1.1]{smith-twists} bounds this exponential
-moment of the rank of \(E_1\) over quadratic fields of discriminant
-at most \(4Y\). Each \(n>1\) here gives a distinct such field
+Indeed \cite[II, Theorem~1.1]{smith-twists} gives \(c_1,C_1>0\),
+depending only on \(E_1\), such that the sum of
+\(\exp(t\operatorname{rank}E_1(K))\) over quadratic fields \(K\) of
+absolute discriminant at most \(H\) is at most \(\exp(C_1t^2)\) times
+their number, whenever \(H>C_1\) and \(t<c_1\log\log\log H\). For fixed
+\(t\) this gives the bound, with \(H=4Y\), for \(Y\ge Y_0(t)\); for
+smaller \(Y\) the sum is \(O_t(1)\). Each \(n>1\) here gives a distinct such field
 \(\Q(\sqrt n)\), over which the rank is at least \(r_n\).
-By Section~\ref{sec:axis} every class supporting a board has \(r_n\ge2\).
+By Section~\ref{sec:axis} (see also \cite[Theorem~B]{marked-ranks})
+every class supporting a board has \(r_n\ge2\).
 Cauchy--Schwarz with \(t=6\log C\) gives the bound for \(N(Y)\).
 
 On a rank-two axis \(2e^2>K_n^7\) and \(K_n\ge4n\), hence
@@ -3991,11 +3939,13 @@ this linear construction, four or more branch coordinates cannot
 realize collisions along all nine cell lines.
 
 \paragraph{Remaining global inputs.}
-Theorem~\ref{thm:actual-count} is a written proof of a density-zero
-result for primitive centers. Its upper bound grows with height and
+Theorem~\ref{thm:actual-count} is a written proof of a power saving
+over the elementary bound \(O(E(\log E)^3)\) for primitive boards.
+Its upper bound grows with height and
 leaves global finiteness and an effective cutoff open.
 Theorem~\ref{thm:cover-count} gives a smaller positive exponent for
-two or more primitive progressions and for fixed relative content classes.
+two or more primitive progressions and for fixed relative content classes,
+conditionally on \cite{carlson} when the exponent is below \(1/3\).
 Proposition~\ref{prop:smallest-root} makes an absolute bound on the
 smallest cell root sufficient for an effective cutoff. The smallest
 root itself can still vary in all the unrestricted arguments here.
@@ -4024,16 +3974,11 @@ exceptional prime set for \(J\) and the nine roots. A bound on this
 set valid for every primitive board is open.
 On an axis selected by reduction at 19, a rank-two triple requires
 \(2e^2>K_n^7\). At good reduction the threshold increases to eight when
-\(9\mid S\) or \(32\mid S\). If both triples have rank two, each step
-has a squared prime factor absent from the other by
-Corollary~\ref{cor:one-step-square}. Bounding the largest square
-divisor of either step coprime to the other bounds the center height.
-Corollary~\ref{cor:two-central-denominators} gives an effective height
-bound once the two central denominators are bounded. No uniform bound
-for their product on rank-two boards has been obtained.
-The elliptic argument also leaves open the
-case of two independent triples of rank three. A uniform upper bound
-on their ranks for physical boards is missing. Separately, the
+\(9\mid S\) or \(32\mid S\). By \cite[Corollary~1.1]{marked-ranks}
+the ranks of the two axis triples are \((2,3)\), \((3,2)\) or
+\((3,3)\). The elliptic argument leaves all three patterns open.
+A uniform upper bound on the ranks of the two curves for physical
+boards is missing. Separately, the
 Gaussian-phase argument leaves rank-four grids and rank-three grids
 with a strictly intermediate nonmidpoint index. The edge result imposes a
 prime-support and size condition on one normalized displacement.
@@ -4096,6 +4041,9 @@ Theorem~\ref{thm:cover-count}.
 \bibitem{carlson} D.~Carlson, \emph{Rational curves on the surface of
 \(3\times3\) magic squares of squares}, preprint, 30 November 2026,
 \href{https://aixiv.online/pdf/2612.00004}{aiXiv:2612.00004v1}.
+\bibitem{marked-ranks} K.~B\k{a}k, \emph{The marked ranks of magic
+squares of squares}, preprint, 5 December 2026,
+\href{https://aixiv.online/abs/2612.02222}{aiXiv:2612.02222}.
 \bibitem{bdelu} F.~Bastianelli, P.~De Poi, L.~Ein, R.~Lazarsfeld
 and B.~Ullery, \emph{Measures of irrationality for hypersurfaces of
 large degree}, \href{https://arxiv.org/abs/1511.01359}{arXiv:1511.01359}.
