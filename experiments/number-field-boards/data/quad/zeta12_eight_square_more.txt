@@ -1,0 +1,9 @@
+t = 3/13*r - 12/13 | F-squares 8 | naive height 25
+t = -1/37*r + 22/37 | F-squares 8 | naive height 59
+t = -99/107*r - 144/107 | F-squares 8 | naive height 251
+t = 187/537*r + 188/179 | F-squares 8 | naive height 724
+t = -3547/4209*r + 1928/1403 | F-squares 8 | naive height 7756
+t = 69689/92977*r - 120890/92977 | F-squares 8 | naive height 213867
+t = -205831/387507*r + 411356/129169 | F-squares 8 | naive height 593338
+t = -123414729/230464417*r - 270444746/230464417 | F-squares 8 | naive height 500909163
+# distinct non-degenerate boards from 64 points on curve A: 8 ; with 9 F-squares: 0

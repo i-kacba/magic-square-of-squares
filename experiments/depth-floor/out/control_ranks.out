@@ -1,0 +1,16 @@
+D-axis (step 104) twist classes of the three marks: [17, 5457, 17]
+  twist d=17: marks [-1, 1], rank E_(dD)(Q) = 2, Gram (PARI/Sage normalisation) =
+[ 5.10313780190476 -2.68198093664161]
+[-2.68198093664161  6.65371319987625]
+  det = 26.7617936088121
+  twist d=5457: marks [0], rank E_(dD)(Q) = 2, Gram (PARI/Sage normalisation) =
+[6.15508381516687]
+  det = 6.15508381516687
+S-axis (step 304) twist classes of the three marks: [5457, 17, 17]
+  twist d=5457: marks [-1], rank E_(dD)(Q) = 2, Gram (PARI/Sage normalisation) =
+[6.10348550692155]
+  det = 6.10348550692155
+  twist d=17: marks [0, 1], rank E_(dD)(Q) = 2, Gram (PARI/Sage normalisation) =
+[ 6.31673038652466 0.687250965070078]
+[0.687250965070078  6.49126033399123]
+  det = 40.5312275095749

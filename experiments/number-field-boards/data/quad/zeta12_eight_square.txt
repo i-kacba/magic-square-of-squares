@@ -1,0 +1,3 @@
+A | -1/3*r - 4 | 832/9*r + 2896/9 | 1144/9*r + 704/3 | -64*r + 64/3 | 8 | [-296/3*r + 976/9] | [True, False]
+A | -3*r - 2 | 768*r + 1456 | 832*r + 1344 | -376*r - 672 | 8 | [-440*r - 560] | [True, False]
+# distinct 8-square boards from points of height <= 12: 2 ; 9-square: 0

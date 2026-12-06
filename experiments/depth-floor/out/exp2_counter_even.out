@@ -1,0 +1,4 @@
+k=3: t=167/13, log n=10.90 | M=1: log g_n/log n=0.690 (log g_n=7.52, h+h=38.4) | M=2: log g_n/log n=1.275 (log g_n=13.91, h+h=153.6) | M=4: log g_n/log n=1.275 (log g_n=13.91, h+h=614.3)
+k=5: t=664777/330443, log n=23.06 | M=1: log g_n/log n=1.124 (log g_n=25.91, h+h=106.5) | M=2: log g_n/log n=1.278 (log g_n=29.47, h+h=426.2) | M=4: log g_n/log n=1.439 (log g_n=33.18, h+h=1704.8)
+k=7: t=59381815249/197948239271, log n=54.08 | M=1: log g_n/log n=0.958 (log g_n=51.79, h+h=211.1) | M=2: log g_n/log n=1.076 (log g_n=58.18, h+h=844.3) | M=4: log g_n/log n=1.076 (log g_n=58.18, h+h=3377.3)
+k=9: t=11184319016899263311/2836414255938331991, log n=88.12 | M=1: log g_n/log n=0.955 (log g_n=84.15, h+h=348.9) | M=2: log g_n/log n=0.995 (log g_n=87.70, h+h=1395.7) | M=4: log g_n/log n=0.995 (log g_n=87.70, h+h=5582.6)

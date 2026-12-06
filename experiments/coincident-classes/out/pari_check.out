@@ -1,0 +1,5 @@
+pairs checked 300
+max |ellheight(E,A,B) - [sum_v A_v + (xi+ - xi-)/2]| = 3.553e-15
+max |ellheight(E,A)   - 2*(h(X)/2 + xi)|            = 3.553e-15
+max |ellheight(E,A)   - 2*dup-limit(k=6)|           = 8.461e-05
+example: local 2.001894190300  pari 2.001894190299585176

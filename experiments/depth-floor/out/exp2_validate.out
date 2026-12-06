@@ -1,0 +1,30 @@
+n=6 (a,b)=(1,2): digits(m)=6, disc class d=-1700236851274112201, unit primes 4, claims 1-4 hold
+   eps=(1, 1): full log g over K (normalised) = 6.4972; unit-prime formula = 6.4972; excess 0.0000
+   eps=(1, -1): full log g over K (normalised) = 0.0000; unit-prime formula = 0.0000; excess 0.0000
+   eps=(-1, 1): full log g over K (normalised) = 6.4972; unit-prime formula = 6.4972; excess 0.0000
+   eps=(-1, -1): full log g over K (normalised) = 0.0000; unit-prime formula = 0.0000; excess 0.0000
+n=5 (a,b)=(1,2): digits(m)=14, disc class d=63691854982020682279894551604937422697623, unit primes 6, claims 1-4 hold
+   eps=(1, 1): full log g over K (normalised) = 16.2647; unit-prime formula = 14.6168; excess 1.6479
+   eps=(1, -1): full log g over K (normalised) = 1.0986; unit-prime formula = 0.0000; excess 1.0986
+   eps=(-1, 1): full log g over K (normalised) = 16.2647; unit-prime formula = 14.6168; excess 1.6479
+   eps=(-1, -1): full log g over K (normalised) = 1.0986; unit-prime formula = 0.0000; excess 1.0986
+n=7 (a,b)=(1,2): digits(m)=21, disc class d=-236119135755187627133230593837244508404843246002779611486073, unit primes 8, claims 1-4 hold
+   eps=(1, 1): full log g over K (normalised) = 26.4150; unit-prime formula = 23.1576; excess 3.2574
+   eps=(1, -1): full log g over K (normalised) = 2.7081; unit-prime formula = 0.0000; excess 2.7081
+   eps=(-1, 1): full log g over K (normalised) = 26.4150; unit-prime formula = 23.1576; excess 3.2574
+   eps=(-1, -1): full log g over K (normalised) = 2.7081; unit-prime formula = 0.0000; excess 2.7081
+n=6 (a,b)=(1,3): digits(m)=14, disc class d=-22586248952430359448675779986211185807, unit primes 3, claims 1-4 hold
+   eps=(1, 1): full log g over K (normalised) = 3.5553; unit-prime formula = 0.0000; excess 3.5553
+   eps=(1, -1): full log g over K (normalised) = 14.1900; unit-prime formula = 10.6347; excess 3.5553
+   eps=(-1, 1): full log g over K (normalised) = 3.5553; unit-prime formula = 0.0000; excess 3.5553
+   eps=(-1, -1): full log g over K (normalised) = 14.1900; unit-prime formula = 10.6347; excess 3.5553
+n=14 (a,b)=(1,2): digits(m)=15, disc class d=1236806044277016353882581747289935635464119, unit primes 6, claims 1-4 hold
+   eps=(1, 1): full log g over K (normalised) = 18.0255; unit-prime formula = 16.3776; excess 1.6479
+   eps=(1, -1): full log g over K (normalised) = 1.0986; unit-prime formula = 0.0000; excess 1.0986
+   eps=(-1, 1): full log g over K (normalised) = 18.0255; unit-prime formula = 16.3776; excess 1.6479
+   eps=(-1, -1): full log g over K (normalised) = 1.0986; unit-prime formula = 0.0000; excess 1.0986
+n=15 (a,b)=(1,2): digits(m)=10, disc class d=116750849385679656761910649303, unit primes 5, claims 1-4 hold
+   eps=(1, 1): full log g over K (normalised) = 11.0227; unit-prime formula = 11.0227; excess 0.0000
+   eps=(1, -1): full log g over K (normalised) = 0.0000; unit-prime formula = 0.0000; excess 0.0000
+   eps=(-1, 1): full log g over K (normalised) = 11.0227; unit-prime formula = 11.0227; excess 0.0000
+   eps=(-1, -1): full log g over K (normalised) = 0.0000; unit-prime formula = 0.0000; excess 0.0000

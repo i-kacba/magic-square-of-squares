@@ -1,0 +1,6 @@
+q=2: e=145*b, b=5929630, a=466021441; D/lcm g_i=4896; K_D/L=0.206496; K_S/L=0.9915; S>0: False; board-shaped: True
+q=3: e=145*b, b=522073780001606019, a=37303111824814293265; D/lcm g_i=288; K_D/L=0.061859; K_S/L=0.6714; S>0: False; board-shaped: True
+q=4: e=145*b, b=731761263527066767711253747110460, a=76799607130339947415849174740783361; D/lcm g_i=4896; K_D/L=0.052673; K_S/L=0.9954; S>0: False; board-shaped: True
+q=5: e=145*b, b=53 digits, a=55 digits; D/lcm g_i=4896; K_D/L=0.034056; K_S/L=0.8870; S>0: True; board-shaped: False
+q=7: e=145*b, b=105 digits, a=107 digits; D/lcm g_i=4896; K_D/L=0.017227; K_S/L=0.9385; S>0: False; board-shaped: True
+q=25: e=145*b, b=1363 digits, a=1365 digits; D/lcm g_i=4896; K_D/L=0.001352; K_S/L=0.9952; S>0: False; board-shaped: True

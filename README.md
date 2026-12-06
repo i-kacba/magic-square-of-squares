@@ -22,6 +22,7 @@ The repository also keeps the raw record of the attack. AI agents wrote these fi
 - [Working notes](notes/README.md): the campaign's topical notes and its index of 3 December 2026.
 - [Computational evidence](evidence/README.md): scripts, outputs, witness searches and Lean kernel logs.
 - [Side attack](side-attack/README.md): a separate search for a direct reason for nonexistence, with its notes, subagent reports and known corrections.
+- [Experiments of 5 December](experiments/README.md): three tests of precise statements (a depth floor on a rank-two axis, pairings for coincident step classes, size inequalities against boards over number fields), each with its counterexamples recomputed by a second reader.
 
 ## Reproduce the results
 

@@ -1,0 +1,12 @@
+divides one step only                         incidences   5704   with nonzero mass      0
+p=2, v2(D)!=v2(S)                             incidences   1086   with nonzero mass      0
+p=2, v2(D)=v2(S)                              incidences    726   with nonzero mass    726
+p|T and p|crossing cell                       incidences     32   with nonzero mass     32
+p|T, content cell, v(cell)<v(T)               incidences     64   with nonzero mass     64
+p|T, content cell, v(cell)>=v(T)              incidences    344   with nonzero mass      0
+p|T, no content                               incidences   6414   with nonzero mass   6414
+p|crossing cell, p∤T                          incidences    102   with nonzero mass      0
+shared, equal val                             incidences    360   with nonzero mass    270
+shared, equal val [p|n]                       incidences   7404   with nonzero mass   2292
+shared, unequal val                           incidences     72   with nonzero mass      0
+shared, unequal val [p|n]                     incidences    630   with nonzero mass      0

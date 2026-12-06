@@ -1,0 +1,40 @@
+control (m,S,D)=(425,304,104): D/lcm g_i = 104, K_D/L = 0.7674
+control (m,S,D)=(425,104,304): D/lcm g_i = 304, K_D/L = 0.9446
+Bremner-Sallows: {'rows': [0, 1], 'cols': [-1], 'nsq': 7, 'qD': 5544, 'qS': 41496, 'KD_L': 0.712189733186117, 'KS_L': 0.8784860912682987}
+(a) generic six-square configurations: 303 (from 1282 primitive progressions, r < 80)
+E4896 q=2: L=21.05  K_D(labels 0,1)=4.2481  K_D/L=0.20650
+E4896 q=3: L=45.54  K_D(labels 0,1)=2.8315  K_D/L=0.06186
+E4896 q=4: L=81.21  K_D(labels 0,1)=4.2481  K_D/L=0.05267
+E4896 q=5: L=125.37  K_D(labels 0,1)=4.2481  K_D/L=0.03406
+E4896 q=6: L=181.41  K_D(labels 0,1)=4.2481  K_D/L=0.02355
+E4896 q=7: L=246.43  K_D(labels 0,1)=4.2481  K_D/L=0.01723
+E4896 q=8: L=322.66  K_D(labels 0,1)=4.2481  K_D/L=0.01318
+E4896 q=9: L=407.31  K_D(labels 0,1)=4.2481  K_D/L=0.01042
+E4896 q=10: L=503.16  K_D(labels 0,1)=4.2481  K_D/L=0.00846
+E4896 q=11: L=607.81  K_D(labels 0,1)=4.2481  K_D/L=0.00700
+E4896 q=12: L=724.45  K_D(labels 0,1)=4.2481  K_D/L=0.00587
+E4896 q=13: L=849.66  K_D(labels 0,1)=4.2481  K_D/L=0.00500
+E4896 q=14: L=986.06  K_D(labels 0,1)=2.8315  K_D/L=0.00287
+E4896 q=15: L=1130.86  K_D(labels 0,1)=4.2481  K_D/L=0.00376
+E4896 q=16: L=1287.00  K_D(labels 0,1)=4.2481  K_D/L=0.00331
+E4896 q=17: L=1452.36  K_D(labels 0,1)=4.2481  K_D/L=0.00293
+E4896 q=18: L=1629.30  K_D(labels 0,1)=4.2481  K_D/L=0.00261
+E4896 q=19: L=1814.67  K_D(labels 0,1)=4.2481  K_D/L=0.00234
+E4896 q=20: L=2011.22  K_D(labels 0,1)=2.8315  K_D/L=0.00141
+E4896 q=21: L=2216.23  K_D(labels 0,1)=4.2481  K_D/L=0.00192
+E4896 q=22: L=2432.95  K_D(labels 0,1)=4.2481  K_D/L=0.00175
+E4896 q=23: L=2658.80  K_D(labels 0,1)=4.2481  K_D/L=0.00160
+E4896 q=24: L=2895.92  K_D(labels 0,1)=4.2481  K_D/L=0.00147
+E4896 q=25: L=3141.45  K_D(labels 0,1)=4.2481  K_D/L=0.00135
+(c) done
+(d) varying-twist two-support configurations: 924
+(e) Bremner-Sallows line-family members: 736
+
+threshold 2/(5 sqrt 3) = 0.230940
+E4896                        N=   72 board-shaped=   52  K_D/L: min=0.00107 median=0.0043 max=0.2128  below threshold: 72/72  (board-shaped below: 52/52, min 0.00128)
+bremner-sallows line row0    N=  368 board-shaped=  208  K_D/L: min=0.04081 median=0.0919 max=0.7279  below threshold: 312/368  (board-shaped below: 176/208, min 0.04081)
+bremner-sallows line row1    N=  368 board-shaped=  184  K_D/L: min=0.04020 median=0.1083 max=0.7279  below threshold: 288/368  (board-shaped below: 144/184, min 0.04020)
+bremner-sallows seven        N=    1 board-shaped=    1  K_D/L: min=0.71219 median=0.7122 max=0.7122  below threshold: 0/1  (board-shaped below: 0/1, min 0.71219)
+generic-six                  N=  303 board-shaped=  212  K_D/L: min=0.21249 median=0.6927 max=0.9998  below threshold: 2/303  (board-shaped below: 2/212, min 0.21249)
+two-support fixed n          N=  630 board-shaped=  450  K_D/L: min=0.00457 median=0.0195 max=0.2713  below threshold: 615/630  (board-shaped below: 442/450, min 0.00457)
+two-support varying n        N=  924 board-shaped=  667  K_D/L: min=0.01827 median=0.0719 max=0.2793  below threshold: 832/924  (board-shaped below: 600/667, min 0.01827)

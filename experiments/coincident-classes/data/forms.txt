@@ -1,0 +1,22 @@
+Delta_ij = (m+iS) S - (m+jD) D  (abscissa difference X(P_i)-X(Q_j) = Delta_ij/(D S))
+(-1,-1)  m*S - S^2 - m*D + D^2        factors: (-1) * (-m + S + D) * (S - D)            det(form)=0
+(-1, 0)  m*S - S^2 - m*D              factors: (-1) * (-m*S + S^2 + m*D)                det(form)=1/4
+(-1, 1)  m*S - S^2 - m*D - D^2        factors: (-1) * (-m*S + S^2 + m*D + D^2)          det(form)=1/2
+( 0,-1)  m*S - m*D + D^2              factors: m*S - m*D + D^2                          det(form)=-1/4
+( 0, 0)  m*S - m*D                    factors: (S - D) * m                              det(form)=0
+( 0, 1)  m*S - m*D - D^2              factors: m*S - m*D - D^2                          det(form)=1/4
+( 1,-1)  m*S + S^2 - m*D + D^2        factors: m*S + S^2 - m*D + D^2                    det(form)=-1/2
+( 1, 0)  m*S + S^2 - m*D              factors: (-1) * (-m*S - S^2 + m*D)                det(form)=-1/4
+( 1, 1)  m*S + S^2 - m*D - D^2        factors: (S - D) * (m + S + D)                    det(form)=0
+
+control board (425,304,104): cells {(-1, -1): 17, (-1, 0): 11^2, (-1, 1): 3^2 * 5^2, (0, -1): 3 * 107, (0, 0): 5^2 * 17, (0, 1): 23^2, (1, -1): 5^4, (1, 0): 3^6, (1, 1): 7^2 * 17}
+sf(S), sf(D) = 19 26  S-D = 2^3 * 5^2  gcd(S,D) = 8
+  Delta(-1,-1) = 2^3 * 5^2 * 17
+  Delta(-1, 0) = -1 * 2^3 * 3^2 * 103
+  Delta(-1, 1) = -1 * 2^3 * 43 * 53
+  Delta( 0,-1) = 2^3 * 7 * 29 * 59
+  Delta( 0, 0) = 2^3 * 5^4 * 17
+  Delta( 0, 1) = 2^3 * 3 * 11 * 281
+  Delta( 1,-1) = 2^3 * 3 * 11 * 23 * 31
+  Delta( 1, 0) = 2^3 * 67 * 331
+  Delta( 1, 1) = 2^3 * 5^2 * 7^2 * 17

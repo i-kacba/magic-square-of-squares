@@ -1,0 +1,46 @@
+== Part A: referee counter-family, validation of g_n and heights (depth/PART2.md table, k=3, 5)
+  t=167/13: log n=10.90  h(U1)+h(U2)=38.40 (Sage/2: 38.40)  log g_n=7.52  ratio=0.690
+  t=664777/330443: log n=23.06  h(U1)+h(U2)=106.55 (Sage/2: 106.55)  log g_n=25.91  ratio=1.124
+
+== Part B.1: E_4896 family (n = 34 fixed), P_0 = P, P_+ = [q]P
+  q= 2 L=   20.57 log S^u/2L=0.965 sum_eps log g(A)=   39.70 theta_max=0.279 kappa_A=    2.72 kappa_phase_max=    5.50 M=3 kappa_B=    11.26
+  q= 3 L=   45.77 log S^u/2L=0.649 sum_eps log g(A)=   59.38 theta_max=0.228 kappa_A=    4.03 kappa_phase_max=    8.19 M=4 kappa_B=    16.84
+  q= 4 L=   80.65 log S^u/2L=0.989 sum_eps log g(A)=  159.46 theta_max=0.283 kappa_A=   11.00 kappa_phase_max=   16.61 M=15 kappa_B=    45.22
+  q= 5 L=  124.74 log S^u/2L=0.874 sum_eps log g(A)=  218.12 theta_max=0.255 kappa_A=   15.00 kappa_phase_max=   21.95 M=12 kappa_B=    61.85
+  q= 6 L=  180.40 log S^u/2L=1.002 sum_eps log g(A)=  361.38 theta_max=0.280 kappa_A=   24.96 kappa_phase_max=   33.49 M=35 kappa_B=   102.48
+  q= 7 L=  246.60 log S^u/2L=0.931 sum_eps log g(A)=  458.99 theta_max=0.262 kappa_A=   31.65 kappa_phase_max=   41.56 M=24 kappa_B=   130.16
+  q= 8 L=  322.21 log S^u/2L=0.996 sum_eps log g(A)=  641.96 theta_max=0.272 kappa_A=   44.35 kappa_phase_max=   55.46 M=63 kappa_B=   182.05
+  q= 9 L=  407.51 log S^u/2L=0.958 sum_eps log g(A)=  780.42 theta_max=0.262 kappa_A=   53.87 kappa_phase_max=   66.46 M=40 kappa_B=   221.31
+  q=10 L=  502.35 log S^u/2L=0.997 sum_eps log g(A)= 1001.85 theta_max=0.270 kappa_A=   69.23 kappa_phase_max=   83.31 M=99 kappa_B=   284.10
+  q=11 L=  606.49 log S^u/2L=0.974 sum_eps log g(A)= 1181.64 theta_max=0.262 kappa_A=   81.60 kappa_phase_max=   97.09 M=60 kappa_B=   335.09
+  q=12 L=  723.84 log S^u/2L=0.999 sum_eps log g(A)= 1446.43 theta_max=0.268 kappa_A=   99.96 kappa_phase_max=  117.00 M=143 kappa_B=   410.18
+  q=13 L=  849.89 log S^u/2L=0.979 sum_eps log g(A)= 1664.55 theta_max=0.262 kappa_A=  114.98 kappa_phase_max=  133.29 M=84 kappa_B=   472.03
+  q=14 L=  985.59 log S^u/2L=0.999 sum_eps log g(A)= 1969.79 theta_max=0.265 kappa_A=  136.14 kappa_phase_max=  155.74 M=195 kappa_B=   558.59
+  q=15 L= 1130.95 log S^u/2L=0.984 sum_eps log g(A)= 2225.51 theta_max=0.261 kappa_A=  153.75 kappa_phase_max=  174.71 M=112 kappa_B=   631.11
+  q=16 L= 1285.08 log S^u/2L=1.000 sum_eps log g(A)= 2569.29 theta_max=0.263 kappa_A=  177.57 kappa_phase_max=  199.94 M=255 kappa_B=   728.59
+  q=17 L= 1452.23 log S^u/2L=0.988 sum_eps log g(A)= 2868.47 theta_max=0.260 kappa_A=  198.19 kappa_phase_max=  222.25 M=144 kappa_B=   813.43
+  q=18 L= 1628.80 log S^u/2L=0.999 sum_eps log g(A)= 3254.35 theta_max=0.262 kappa_A=  224.92 kappa_phase_max=  250.52 M=323 kappa_B=   922.86
+  q=19 L= 1814.91 log S^u/2L=0.990 sum_eps log g(A)= 3593.87 theta_max=0.259 kappa_A=  248.33 kappa_phase_max=  275.06 M=180 kappa_B=  1019.14
+  q=20 L= 2010.71 log S^u/2L=1.000 sum_eps log g(A)= 4019.79 theta_max=0.261 kappa_A=  277.84 kappa_phase_max=  305.83 M=399 kappa_B=  1139.93
+  q=21 L= 2215.93 log S^u/2L=0.993 sum_eps log g(A)= 4398.85 theta_max=0.259 kappa_A=  303.98 kappa_phase_max=  333.61 M=220 kappa_B=  1247.42
+  q=22 L= 2431.59 log S^u/2L=1.000 sum_eps log g(A)= 4863.81 theta_max=0.260 kappa_A=  336.18 kappa_phase_max=  367.27 M=483 kappa_B=  1379.27
+  q=23 L= 2658.94 log S^u/2L=0.994 sum_eps log g(A)= 5283.43 theta_max=0.258 kappa_A=  365.12 kappa_phase_max=  397.42 M=264 kappa_B=  1498.27
+  q=24 L= 2895.47 log S^u/2L=1.000 sum_eps log g(A)= 5790.66 theta_max=0.260 kappa_A=  400.25 kappa_phase_max=  434.04 M=575 kappa_B=  1642.11
+  q=25 L= 3141.67 log S^u/2L=0.995 sum_eps log g(A)= 6249.33 theta_max=0.258 kappa_A=  431.89 kappa_phase_max=  467.21 M=312 kappa_B=  1772.17
+
+== Part B.2: two-support families on fixed twists (generator G, marks [a]2G, [b]2G)
+  n=5: (1,2) kA=4.4  (1,3) kA=6.2  (2,3) kA=13.5  (1,5) kA=24.5  (2,5) kA=31.9  (3,5) kA=33.7  (1,7) kA=52.1  (5,7) kA=79.5  (7,9) kA=143.6
+  n=6: (1,2) kA=1.8  (1,3) kA=2.8  (2,3) kA=5.7  (1,5) kA=10.6  (2,5) kA=13.2  (3,5) kA=14.4  (1,7) kA=22.1  (5,7) kA=33.5  (7,9) kA=60.3
+  n=7: (1,2) kA=5.8  (1,3) kA=8.8  (2,3) kA=17.4  (1,5) kA=32.7  (2,5) kA=41.3  (3,5) kA=44.5  (1,7) kA=68.5  (5,7) kA=103.9  (7,9) kA=187.4
+  n=14: (1,2) kA=3.0  (1,3) kA=4.5  (2,3) kA=9.4  (1,5) kA=17.0  (2,5) kA=21.6  (3,5) kA=23.3  (1,7) kA=35.9  (5,7) kA=54.7  (7,9) kA=98.6
+  n=15: (1,2) kA=2.0  (1,3) kA=3.1  (2,3) kA=6.1  (1,5) kA=11.6  (2,5) kA=14.8  (3,5) kA=15.8  (1,7) kA=24.3  (5,7) kA=37.2  (7,9) kA=67.0
+  n=34: (1,2) kA=3.2  (1,3) kA=4.9  (2,3) kA=9.8  (1,5) kA=18.3  (2,5) kA=23.2  (3,5) kA=24.9  (1,7) kA=38.3  (5,7) kA=58.1  (7,9) kA=104.5
+  n=41: (1,2) kA=3.4  (1,3) kA=5.3  (2,3) kA=10.7  (1,5) kA=19.8  (2,5) kA=25.2  (3,5) kA=26.9  (1,7) kA=41.4  (5,7) kA=63.1  (7,9) kA=113.7
+
+== Part B.3: two-support families with varying twist (x(T)/n = u, marks [a]2T, [b]2T)
+  (a,b)=(1,2): N=83 kappa_A min/median/max = 0.996/1.404/3.236; per-phase max min/median = 2.013/2.836; logn/L median 0.338
+  (a,b)=(1,3): N=83 kappa_A min/median/max = 1.603/2.155/4.923; per-phase max min/median = 3.255/4.377; logn/L median 0.150
+  (a,b)=(2,3): N=83 kappa_A min/median/max = 3.218/4.383/9.836; per-phase max min/median = 6.494/8.847; logn/L median 0.112
+  (a,b)=(1,5): N=83 kappa_A min/median/max = 5.953/8.034/18.270; per-phase max min/median = 8.706/11.767; logn/L median 0.053
+  (a,b)=(2,5): N=83 kappa_A min/median/max = 7.542/10.271/23.210; per-phase max min/median = 13.034/17.834; logn/L median 0.047
+  (a,b)=(3,5): N=83 kappa_A min/median/max = 8.099/11.008/24.859; per-phase max min/median = 16.359/22.234; logn/L median 0.040
