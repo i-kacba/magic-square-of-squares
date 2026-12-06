@@ -2,7 +2,7 @@
 
 Three short experiments, each tied to one precise statement that would have helped with the open problem of a 3 × 3 magic square of nine distinct squares. Each either refutes that statement by an explicit counterexample or shows how far it can go. A counterexample refutes the statement tested, not every argument of the same kind; each folder says what it does not show.
 
-**Status.** Written by AI agents. None has an independent review of the whole report. In each folder a second reader, also an AI agent, recomputed the key counterexamples or identities in exact arithmetic with separate code; `SPOTCHECK.md` says exactly what was recomputed and what was not. Nothing here is peer reviewed, and nothing here decides the existence question.
+**Status.** Written by AI agents. None has an independent review of the whole report. In each folder a second reader, also an AI agent, recomputed part of the evidence in exact arithmetic with separate code; `SPOTCHECK.md` says exactly what was recomputed and what was not. For the depth floor that includes the counterexample family itself. For the other two it does not yet include the decisive step: the Gram model of merged rank four, and the failures of the size inequalities on rational six-square boards. Nothing here is peer reviewed, and nothing here decides the existence question.
 
 | Folder | Statement tested | Outcome |
 | --- | --- | --- |
