@@ -1,0 +1,17 @@
+Independent orbifold-group check, run on a second machine.
+Script: orbifold_indep.py (this directory). Own wiring diagram + own HLT coset enumerator (involutive generators).
+Each run: one process, < 5 s CPU.
+
+chart (line at infinity)   sweep          subgroup          result
+(0,0) centre               x=a+19/7 b     trivial           index 32768; 271895 definitions; cpu 3.6s
+(1,1) edge cell            x=a+5/13 b     trivial           index 32768; 338599 definitions; cpu 4.2s
+(1,1) edge cell            x=a+5/13 b     H=<x4,x5>         index 8192  => |G| <= 32768; 87296 definitions; cpu 0.7s
+(1,0) corner cell          x=a+7/17 b     trivial           index 32768; 327313 definitions; cpu 4.1s
+(0,1) corner cell          x=a-3/11 b     H=<x6,x7>         index 8192  => |G| <= 32768; 76303 definitions; cpu 0.7s
+
+Wiring blocks for the centre chart, t=19/7, as computed by orbifold_indep.py (matches the manuscript, lines 3493-3496):
+[(4,2),(6,2),(2,2),(5,2),(3,3),(2,2),(5,3),(1,2),(7,2),(2,3),(6,2),(4,3),(3,2),(6,2),(2,2),(4,2)], initial order 1 8 2 7 3 6 5 4.
+Edge chart (1,1): 15 crossings (5 triple, 10 double); corner charts: 14 crossings (6 triple, 8 double) -- as the arrangement requires.
+
+Lower bound (theory, independent of computation): G^ab = (Z/2)^8 and the seven nodal double covers sqrt(g_i/g_0) are
+independent and etale over V^sm (proof of thm:cover-count), so |G| >= 2^8 * 2^7 = 32768. Hence |G| = 32768 and pi_1(V^sm) = (Z/2)^7.
